@@ -18,6 +18,7 @@ Hasta ahora he encontrado las siguientes posibles aplicaciones/lineas de investi
 *   **Educación:**
 *   **Agricultura:**
 *   **Espacio:** 
+*   **Otras aplicaciones:** Otra opción que me ha llamado la atención es el uso de un robot low-cost y conseguir hacer reconstrucción en 3D. Me ha llamado la atención y me ha pasado un enlace de una persona importante en este campo pero usando un robot de mejor calidad. Se llama [Andrew Davison](https://www.doc.ic.ac.uk/~ajd/publications.html)
 
 
 
