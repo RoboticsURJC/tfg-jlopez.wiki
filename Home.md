@@ -11,7 +11,8 @@ Me gustaría tomar alguna de las siguientes líneas:
 *   **Espacio:** Me apasiona el espacio y siempre he soñado con trabajar para la NASA. Sin embargo, veo más complicado poder encontrar aplicaciones e información necesaria para poder tirar hacia esta rama. 
 
 # Octubre 2023
-Todavía sigo indecisa con cerrar un tema en concreto para poder empezar a tope con el TFG pero este mes me tengo que decidir sí o sí. Hasta ahora he encontrado las siguientes posibles aplicaciones/lineas de investigación de los siguientes temas: 
+Todavía sigo indecisa con cerrar un tema en concreto para poder empezar a tope con el TFG pero este mes me tengo que decidir sí o sí. 
+Hasta ahora he encontrado las siguientes posibles aplicaciones/lineas de investigación de los siguientes temas: 
 
 *   **Educación:**
 *   **Agricultura:**
