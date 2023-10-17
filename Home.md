@@ -15,8 +15,16 @@ Todavía sigo indecisa con cerrar un tema en concreto para poder empezar a tope 
 
 Hasta ahora he encontrado las siguientes posibles aplicaciones/lineas de investigación de los siguientes temas: 
 
-*   **Educación:**
-*   **Agricultura:**
+*   **Educación:** De esta es la que más he encontrado. Julio, mi tutor, le encanta todas las ramas pero la educativa es la que más ha tocado y su [web](https://gsyc.urjc.es/jmvega/publications.html) me parece la mar  de interesante y ya estoy tomando algunas ideas de ahí como su robot Pibot.  También en la línea de poder hacer un robot educativo low-cost que pudiese mapear con un laser low-cost, he encontrado mucha [información](https://www.google.com/search?q=how+to+make+a+lidar+sensor+for+mapping&client=ubuntu-sn&hs=5Hs&sca_esv=574165402&channel=fs&sxsrf=AM9HkKkUd4VnqhdCNYKur0kNa8bVwWUBhg%3A1697564104434&ei=yMUuZeWAGv6rkdUPh5S_YA&ved=0ahUKEwjlhLaLz_2BAxX-VaQEHQfKDwwQ4dUDCA8&uact=5&oq=how+to+make+a+lidar+sensor+for+mapping&gs_lp=Egxnd3Mtd2l6LXNlcnAiJmhvdyB0byBtYWtlIGEgbGlkYXIgc2Vuc29yIGZvciBtYXBwaW5nMgUQIRigATIKECEYFhgeGA8YHUi6GVDWAljCGHABeAGQAQCYAZ4BoAHUCqoBBDEuMTG4AQPIAQD4AQHCAgoQABhHGNYEGLADwgIGEAAYFhgewgIEECEYFcICCBAhGBYYHhgd4gMEGAAgQYgGAZAGCA&sclient=gws-wiz-serp) al respecto. 
+
+*   **Agricultura:** De esta me queda mucho por investigar pero se que hay muchas aplicaciones pero muy complejas. Iré actualizando.
+
 *   **Espacio:** En relación a esta no he encontrado mucho acerca de esta opción pero tras la reunión de hoy me ha comentado que existe la siguiente conferencia acerca de laprendizaje automático y las galaxias: link [aquí](https://www.cosmos.esa.int/web/ml-gc/home) 
+
 *   **Otras aplicaciones:** Otra opción que me ha llamado la atención es el uso de un robot low-cost y conseguir hacer reconstrucción en 3D. Me ha llamado la atención y me ha pasado un enlace de una persona importante en este campo pero usando un robot de mejor calidad. Se llama [Andrew Davison](https://www.doc.ic.ac.uk/~ajd/publications.html)
 
+
+## Enfoque actual
+
+- Conseguir probar Pibot y ver sus posibles aplicaciones y mirar las modificaciones que le puedo hacer o si decido hacer uno nuevo.
+- Investigar más acerca de todos los temas.  
