@@ -4,11 +4,19 @@ Has llegado al apartado de mi wiki que usaré para ir contando todo el proceso q
 
 # Septiembre 2023
 
-Primero de todo contaros que tengo un problema: me gustan todas las ramas de la robótica y nose hacia dónde enfocarme; por lo que, se está complicando la decisión final del tema de mi TFG. Sin embargo, lo que si no puedo discutir es acerca de que me gustaría proporcionar una solución low-cost a la sociedad. 
+Primero de todo contaros que tengo un problema: me gustan todas las ramas de la robótica y nose hacia dónde enfocarme; por lo que, se está complicando la decisión final del tema de mi TFG. Sin embargo, lo que sí que no puedo discutir es acerca de que me gustaría proporcionar una solución low-cost a la sociedad. 
 Me gustaría tomar alguna de las siguientes líneas:
-*   Educación: Desde pequeña siempre me ha gustado la docencia y el arte de saber enseñar. De siempre me ha gustado hablar y poder transmitir mis conocimientos al resto de personas. 
-*   Agricultura: Vengo de un pueblo y el campo y los cultivos ha sido algo muy presente en mi entorno: el campo está a 6 casa de mi casa. 
-*   Espacio: Me apasiona el espacio y siempre he soñadocon trabajar para la NASA.
+*   **Educación:** Desde pequeña siempre me ha gustado la docencia y el arte de saber enseñar. De siempre me ha gustado hablar y poder transmitir mis conocimientos al resto de personas. Para poder hacer pruebas, en mi antiguo instituto me han dado la oportunidad de poder hacerlas allí.
+*   **Agricultura:** Vengo de un pueblo, el campo y los cultivos han sido algo muy presente en mi entorno: el campo está a pocos metros de mi casa. Para poder hacer pruebas, tengo un amigo con tierras y me permite hacer pruebas allí.
+*   **Espacio:** Me apasiona el espacio y siempre he soñado con trabajar para la NASA. Sin embargo, veo más complicado poder encontrar aplicaciones e información necesaria para poder tirar hacia esta rama. 
+
+# Octubre 2023
+Todavía sigo indecisa con cerrar un tema en concreto para poder empezar a tope con el TFG pero este mes me tengo que decidir sí o sí. Hasta ahora he encontrado las siguientes posibles aplicaciones/lineas de investigación de los siguientes temas: 
+
+*   **Educación:**
+*   **Agricultura:**
+*   **Espacio:** 
+
 
 
 # Octubre 2023
