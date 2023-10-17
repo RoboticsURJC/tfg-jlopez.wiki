@@ -12,6 +12,7 @@ Me gustaría tomar alguna de las siguientes líneas:
 
 # Octubre 2023
 Todavía sigo indecisa con cerrar un tema en concreto para poder empezar a tope con el TFG pero este mes me tengo que decidir sí o sí. 
+
 Hasta ahora he encontrado las siguientes posibles aplicaciones/lineas de investigación de los siguientes temas: 
 
 *   **Educación:**
