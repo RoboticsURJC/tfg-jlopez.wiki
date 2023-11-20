@@ -23,8 +23,20 @@ Hasta ahora he encontrado las siguientes posibles aplicaciones/lineas de investi
 
 *   **Otras aplicaciones:** Otra opción que me ha llamado la atención es el uso de un robot low-cost y conseguir hacer reconstrucción en 3D. Me ha llamado la atención y me ha pasado un enlace de una persona importante en este campo pero usando un robot de mejor calidad. Se llama [Andrew Davison](https://www.doc.ic.ac.uk/~ajd/publications.html)
 
+## Noviembre 2023 
+Este mes está siendo muy agobiante porque hay muchas prácticas que entregar y también exámenes pero bueno, es lo común en esta época. A pesar de todo esto creo que YA tengo claro qué tema voy a realizar y con el que creo que voy a aprender mucho y también va a provocarme algún dolor de cabeza, pero bueno me gustan los retos y las ganas no me van a faltar. 
 
-## Enfoque actual
+Finalmente el tema decidido va a ser: RECONSTRUCCIÓN 3D (de todo el entorno o solo objetos: me lo tengo que pensar) USANDO UN ROBOT MÓVIL LOW-COST para profundizar en el conocimiento de técnicas de reconstrucción y poder ver el potencial que podemos sacar de un robot low cost y así poder conseguir facilitar el conocimiento a gente que no disponga de grandes recursos (como soy yo). 
 
-- Conseguir probar Pibot y ver sus posibles aplicaciones y mirar las modificaciones que le puedo hacer o si decido hacer uno nuevo.
-- Investigar más acerca de todos los temas.  
+La idea de construir un robot low-cost lleva presente desde el minuto 0 de inicialización de TFG y ya el software o la finalidad en sí no la tenía clara hasta este mes que llevo dándole vueltas a finalmente la construcción 3D. 
+
+El nombre del robot creo que será: **Pi-botJ** ya que será una versión actualizada del Pi-Bot y como lo voy a hacer yo, pues para poder tener un poquito de mérito :)
+
+
+## Objetivos actuales
+
+- Raspberry pi ya ha sido instalada y en funcionamiento: tengo que probar que funcionen los motores y mirar si cambiarlos por unos con feedback 360.
+- El diseño ya lo tengo en mente y tengo que preguntar dudas a Julio par ver qué me aconseja.
+- Preguntar qué opina en usar LIDAR para complementar el conocimiento.
+- Preguntar lo de la cámara torcida.
+- Acabar todo el proyecto este año.
