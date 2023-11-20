@@ -1,6 +1,6 @@
 ¡Hola!
  
-Has llegado al apartado de mi wiki que usaré para ir contando todo el proceso que voy a llevar a cabo para realizar mi TFG. Es decir, va a ser como mi diario. 
+Has llegado al apartado de mi wiki que usaré para ir contando todo el proceso que voy a llevar acabo para realizar mi TFG. Es decir, va a ser como mi diario. 
 
 # Septiembre 2023
 
