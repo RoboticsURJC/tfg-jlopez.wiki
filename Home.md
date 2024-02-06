@@ -40,3 +40,18 @@ El nombre del robot creo que será: **Pi-botJ** ya que será una versión actual
 - Preguntar qué opina en usar LIDAR para complementar el conocimiento.
 - Preguntar lo de la cámara torcida.
 - Acabar todo el proyecto este año.
+
+
+# Febrero 2024
+
+Tras 2 meses cargados por la exigencia de 4º de carrera y provocando el impedimento de continuar con el proyecto, vuelvo con más ganas que nunca para llevar a cabo este proyecto. 
+
+## 6 Febrero
+Sigo con la idea de la reconstrucción 3D e investigando acerca de la hipótesis suelo y los sistemas de atención visual selectiva. También estoy familiriarizándome con el entorno de Pibot y sobretodo con su cámara que es un sensor que no había tenido la oportunidad de usar para la Raspberry. 
+
+## Objetivos actuales
+
+- Crear el diseño en 3D.
+- Terminar de probar su funcionamiento completo.
+- Continuar con la investigación.
+- Acabar todo el proyecto este año.
