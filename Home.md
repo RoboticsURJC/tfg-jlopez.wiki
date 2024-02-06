@@ -32,16 +32,6 @@ La idea de construir un robot low-cost lleva presente desde el minuto 0 de inici
 
 El nombre del robot creo que será: **Pi-botJ** ya que será una versión actualizada del Pi-Bot y como lo voy a hacer yo, pues para poder tener un poquito de mérito :)
 
-
-## Objetivos actuales
-
-- Raspberry pi ya ha sido instalada y en funcionamiento: tengo que probar que funcionen los motores y mirar si cambiarlos por unos con feedback 360.
-- El diseño ya lo tengo en mente y tengo que preguntar dudas a Julio par ver qué me aconseja.
-- Preguntar qué opina en usar LIDAR para complementar el conocimiento.
-- Preguntar lo de la cámara torcida.
-- Acabar todo el proyecto este año.
-
-
 # Febrero 2024
 
 Tras 2 meses cargados por la exigencia de 4º de carrera y provocando el impedimento de continuar con el proyecto, vuelvo con más ganas que nunca para llevar a cabo este proyecto. 
