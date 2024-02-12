@@ -52,4 +52,4 @@ Acabo de crear **mi primer programa ** y he comprobado que los motores de las ru
 - Crear el esquema de conexiones.
 
 ## Conexiones de los motores de las ruedas
-
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/tree/main/images" width="30%" height="30%">
