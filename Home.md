@@ -39,9 +39,17 @@ Tras 2 meses cargados por la exigencia de 4º de carrera y provocando el impedim
 ## 6 Febrero
 Sigo con la idea de la reconstrucción 3D e investigando acerca de la hipótesis suelo y los sistemas de atención visual selectiva. También estoy familiriarizándome con el entorno de Pibot y sobretodo con su cámara que es un sensor que no había tenido la oportunidad de usar para la Raspberry. 
 
+## 12 Febrero
+Acabo de crear **mi primer programa ** y he comprobado que los motores de las ruedas funcionan perfectamente. Además, he desmontado la carcasa que venía con la Raspberry pi porque era bastante molesta para colocar todos los cables y hacía que no tuviésemos suficientes puertos.
+
+
 ## Objetivos actuales
 
-- Crear el diseño en 3D.
+- Crear el diseño en 3D y hacer sus planos.
 - Terminar de probar su funcionamiento completo.
 - Continuar con la investigación.
 - Acabar todo el proyecto este año.
+- Crear el esquema de conexiones.
+
+## Conexiones de los motores de las ruedas
+
