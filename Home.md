@@ -45,7 +45,7 @@ Acabo de crear **mi primer programa** y he comprobado que los motores de las rue
 
 ## Objetivos actuales
 
-- Crear el diseño en 3D y hacer sus planos.
+- Crear el diseño en 3D y hacer sus planos en Freecad
 - Terminar de probar su funcionamiento completo.
 - Continuar con la investigación.
 - Acabar todo el proyecto este año.
