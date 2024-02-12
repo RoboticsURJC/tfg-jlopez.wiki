@@ -51,6 +51,7 @@ Acabo de crear **mi primer programa** y he comprobado que los motores de las rue
 - Acabar todo el proyecto este año.
 - Buscar algún ejemplo del estado del arte.
 - Instalar Fritzing y hacer esquema de conexiones.
+- Solapar cable rojo como unos solo.
 
 ## Conexiones de los motores de las ruedas
 <p align="center">
