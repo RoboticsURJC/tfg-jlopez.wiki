@@ -50,6 +50,7 @@ Acabo de crear **mi primer programa** y he comprobado que los motores de las rue
 - Continuar con la investigación.
 - Acabar todo el proyecto este año.
 - Crear el esquema de conexiones.
+- Buscar algún ejemplo del estado del arte.
 
 ## Conexiones de los motores de las ruedas
 <p align="center">
