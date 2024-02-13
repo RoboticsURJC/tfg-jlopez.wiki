@@ -42,6 +42,8 @@ Sigo con la idea de la reconstrucción 3D e investigando acerca de la hipótesis
 ## 12 Febrero
 Acabo de crear **mi primer programa** y he comprobado que los motores de las ruedas funcionan perfectamente. Además, he desmontado la carcasa que venía con la Raspberry pi porque era bastante molesta para colocar todos los cables y hacía que no tuviésemos suficientes puertos.
 
+## 13 Febrero
+Investigando por internet he encontrado un ejemplo de reconstrucción en 3D: https://www.youtube.com/watch?v=6-d2MBIzApY
 
 ## Objetivos actuales
 
