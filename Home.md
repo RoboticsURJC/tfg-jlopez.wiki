@@ -1,8 +1,11 @@
 ¡Hola!
- 
-Has llegado al apartado de mi wiki que usaré para ir contando todo el proceso que voy a llevar acabo para realizar mi TFG. Es decir, va a ser como mi diario. 
 
-# Septiembre 2023
+Soy Julia López Augusto, alumna de 4º de carrera de Ingeniería Robótica Software de la Universidad Rey Juan Carlos en el campus de Fuenlabrada (Madrid) y mi tutor es [Julio Vega](https://github.com/jmvega)
+
+Has llegado al apartado de mi wiki que usaré para ir contando todo el proceso que voy a llevar acabo para realizar mi TFG. Es decir, va a ser como mi diario detallado y que servirá de ayuda para poder completar la memoria. 
+
+# DIARIO 
+## Septiembre 2023
 
 Primero de todo contaros que tengo un problema: me gustan todas las ramas de la robótica y nose hacia dónde enfocarme; por lo que, se está complicando la decisión final del tema de mi TFG. Sin embargo, lo que sí que no puedo discutir es acerca de que me gustaría proporcionar una solución low-cost a la sociedad. 
 Me gustaría tomar alguna de las siguientes líneas:
@@ -10,7 +13,7 @@ Me gustaría tomar alguna de las siguientes líneas:
 *   **Agricultura:** Vengo de un pueblo, el campo y los cultivos han sido algo muy presente en mi entorno: el campo está a pocos metros de mi casa. Para poder hacer pruebas, tengo un amigo con tierras y me permite hacer pruebas allí.
 *   **Espacio:** Me apasiona el espacio y siempre he soñado con trabajar para la NASA. Sin embargo, veo más complicado poder encontrar aplicaciones e información necesaria para poder tirar hacia esta rama. 
 
-# Octubre 2023
+## Octubre 2023
 Todavía sigo indecisa con cerrar un tema en concreto para poder empezar a tope con el TFG pero este mes me tengo que decidir sí o sí. 
 
 Hasta ahora he encontrado las siguientes posibles aplicaciones/lineas de investigación de los siguientes temas: 
@@ -23,7 +26,7 @@ Hasta ahora he encontrado las siguientes posibles aplicaciones/lineas de investi
 
 *   **Otras aplicaciones:** Otra opción que me ha llamado la atención es el uso de un robot low-cost y conseguir hacer reconstrucción en 3D. Me ha llamado la atención y me ha pasado un enlace de una persona importante en este campo pero usando un robot de mejor calidad. Se llama [Andrew Davison](https://www.doc.ic.ac.uk/~ajd/publications.html)
 
-# Noviembre 2023 
+## Noviembre 2023 
 Este mes está siendo muy agobiante porque hay muchas prácticas que entregar y también exámenes pero bueno, es lo común en esta época. A pesar de todo esto creo que YA tengo claro qué tema voy a realizar y con el que creo que voy a aprender mucho y también va a provocarme algún dolor de cabeza, pero bueno me gustan los retos y las ganas no me van a faltar. 
 
 Finalmente el tema decidido va a ser: RECONSTRUCCIÓN 3D (de todo el entorno o solo objetos: me lo tengo que pensar) USANDO UN ROBOT MÓVIL LOW-COST para profundizar en el conocimiento de técnicas de reconstrucción y poder ver el potencial que podemos sacar de un robot low cost y así poder conseguir facilitar el conocimiento a gente que no disponga de grandes recursos (como soy yo). 
@@ -32,23 +35,28 @@ La idea de construir un robot low-cost lleva presente desde el minuto 0 de inici
 
 El nombre del robot creo que será: **Pi-botJ** ya que será una versión actualizada del Pi-Bot y como lo voy a hacer yo, pues para poder tener un poquito de mérito :)
 
-# Febrero 2024
+## Febrero 2024
 
 Tras 2 meses cargados por la exigencia de 4º de carrera y provocando el impedimento de continuar con el proyecto, vuelvo con más ganas que nunca para llevar a cabo este proyecto. 
 
-## 6 Febrero
+### 6 Febrero
 Sigo con la idea de la reconstrucción 3D e investigando acerca de la hipótesis suelo y los sistemas de atención visual selectiva. También estoy familiriarizándome con el entorno de Pibot y sobretodo con su cámara que es un sensor que no había tenido la oportunidad de usar para la Raspberry. 
 
-## 12 Febrero
+### 12 Febrero
 Acabo de crear **mi primer programa** y he comprobado que los motores de las ruedas funcionan perfectamente. Además, he desmontado la carcasa que venía con la Raspberry pi porque era bastante molesta para colocar todos los cables y hacía que no tuviésemos suficientes puertos.
 
-## 13 Febrero
+### 13 Febrero
 Investigando por internet he encontrado varios ejemplos:
 
 - Reconstrucción en 3D usando un brazo robótico: https://www.youtube.com/watch?v=6-d2MBIzApY
 - Roznere, Monika, Philippos Mordohai, Ioannis Rekleitis, and Alberto Quattrini Li. "3-D Reconstruction Using Monocular Camera and Lights: Multi-View Photometric Stereo for Non-Stationary Robots." In 2023 IEEE International Conference on Robotics and Automation (ICRA), pp. 1026-1032. IEEE, 2023. (paper está descargado)
 - A Robotized Raspberry-Based System for Pothole 3D Reconstruction and Mapping (paper descargado)
 
+### 17 Febrero
+Hoy es día de profundizar acerca de la hipótesis suelo y de cambiar un poco el estilo de la wiki (estoy usando Markdown y los cambios los estoy subiendo en el apartado de **code** a Github.
+
+
+# EVOLUCIÓN PROYECTO
 
 ## Objetivos actuales
 
@@ -64,3 +72,9 @@ Investigando por internet he encontrado varios ejemplos:
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/esquema_motores.jpg" width="40%" height="40%">
 </p>
+
+## Problema con los pines de 5V
+
+
+## Estructura de la memoria
+
