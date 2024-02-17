@@ -23,6 +23,7 @@ Hasta ahora he encontrado las siguientes posibles aplicaciones/lineas de investi
 *   **Agricultura:** De esta me queda mucho por investigar pero se que hay muchas aplicaciones pero muy complejas. Iré actualizando.
 
 *   **Espacio:** En relación a esta no he encontrado mucho acerca de esta opción pero tras la reunión de hoy me ha comentado que existe la siguiente conferencia acerca de laprendizaje automático y las galaxias: link [aquí](https://www.cosmos.esa.int/web/ml-gc/home) 
+Conferencia: Villafranca del Castillo - Machine Learning meets galaxy classification (21 y 22 de Noviembre) 
 
 *   **Otras aplicaciones:** Otra opción que me ha llamado la atención es el uso de un robot low-cost y conseguir hacer reconstrucción en 3D. Me ha llamado la atención y me ha pasado un enlace de una persona importante en este campo pero usando un robot de mejor calidad. Se llama [Andrew Davison](https://www.doc.ic.ac.uk/~ajd/publications.html)
 
