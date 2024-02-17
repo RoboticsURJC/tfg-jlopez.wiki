@@ -69,6 +69,13 @@ Hoy es día de profundizar acerca de la hipótesis suelo y de cambiar un poco el
 - Solapar cable rojo como unos solo.
 
 ## Conexiones de los motores de las ruedas
+Ejecutando el comando:
+```
+pinout
+```
+
+No confundir el nº de pin con el nº de GPIO.
+
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/esquema_motores.jpg" width="40%" height="40%">
 </p>
@@ -76,5 +83,32 @@ Hoy es día de profundizar acerca de la hipótesis suelo y de cambiar un poco el
 ## Problema con los pines de 5V
 
 
+## Estructura 3D
+- Imprimirla en la universidad 
+- Diseñar con Freecad y documentar todo el proceso
+
+
 ## Estructura de la memoria
 
+
+
+## Otras opciones
+- Añadir un láser 180º aunque lo óptimo sería hacerlo a mano para seguir con la filosofía low-cost
+- 
+
+
+# FUNCIONAMIENTO DE LOS PAPERS Y REFERENCIAS (REVISAR)
+- Electronics -> Revista
+- MDPI -> Editorial
+- Cite: Bibtex -> nombrar referencias
+- referencia -> abstract (lo elimino)
+
+# REGLAMENTO TFG 
+Fechas para defender el proyecto:
+- octubre 
+- marzo 
+- junio 
+- julio
+
+El tribunal es aleatorio.
+El tutor no está presente en el tribunal.
