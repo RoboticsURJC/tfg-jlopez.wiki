@@ -70,7 +70,7 @@ Hoy es día de profundizar acerca de la hipótesis suelo y de cambiar un poco el
 - Solapar cable rojo como unos solo.
 
 ## Conexiones de los motores de las ruedas
-Ejecutando el comando:
+Para poder comprobar todas las conexiones de la raspberry pi 4 se podrá hacer ejecutando el comando:
 ```
 pinout
 ```
