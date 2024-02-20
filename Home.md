@@ -129,10 +129,7 @@ Resultado final:
 
 #### [Motores](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Motores)
 
-Incluir pruebas y documentación de pruebas
-
 #### [Cámara](https://github.com/RoboticsURJC/tfg-jlopez/wiki/C%C3%A1mara)
-Incluir pruebas y documentación de pruebas
 
 ### Impresión 3D
 - Imprimirla en la universidad 
