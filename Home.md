@@ -2,9 +2,13 @@
 
 Soy Julia López Augusto, alumna de 4º de carrera de Ingeniería Robótica Software de la Universidad Rey Juan Carlos en el campus de Fuenlabrada (Madrid) y mi tutor es [Julio Vega](https://github.com/jmvega)
 
-Has llegado al apartado de mi wiki que usaré para ir contando todo el proceso que voy a llevar acabo para realizar mi TFG. Es decir, va a ser como mi diario detallado y que servirá de ayuda para poder completar la memoria. 
+Has llegado al apartado de mi wiki que usaré para ir contando todo el proceso que voy a llevar acabo para realizar mi TFG.
+
+Se va a dividir a su vez en 2 apartados muy importantes: 
 
 # DIARIO 
+En este apartado se va a detallar los mínimos avances obtenidos según se desarrolla la investigación.
+
 ## Septiembre 2023
 
 Primero de todo contaros que tengo un problema: me gustan todas las ramas de la robótica y nose hacia dónde enfocarme; por lo que, se está complicando la decisión final del tema de mi TFG. Sin embargo, lo que sí que no puedo discutir es acerca de que me gustaría proporcionar una solución low-cost a la sociedad. 
@@ -44,6 +48,7 @@ Pensé 2 prototipos que dependiendo del objetivo final se parecerá más a uno u
 
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/prototipo_sin_laser.jpeg" width="40%" height="60%">
 </p>
+
 ## Febrero 2024
 
 Tras 2 meses cargados por la exigencia de 4º de carrera y provocando el impedimento de continuar con el proyecto, vuelvo con más ganas que nunca para llevar a cabo este proyecto. 
@@ -62,10 +67,11 @@ Investigando por internet he encontrado varios ejemplos:
 - A Robotized Raspberry-Based System for Pothole 3D Reconstruction and Mapping (paper descargado)
 
 ### 17-20 Febrero
-Son días de profundizar acerca de la hipótesis suelo, del modelo pin hole y de cambiar un poco el estilo de la wiki (estoy usando Markdown y los cambios los estoy subiendo en el apartado de **code** a Github.
+Son días de profundizar acerca de la hipótesis suelo, del modelo pin hole, de cambiar un poco el estilo de la wiki (estoy usando Markdown y los cambios los estoy subiendo en el apartado de **code** a Github y de hacer pruebas con la cámara y con los motores. 
 
 
 # EVOLUCIÓN PROYECTO
+En este apartado se van a incluir la evolución del proyecto.
 
 ## Objetivos actuales
 
@@ -77,7 +83,24 @@ Son días de profundizar acerca de la hipótesis suelo, del modelo pin hole y de
 - Instalar Fritzing y hacer esquema de conexiones.
 - Solapar cable rojo como unos solo.
 
-## Conexiones placa
+## HARDWARE
+
+### Materiales
+
+<p align="center">
+  <a href="https://www.raspberrypi.com/products/camera-module-v2/">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/materials/campi.png" width="20%" height="20%">
+  </a>
+  <a href="https://www.parallax.com/product/parallax-standard-servo/">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/materials/parallax.png" width="10%" height="10%">
+  </a>
+  <a href="https://www.raspberrypi.com/products/raspberry-pi-4-model-b/">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/materials/raspberrypi4.png" width="25%" height="25%">
+  </a>
+</p>
+
+#### Raspberry pi 4 
+##### Conexiones placa
 Para poder comprobar todas las conexiones de la raspberry pi 4 se podrá hacer ejecutando el comando:
 ```
 pinout
@@ -89,36 +112,36 @@ No confundir el nº de pin con el nº de GPIO.
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/esquema_motores.jpg" width="40%" height="40%">
 </p>
 
-## Problema con los pines de 5V
+###### Problema con los pines de 5V
 
+Para poder solventar este problema ya que los motores necesitan de 4 a 6 V, y hay 3 motores y la placa dispone sólo de 2 pines, usaré un empalme usando el siguiente video: https://www.youtube.com/watch?v=1XlEbevsUgQ
 
-## Estructura 3D
+#### Motores
 
-### Materiales
+Incluir pruebas y documentación de pruebas
+#### Cámara
+Incluir pruebas y documentación de pruebas
 
-<p align="center">
-  <a href="URL_del_enlace">
-    <img src="URL_de_la_imagen" width="40%" height="40%">
-  </a>
-</p>
-
-
+### Impresión 3D
 - Imprimirla en la universidad 
 - Diseñar con Freecad y documentar todo el proceso
 
-## Estructura de la memoria
+## SOFTWARE
 
-
-
-## HIṔOTESIS SUELO 
+### HIṔOTESIS SUELO 
 explicar +  añadir una imagen 
 
-### MODELO PIN HOLE 
+#### MODELO PIN HOLE 
 explicar + añadir imágenes 
 
-## Otras opciones
+
+## Otras opciones a futuro
 - Añadir un láser 180º aunque lo óptimo sería hacerlo a mano para seguir con la filosofía low-cost
 
+## Estructura de la memoria
+
+- Incluir qué es la robótica 
+- Estado del arte ...
 
 # FUNCIONAMIENTO DE LOS PAPERS Y REFERENCIAS (REVISAR)
 - Electronics -> Revista
