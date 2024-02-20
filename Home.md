@@ -50,7 +50,6 @@ Pensé 2 prototipos que dependiendo del objetivo final se parecerá más a uno u
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/prototipo_laser.jpeg"
  width="40%" height="40%">
-
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/prototipo_sin_laser.jpeg" width="40%" height="60%">
 </p>
 
@@ -117,11 +116,16 @@ No confundir el nº de pin con el nº de GPIO.
 
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/esquema_motores.jpg" width="40%" height="40%">
+<br>
+   Esquema de conexiones de la pi 4.
 </p>
 
 ###### Problema con los pines de 5V
 
 Para poder solventar este problema ya que los motores necesitan de 4 a 6 V, y hay 3 motores y la placa dispone sólo de 2 pines, usaré un empalme usando el siguiente video: https://www.youtube.com/watch?v=1XlEbevsUgQ
+
+Resultado final: 
+
 
 #### Motores
 
@@ -134,16 +138,25 @@ Incluir pruebas y documentación de pruebas
 - Imprimirla en la universidad 
 - Diseñar con Freecad y documentar todo el proceso
 
+
 ## Software
 
 ### Hipótesis suelo 
-explicar +  añadir una imagen 
 
+Para poder comenzar en este arduo camino, es necesario familiarizarme y poder saber trabajar con el sensor cámara. Para ello, Julio me propuso que usase la hipótesis suelo. 
 
+**¿Qué es la hipótesis suelo?**
+
+Debido a que sólo disponemos de una cámara, necesitamos tener una restriccición para que la tercera dimensión sea estimada. Asumimos que todos los objetos están apoyados en el suelo.
+
+Debido a esto, podremos obtener la distancia a la que nos encontramos de la cámara:
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/gifs/groundhypothesis.gif" width="40%" height="40%">
+<br>
+  Objetivo de la hipótesis suelo.
 </p>
 
+Imagen realizada usando [Canva](https://www.canva.com/)
 
 
 #### Modelo Pin Hole
