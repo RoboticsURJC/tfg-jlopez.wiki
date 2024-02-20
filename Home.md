@@ -77,7 +77,7 @@ Son días de profundizar acerca de la hipótesis suelo, del modelo pin hole y de
 - Instalar Fritzing y hacer esquema de conexiones.
 - Solapar cable rojo como unos solo.
 
-## Conexiones de los motores de las ruedas
+## Conexiones placa
 Para poder comprobar todas las conexiones de la raspberry pi 4 se podrá hacer ejecutando el comando:
 ```
 pinout
