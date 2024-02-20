@@ -62,7 +62,7 @@ Investigando por internet he encontrado varios ejemplos:
 - A Robotized Raspberry-Based System for Pothole 3D Reconstruction and Mapping (paper descargado)
 
 ### 17-20 Febrero
-Son días de profundizar acerca de la hipótesis suelo y de cambiar un poco el estilo de la wiki (estoy usando Markdown y los cambios los estoy subiendo en el apartado de **code** a Github.
+Son días de profundizar acerca de la hipótesis suelo, del modelo pin hole y de cambiar un poco el estilo de la wiki (estoy usando Markdown y los cambios los estoy subiendo en el apartado de **code** a Github.
 
 
 # EVOLUCIÓN PROYECTO
@@ -100,7 +100,12 @@ No confundir el nº de pin con el nº de GPIO.
 
 
 
-## MODELO PIN HOLE 
+## HIṔOTESIS SUELO 
+explicar +  añadir una imagen 
+
+### MODELO PIN HOLE 
+explicar + añadir imágenes 
+
 ## Otras opciones
 - Añadir un láser 180º aunque lo óptimo sería hacerlo a mano para seguir con la filosofía low-cost
 - 
