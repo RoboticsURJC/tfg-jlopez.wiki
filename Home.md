@@ -93,6 +93,16 @@ No confundir el nº de pin con el nº de GPIO.
 
 
 ## Estructura 3D
+
+### Materiales
+
+<p align="center">
+  <a href="URL_del_enlace">
+    <img src="URL_de_la_imagen" width="40%" height="40%">
+  </a>
+</p>
+
+
 - Imprimirla en la universidad 
 - Diseñar con Freecad y documentar todo el proceso
 
@@ -108,7 +118,6 @@ explicar + añadir imágenes
 
 ## Otras opciones
 - Añadir un láser 180º aunque lo óptimo sería hacerlo a mano para seguir con la filosofía low-cost
-- 
 
 
 # FUNCIONAMIENTO DE LOS PAPERS Y REFERENCIAS (REVISAR)
