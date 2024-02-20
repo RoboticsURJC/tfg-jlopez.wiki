@@ -106,7 +106,8 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
 </p>
 
 #### Raspberry pi 4 
-##### Conexiones placa
+**Conexiones placa**
+
 Para poder comprobar todas las conexiones de la raspberry pi 4 se podrá hacer ejecutando el comando:
 ```
 pinout
@@ -120,11 +121,18 @@ No confundir el nº de pin con el nº de GPIO.
    Esquema de conexiones de la pi 4.
 </p>
 
-###### Problema con los pines de 5V
+
+**Problema con los pines de 5V**
 
 Para poder solventar este problema ya que los motores necesitan de 4 a 6 V, y hay 3 motores y la placa dispone sólo de 2 pines, usaré un [empalme](https://www.youtube.com/watch?v=1XlEbevsUgQ)
 
 Resultado final: 
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/empalme_cables.jpg" width="20%" height="20%">
+<br>
+  Empalme ya funcionando con el robot.
+</p>
 
 
 #### [Motores](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Motores)
