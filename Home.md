@@ -66,7 +66,7 @@ Acabo de crear **mi primer programa** y he comprobado que los motores de las rue
 ### 13 Febrero
 Investigando por internet he encontrado varios ejemplos:
 
-- Reconstrucción en 3D usando un brazo robótico: https://www.youtube.com/watch?v=6-d2MBIzApY
+- Reconstrucción en 3D usando un [brazo robótico](https://www.youtube.com/watch?v=6-d2MBIzApY)
 - Roznere, Monika, Philippos Mordohai, Ioannis Rekleitis, and Alberto Quattrini Li. "3-D Reconstruction Using Monocular Camera and Lights: Multi-View Photometric Stereo for Non-Stationary Robots." In 2023 IEEE International Conference on Robotics and Automation (ICRA), pp. 1026-1032. IEEE, 2023. (paper está descargado)
 - A Robotized Raspberry-Based System for Pothole 3D Reconstruction and Mapping (paper descargado)
 
@@ -122,7 +122,7 @@ No confundir el nº de pin con el nº de GPIO.
 
 ###### Problema con los pines de 5V
 
-Para poder solventar este problema ya que los motores necesitan de 4 a 6 V, y hay 3 motores y la placa dispone sólo de 2 pines, usaré un empalme usando el siguiente video: https://www.youtube.com/watch?v=1XlEbevsUgQ
+Para poder solventar este problema ya que los motores necesitan de 4 a 6 V, y hay 3 motores y la placa dispone sólo de 2 pines, usaré un [empalme](https://www.youtube.com/watch?v=1XlEbevsUgQ)
 
 Resultado final: 
 
@@ -156,7 +156,7 @@ Debido a esto, podremos obtener la distancia a la que nos encontramos de la cám
   Objetivo de la hipótesis suelo.
 </p>
 
-Imagen realizada usando [Canva](https://www.canva.com/)
+Imagen realizada usando [Canva](https://www.canva.com/) e información obtenida del [paper](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/2019-electronics-PiBotVision.pdf).
 
 
 #### Modelo Pin Hole
