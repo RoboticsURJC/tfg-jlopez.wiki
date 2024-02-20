@@ -127,11 +127,11 @@ Para poder solventar este problema ya que los motores necesitan de 4 a 6 V, y ha
 Resultado final: 
 
 
-#### Motores
+#### [Motores](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Motores)
 
 Incluir pruebas y documentación de pruebas
 
-#### Cámara
+#### [Cámara](https://github.com/RoboticsURJC/tfg-jlopez/wiki/C%C3%A1mara)
 Incluir pruebas y documentación de pruebas
 
 ### Impresión 3D
