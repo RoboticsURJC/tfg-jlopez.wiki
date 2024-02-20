@@ -36,6 +36,14 @@ La idea de construir un robot low-cost lleva presente desde el minuto 0 de inici
 
 El nombre del robot creo que será: **Pi-botJ** ya que será una versión actualizada del Pi-Bot y como lo voy a hacer yo, pues para poder tener un poquito de mérito :)
 
+Pensé 2 prototipos que dependiendo del objetivo final se parecerá más a uno u a otro si finalmente siguen el estilo de Pibot
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/prototipo_laser.jpeg"
+ width="40%" height="40%">
+
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/prototipo_sin_laser.jpeg" width="40%" height="60%">
+</p>
 ## Febrero 2024
 
 Tras 2 meses cargados por la exigencia de 4º de carrera y provocando el impedimento de continuar con el proyecto, vuelvo con más ganas que nunca para llevar a cabo este proyecto. 
@@ -53,8 +61,8 @@ Investigando por internet he encontrado varios ejemplos:
 - Roznere, Monika, Philippos Mordohai, Ioannis Rekleitis, and Alberto Quattrini Li. "3-D Reconstruction Using Monocular Camera and Lights: Multi-View Photometric Stereo for Non-Stationary Robots." In 2023 IEEE International Conference on Robotics and Automation (ICRA), pp. 1026-1032. IEEE, 2023. (paper está descargado)
 - A Robotized Raspberry-Based System for Pothole 3D Reconstruction and Mapping (paper descargado)
 
-### 17 Febrero
-Hoy es día de profundizar acerca de la hipótesis suelo y de cambiar un poco el estilo de la wiki (estoy usando Markdown y los cambios los estoy subiendo en el apartado de **code** a Github.
+### 17-20 Febrero
+Son días de profundizar acerca de la hipótesis suelo y de cambiar un poco el estilo de la wiki (estoy usando Markdown y los cambios los estoy subiendo en el apartado de **code** a Github.
 
 
 # EVOLUCIÓN PROYECTO
@@ -88,11 +96,11 @@ No confundir el nº de pin con el nº de GPIO.
 - Imprimirla en la universidad 
 - Diseñar con Freecad y documentar todo el proceso
 
-
 ## Estructura de la memoria
 
 
 
+## MODELO PIN HOLE 
 ## Otras opciones
 - Añadir un láser 180º aunque lo óptimo sería hacerlo a mano para seguir con la filosofía low-cost
 - 
@@ -113,3 +121,43 @@ Fechas para defender el proyecto:
 
 El tribunal es aleatorio.
 El tutor no está presente en el tribunal.
+
+### Rúbrica de evaluación
+
+1. Valoración formal de la memoria (25%): 
+
+> a. Redacción de la memoria. 
+
+> b. Utilización correcta de gráficas, figuras y tablas.
+
+> c. Ortografía y maquetación.
+
+2. Desarrollo del TFG y valoración técnica de la memoria (50%) 
+
+> a. Complejidad del problema abordado en el TFG y esfuerzo realizado por el estudiante.
+
+> b. Descripión adecuada del problema abordado.
+
+> c. Estado del arte.
+
+> d. Definición de objetivos.
+
+> e. Descripción de objetivos.
+
+> f. Descripcción y competitud de resultados.
+
+> g. Conclusiones: descripción de la consecución de los objetivos propuestos.
+
+> h. Referencias
+
+3. Presentación y defensa del TFG (25%)
+
+> a. EStilo académico correcto de presentación. 
+
+> b. Lenguaje apropiado
+
+> c. Estructura de ideas y jerarquización de contenidos.
+
+> d. Capacidad de síntesis.
+
+> e. Completitud y calidad de las respuestas ofrecidas a las preguntas del tribunal. 
