@@ -48,10 +48,10 @@ El nombre del robot creo que será: **Pi-botJ** ya que será una versión actual
 Pensé 2 prototipos que dependiendo del objetivo final se parecerá más a uno u a otro si finalmente siguen el estilo de Pibot
 
 <p align="center">
-<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/prototipo_laser.jpeg"
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/prototipo_laser.jpeg"
  width="40%" height="40%">
 
-<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/prototipo_sin_laser.jpeg" width="40%" height="60%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/prototipo_sin_laser.jpeg" width="40%" height="60%">
 </p>
 
 ## Febrero 2024
@@ -138,6 +138,13 @@ Incluir pruebas y documentación de pruebas
 
 ### Hipótesis suelo 
 explicar +  añadir una imagen 
+
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/gifs/groundhypothesis.gif" width="40%" height="40%">
+</p>
+
+
 
 #### Modelo Pin Hole
 explicar + añadir imágenes 
