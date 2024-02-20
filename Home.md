@@ -9,6 +9,11 @@ Se va a dividir a su vez en 2 apartados muy importantes:
 # DIARIO 
 En este apartado se va a detallar los mínimos avances obtenidos según se desarrolla la investigación.
 
+1. [Septiembre 2023](#septiembre-2023)
+2. [Octubre 2023](#octubre-2023)
+3. [Noviembre 2023](#noviembre-2023)
+4. [Febrero 2024](#febrero-2024)
+
 ## Septiembre 2023
 
 Primero de todo contaros que tengo un problema: me gustan todas las ramas de la robótica y nose hacia dónde enfocarme; por lo que, se está complicando la decisión final del tema de mi TFG. Sin embargo, lo que sí que no puedo discutir es acerca de que me gustaría proporcionar una solución low-cost a la sociedad. 
@@ -71,19 +76,21 @@ Son días de profundizar acerca de la hipótesis suelo, del modelo pin hole, de 
 
 
 # EVOLUCIÓN PROYECTO
-En este apartado se van a incluir la evolución del proyecto.
+En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
 
-## Objetivos actuales
+1. [Hardware](#hardware)
+    - [Materiales](#materiales)
+      * [Raspberry pi 4](#raspberry-pi-4)
+      * [Motores](#motores)
+      * [Cámara](#cámara)
+    - [Impresión 3D](#impresión-3d)
+2. [Software](#software)
+   - [Hipótesis suelo](#hipótesis-suelo)
+   - [Modelo Pin Hole](#modelo-pin-hole)
+3. [Otras opciones a futuro](#otras-opciones-a-futuro)
+4. [Estructura de la memoria](#estructura-de-la-memoria)
 
-- Crear el diseño en 3D y hacer sus planos en Freecad
-- Terminar de probar su funcionamiento completo.
-- Continuar con la investigación.
-- Acabar todo el proyecto este año.
-- Buscar algún ejemplo del estado del arte.
-- Instalar Fritzing y hacer esquema de conexiones.
-- Solapar cable rojo como unos solo.
-
-## HARDWARE
+## Hardware
 
 ### Materiales
 
@@ -119,6 +126,7 @@ Para poder solventar este problema ya que los motores necesitan de 4 a 6 V, y ha
 #### Motores
 
 Incluir pruebas y documentación de pruebas
+
 #### Cámara
 Incluir pruebas y documentación de pruebas
 
@@ -126,12 +134,12 @@ Incluir pruebas y documentación de pruebas
 - Imprimirla en la universidad 
 - Diseñar con Freecad y documentar todo el proceso
 
-## SOFTWARE
+## Software
 
-### HIṔOTESIS SUELO 
+### Hipótesis suelo 
 explicar +  añadir una imagen 
 
-#### MODELO PIN HOLE 
+#### Modelo Pin Hole
 explicar + añadir imágenes 
 
 
@@ -150,3 +158,13 @@ explicar + añadir imágenes
 - referencia -> abstract (lo elimino)
 
 # [REGLAMENTO TFG](https://github.com/RoboticsURJC/tfg-jlopez/wiki/REGLAMENTO-TFG) 
+
+# Objetivos actuales
+
+- Crear el diseño en 3D y hacer sus planos en Freecad
+- Terminar de probar su funcionamiento completo.
+- Continuar con la investigación.
+- Acabar todo el proyecto este año.
+- Buscar algún ejemplo del estado del arte.
+- Instalar Fritzing y hacer esquema de conexiones.
+- Solapar cable rojo como unos solo.
