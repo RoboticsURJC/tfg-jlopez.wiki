@@ -71,8 +71,11 @@ Investigando por internet he encontrado varios ejemplos:
 - A Robotized Raspberry-Based System for Pothole 3D Reconstruction and Mapping (paper descargado)
 
 ### 17-20 Febrero
-Son días de profundizar acerca de la hipótesis suelo, del modelo pin hole, de cambiar un poco el estilo de la wiki (estoy usando Markdown y los cambios los estoy subiendo en el apartado de **code** a Github y de hacer pruebas con la cámara y con los motores. 
+Son días de profundizar acerca de la hipótesis suelo, del modelo pin hole, de cambiar un poco el estilo de la wiki (estoy usando Markdown y los cambios los estoy subiendo en el apartado de **code** a Github y de hacer pruebas con la cámara y con los motores.
 
+Finalmente, a lo largo de esos días pude finalmente entender qué es la hipótesis suelo (en el mundo 3D la Z es 0).
+Gracias a recuperar apuntes de la asignatura de Visión Artificial, he podido refrescar conocimientos del mundo 3D y 2D. 
+En relación a la wiki, he creido más adecuado el reestructurar la información en 2 partes: [Diario](#diario) y [Evolución del proyecto](#evolucion-del-proyecto) y añadir sus respectivos índices.
 
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
@@ -134,6 +137,7 @@ Resultado final:
   Empalme ya funcionando con el robot.
 </p>
 
+Finalmente, Julio me recomendó quitar el empalme debido a que los motores se pueden quedar sin amperaje.  
 
 #### [Motores](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Motores)
 
@@ -152,7 +156,7 @@ Para poder comenzar en este arduo camino, es necesario familiarizarme y poder sa
 
 **¿Qué es la hipótesis suelo?**
 
-Debido a que sólo disponemos de una cámara, necesitamos tener una restriccición para que la tercera dimensión sea estimada. Asumimos que todos los objetos están apoyados en el suelo.
+Debido a que sólo disponemos de una cámara, necesitamos tener una restriccición para que la tercera dimensión sea estimada. Asumimos que todos los objetos están apoyados en el suelo. Por lo tanto, en el mundo real asumimos que la Z es 0.
 
 Debido a esto, podremos obtener la distancia a la que nos encontramos de la cámara:
 <p align="center">
