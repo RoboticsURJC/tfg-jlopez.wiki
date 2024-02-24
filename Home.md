@@ -76,6 +76,17 @@ Son días de profundizar acerca de la hipótesis suelo, del modelo pin hole, de 
 Finalmente, a lo largo de esos días pude finalmente entender qué es la hipótesis suelo (en el mundo 3D la Z es 0).
 Gracias a recuperar apuntes de la asignatura de Visión Artificial, he podido refrescar conocimientos del mundo 3D y 2D. 
 En relación a la wiki, he creido más adecuado el reestructurar la información en 2 partes: [Diario](#diario) y [Evolución del proyecto](#evolucion-del-proyecto) y añadir sus respectivos índices.
+He podido hacer pruebas con los motores e investigar más acerca de los servo motores. Toda la información la tienes disponible [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Motores).
+
+### 21 Febrero
+Hoy he tenido tutoría y hemos hablado de los siguientes temas:
+
+- Software Gráfico Recomendado: [Concepts](https://concepts.uptodown.com/android) (aplicación ya descargada en la tablet), [Gimp](http://www.gimp.org.es/) e [Inkscape](https://inkscape.org/es/release/1.3/gnulinux/?switchlang=es)
+- Solución a los pines 5V: cuello -> 3.3V y ruedas -> 5V
+- Comprobación correcta del uso de LATEX usando la [plantilla](https://gitlab.etsit.urjc.es/jmvega/plantilla-latex-tfg-tfm). 
+- Recordatorio de cómo funcionaba el uso de citar las referencias en las bibliografías.
+- Importante saber que me pueden prestar baterías para hacer funcionar al robot de forma más cómoda.
+- Avances significativos en el entendimiento del modelo Pin hole y cómo llevarlo a cabo.
 
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
@@ -180,20 +191,21 @@ explicar + añadir imágenes
 - Incluir qué es la robótica 
 - Estado del arte ...
 
-# FUNCIONAMIENTO DE LOS PAPERS Y REFERENCIAS (REVISAR)
+# FUNCIONAMIENTO DE LOS PAPERS Y REFERENCIAS 
 - Electronics -> Revista
 - MDPI -> Editorial
 - Cite: Bibtex -> nombrar referencias
 - referencia -> abstract (lo elimino)
 
+En cada referencia que encuentre, existe un .bib y lo que te devuelve ese .bib lo tengo que incluir en el bib de la estructura de mi memoria LATEX.
 # [REGLAMENTO TFG](https://github.com/RoboticsURJC/tfg-jlopez/wiki/REGLAMENTO-TFG) 
 
 # Objetivos actuales
-
-- Crear el diseño en 3D y hacer sus planos en Freecad
+- Seguir con lo del modelo pin hole.
+- Creación carpeta "memoria" y empezar a usar LATEX.
+- Crear el diseño en 3D y hacer sus planos en Freecad.
 - Terminar de probar su funcionamiento completo.
 - Continuar con la investigación.
 - Acabar todo el proyecto este año.
 - Buscar algún ejemplo del estado del arte.
 - Instalar Fritzing y hacer esquema de conexiones.
-- Solapar cable rojo como unos solo.
