@@ -86,7 +86,7 @@ Hoy he tenido tutoría y hemos hablado de los siguientes temas:
 - Comprobación correcta del uso de LATEX usando la [plantilla](https://gitlab.etsit.urjc.es/jmvega/plantilla-latex-tfg-tfm). 
 - Recordatorio de cómo funcionaba el uso de citar las referencias en las bibliografías.
 - Importante saber que me pueden prestar baterías para hacer funcionar al robot de forma más cómoda.
-- Avances significativos en el entendimiento del modelo Pin hole y cómo llevarlo a cabo.
+- Avances significativos en el entendimiento del modelo Pin hole y cómo llevarlo a cabo: parámetros intrínsecos (calibración -> ajedrez), extrinsecos (método rudimentario, cambio de la posición actual de la cámara, precisión, exactitud...), filtro de color,...   
 
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
@@ -181,6 +181,8 @@ Imagen realizada usando [Canva](https://www.canva.com/) e información obtenida 
 
 #### Modelo Pin Hole
 explicar + añadir imágenes 
+
+
 
 
 ## Otras opciones a futuro
