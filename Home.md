@@ -91,6 +91,9 @@ Hoy he tenido tutoría y hemos hablado de los siguientes temas:
 ### 26 Febrero
 El día de hoy he aprendido a manejar Concepts para el desarrollo de gráficos potentes. Un ejemplo de imágenes es: [modelo Pin hole](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/esquema_pinhole_matrices.jpg)
 
+Debido a que necesito conseguir el modelo Pin Hole, es necesario modificar la estructura; ya que apunta hacia arriba y no podríamos tener en cuenta la hipótesis suelo. 
+Para ello el objetivo final es conseguir imprimir las piezas usando una impresora 3D pero por falta de recursos, de manera temporal usaré una [estructura de aluminio]() y cinta de doble cara para sujetar la cámara. 
+  
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
 
@@ -99,7 +102,8 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
       * [Raspberry pi 4](#raspberry-pi-4)
       * [Motores](#motores)
       * [Cámara](#cámara)
-    - [Impresión 3D](#impresión-3d)
+    - [Estructura](#estructura)
+      * [Impresión 3D](#impresion-3d)
 2. [Software](#software)
    - [Hipótesis suelo](#hipótesis-suelo)
    - [Modelo Pin Hole](#modelo-pin-hole)
@@ -187,7 +191,7 @@ Debido a esto, podremos obtener la distancia a la que nos encontramos de la cám
 Imagen realizada usando [Canva](https://www.canva.com/) e información obtenida del [paper](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/2019-electronics-PiBotVision.pdf).
 
 
-#### Modelo Pin Hole
+### Modelo Pin Hole
 explicar + añadir imágenes 
 
 <p align="center">
@@ -214,7 +218,7 @@ Imagen relizada con Concepts.
 En cada referencia que encuentre, existe un .bib y lo que te devuelve ese .bib lo tengo que incluir en el bib de la estructura de mi memoria LATEX.
 # [REGLAMENTO TFG](https://github.com/RoboticsURJC/tfg-jlopez/wiki/REGLAMENTO-TFG) 
 
-# Objetivos actuales
+# OBJETIVOS ACTUALES
 - Seguir con lo del modelo pin hole.
 - Creación carpeta "memoria" y empezar a usar LATEX.
 - Crear el diseño en 3D y hacer sus planos en Freecad.
