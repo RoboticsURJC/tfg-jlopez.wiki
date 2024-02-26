@@ -88,6 +88,9 @@ Hoy he tenido tutoría y hemos hablado de los siguientes temas:
 - Importante saber que me pueden prestar baterías para hacer funcionar al robot de forma más cómoda.
 - Avances significativos en el entendimiento del modelo Pin hole y cómo llevarlo a cabo: parámetros intrínsecos (calibración -> ajedrez), extrinsecos (método rudimentario, cambio de la posición actual de la cámara, precisión, exactitud...), filtro de color,...   
 
+### 26 Febrero
+El día de hoy he aprendido a manejar Concepts para el desarrollo de gráficos potentes. Un ejemplo de imágenes es: [modelo Pin hole](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/esquema_pinhole_matrices.jpg)
+
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
 
@@ -182,8 +185,12 @@ Imagen realizada usando [Canva](https://www.canva.com/) e información obtenida 
 #### Modelo Pin Hole
 explicar + añadir imágenes 
 
-
-
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/esquema_pinhole_matrices.jpg" width="50%" height="50%">
+<br>
+  Esquema matrices del modelo Pin Hole.
+</p>
+Imagen relizada con Concepts.
 
 ## Otras opciones a futuro
 - Añadir un láser 180º aunque lo óptimo sería hacerlo a mano para seguir con la filosofía low-cost
