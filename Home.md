@@ -207,8 +207,15 @@ explicar + añadir imágenes
 Imagen relizada con Concepts.
 
 #### Parámetros intrínsecos 
+Los parámetros intrínsecos definen la geometría interna y la óptica de la cámara. Estos determinan cómo la cámara  proyecta los puntos del mundo 3D al plano de la imagen en 2D, siendo **constantes** en tanto no varíen las características y posiciones relativas entre la óptica y el sensor imagen. **Los provee el fabricante de la cámara**, o bien se pueden estimar. 
 
-Calibración.
+Para poder obtenerlos necesitamos mirar sus páginas de [documentación](https://github.com/RoboticsURJC/tfg-jlopez/wiki/C%C3%A1mara) y calcularlo usando normalmente un patrón estilo tablero de ajedrez que está bien definido. 
+Para poder conseguirlo se va a aplicar algún [algoritmo](https://www.youtube.com/watch?v=QV1a1G4lL3U) de los ya hechos.
+
+De las páginas de documentación podemos obtener la siguiente información:
+
+
+Las fuentes consultadas son las siguientes: [Elinux](https://elinux.org/Rpi_Camera_Module#Technical_Parameters_.28v.2_board.29), [Spiedigitallibrary](https://www.spiedigitallibrary.org/journals/journal-of-electronic-imaging/volume-26/issue-01/013014/Laying-the-foundation-to-use-Raspberry-Pi-3-V2-camera/10.1117/1.JEI.26.1.013014.full?SSO=1#_=_) y [Waveshare](https://www.waveshare.com/rpi-camera-v2.htm?sku=11633)
 
 #### Parámetros extrínsecos 
 
