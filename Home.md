@@ -157,7 +157,12 @@ Finalmente, Julio me recomendó quitar el empalme debido a que los motores se pu
 
 #### [Cámara](https://github.com/RoboticsURJC/tfg-jlopez/wiki/C%C3%A1mara)
 
-### Impresión 3D
+### Estructura
+Para sujetar todos los elementos, se ha usado aluminio. 
+
+Debido a que la cámara apuntaba hacia arriba, he tenido que modificar dicha estructura para que finalmente apunte hacia abajo.
+Resultado final: 
+#### Impresión 3D
 - Imprimirla en la universidad 
 - Diseñar con Freecad y documentar todo el proceso
 
