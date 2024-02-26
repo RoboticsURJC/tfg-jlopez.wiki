@@ -203,6 +203,13 @@ El modelo Pin-Hole describe una cámara (sin lente) y con una pequeña apertura.
 Más información: [PDF Jose Miguel](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/07_VA_Geometr%C3%ADa_y_Calibraci%C3%B3n.pdf), [uplg](http://serdis.dis.ulpgc.es/~lalvarez/teaching/2009_05_CursoDoctoradoUCM/2009CursoUCM_Funcionamiento_Camaras_Tema_1.htm), [skeeton id](https://skeleton-id.com/investigaciones/comprension-de-los-parametros-de-la-camara/?lang=es), [catarina](http://catarina.udlap.mx/u_dl_a/tales/documentos/lem/jimenez_c_e/capitulo2.pdf)
 
 <p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/pinhole.png" width="50%" height="50%">
+<br>
+  Descripción gráfica del modelo Pin Hole.
+</p>
+
+
+<p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/esquema_pinhole_matrices.jpg" width="50%" height="50%">
 <br>
   Esquema matrices del modelo Pin Hole.
