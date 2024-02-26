@@ -93,7 +93,10 @@ El día de hoy he aprendido a manejar Concepts para el desarrollo de gráficos p
 
 Debido a que necesito conseguir el modelo Pin Hole, es necesario modificar la estructura; ya que apunta hacia arriba y no podríamos tener en cuenta la hipótesis suelo. 
 Para ello el objetivo final es conseguir imprimir las piezas usando una impresora 3D pero por falta de recursos, de manera temporal usaré una [estructura de aluminio]() y cinta de doble cara para sujetar la cámara. 
+Además, estoy avanzando en el modelo pin hole y más concretamente con los [parámetros intrínsecos y la calibración de la cámara.](#parametros-intrínsecos)
   
+
+
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
 
@@ -107,6 +110,8 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
 2. [Software](#software)
    - [Hipótesis suelo](#hipótesis-suelo)
    - [Modelo Pin Hole](#modelo-pin-hole)
+      * [Parámetros intrínsecos](#parametros-intrinsecos)
+      * [Parámetros extrínsecos](#parametros-extrinsecos)
 3. [Otras opciones a futuro](#otras-opciones-a-futuro)
 4. [Estructura de la memoria](#estructura-de-la-memoria)
 
@@ -200,6 +205,14 @@ explicar + añadir imágenes
   Esquema matrices del modelo Pin Hole.
 </p>
 Imagen relizada con Concepts.
+
+#### Parámetros intrínsecos 
+
+Calibración.
+
+#### Parámetros extrínsecos 
+
+
 
 ## Otras opciones a futuro
 - Añadir un láser 180º aunque lo óptimo sería hacerlo a mano para seguir con la filosofía low-cost
