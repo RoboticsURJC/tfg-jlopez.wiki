@@ -95,7 +95,8 @@ Debido a que necesito conseguir el modelo Pin Hole, es necesario modificar la es
 Para ello el objetivo final es conseguir imprimir las piezas usando una impresora 3D pero por falta de recursos, de manera temporal usaré una [estructura de aluminio]() y cinta de doble cara para sujetar la cámara. 
 Además, estoy avanzando en el modelo pin hole y más concretamente con los [parámetros intrínsecos y la calibración de la cámara.](#parametros-intrínsecos)
   
-
+## 27 Febrero
+Los problemas obtenidos siguendo el [tutorial](https://www.youtube.com/watch?v=QV1a1G4lL3U) fueron: 
 
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
@@ -197,8 +198,9 @@ Imagen realizada usando [Canva](https://www.canva.com/) e información obtenida 
 
 
 ### Modelo Pin Hole
-explicar + añadir imágenes 
+El modelo Pin-Hole 
 
+Más información: [PDF Jose Miguel](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/07_VA_Geometr%C3%ADa_y_Calibraci%C3%B3n.pdf), 
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/esquema_pinhole_matrices.jpg" width="50%" height="50%">
 <br>
@@ -212,14 +214,20 @@ Los parámetros intrínsecos definen la geometría interna y la óptica de la c�
 Para poder obtenerlos necesitamos mirar sus páginas de [documentación](https://github.com/RoboticsURJC/tfg-jlopez/wiki/C%C3%A1mara) y calcularlo usando normalmente un patrón estilo tablero de ajedrez que está bien definido. 
 Para poder conseguirlo se va a aplicar algún [algoritmo](https://www.youtube.com/watch?v=QV1a1G4lL3U) de los ya hechos.
 
+Los parámetros obtenidos son: 
+
 De las páginas de documentación podemos obtener la siguiente información:
 
+Las fuentes consultadas son las siguientes: [Elinux](https://elinux.org/Rpi_Camera_Module#Technical_Parameters_.28v.2_board.29), [Spiedigitallibrary](https://www.spiedigitallibrary.org/journals/journal-of-electronic-imaging/volume-26/issue-01/013014/Laying-the-foundation-to-use-Raspberry-Pi-3-V2-camera/10.1117/1.JEI.26.1.013014.full?SSO=1#_=_), [Waveshare](https://www.waveshare.com/rpi-camera-v2.htm?sku=11633) y [Pi supply](https://uk.pi-supply.com/products/raspberry-pi-camera-board-v2-1-8mp-1080p)
 
-Las fuentes consultadas son las siguientes: [Elinux](https://elinux.org/Rpi_Camera_Module#Technical_Parameters_.28v.2_board.29), [Spiedigitallibrary](https://www.spiedigitallibrary.org/journals/journal-of-electronic-imaging/volume-26/issue-01/013014/Laying-the-foundation-to-use-Raspberry-Pi-3-V2-camera/10.1117/1.JEI.26.1.013014.full?SSO=1#_=_) y [Waveshare](https://www.waveshare.com/rpi-camera-v2.htm?sku=11633)
+Los parámetros intrínsecos calculados a partir de la documentación son: 
+
 
 #### Parámetros extrínsecos 
 
+Los parámetros extrínsecos relacionan los sistemas de referencia del **mundo real y la cámara**, describiendo la posición y orientación de la cámara en el sistema de coordenadas del mundo real.
 
+Información más completa [aquí](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/07_VA_Geometr%C3%ADa_y_Calibraci%C3%B3n.pdf)
 
 ## Otras opciones a futuro
 - Añadir un láser 180º aunque lo óptimo sería hacerlo a mano para seguir con la filosofía low-cost
