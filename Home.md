@@ -198,9 +198,10 @@ Imagen realizada usando [Canva](https://www.canva.com/) e información obtenida 
 
 
 ### Modelo Pin Hole
-El modelo Pin-Hole 
+El modelo Pin-Hole describe una cámara (sin lente) y con una pequeña apertura. Los rayos de luz atraviesan la apertura y proyectan una versión invertida de lo que se capta en el fondo de la cámara (o el plano de la imagen).
 
-Más información: [PDF Jose Miguel](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/07_VA_Geometr%C3%ADa_y_Calibraci%C3%B3n.pdf), 
+Más información: [PDF Jose Miguel](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/07_VA_Geometr%C3%ADa_y_Calibraci%C3%B3n.pdf), [uplg](http://serdis.dis.ulpgc.es/~lalvarez/teaching/2009_05_CursoDoctoradoUCM/2009CursoUCM_Funcionamiento_Camaras_Tema_1.htm), [skeeton id](https://skeleton-id.com/investigaciones/comprension-de-los-parametros-de-la-camara/?lang=es), [catarina](http://catarina.udlap.mx/u_dl_a/tales/documentos/lem/jimenez_c_e/capitulo2.pdf)
+
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/esquema_pinhole_matrices.jpg" width="50%" height="50%">
 <br>
