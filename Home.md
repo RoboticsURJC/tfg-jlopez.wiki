@@ -97,10 +97,23 @@ Además, estoy avanzando en el modelo pin hole y más concretamente con los [par
   
 ## 27 Febrero
 Primero usé un [tutorial](https://www.youtube.com/watch?v=QV1a1G4lL3U) pero no conseguía encontrar la solución al error que me aparecía y desistí a ese tutorial. También era una versión 3 a la 4 que es mi catual Raspberry. 
-Encontré [otro](https://www.youtube.com/watch?v=mBOfx-wRB2Q) y en este llegué al siguiente error cuando ejecutaba la siguiente línea.
+Encontré [otro](https://www.youtube.com/watch?v=mBOfx-wRB2Q) y en este llegué al siguiente error cuando ejecutaba la siguiente línea:
+```
+cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/USR/LOCAL -D OPENCV_EXTRA_MODULES_PATH=~/usr/local -D BUILD_EXAMPLES=ON ..
+```
+Finalmente, el error fue solucionado cambiando el path donde se encuentran los módulos extra quedando como: 
+ ```
+cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/USR/LOCAL -D OPENCV_EXTRA_MODULES_PATH=~/Downloads/opencv_contrib-4.5.2/modules -D BUILD_EXAMPLES=ON ..
 ```
 
+Seguí el resto de pasos y todos fueron conseguidos con éxito pero al abrir un fichero e intentar ejecutarlo, no consigue reconoce cuando se hace un: 
+ ```
+import cv2
 ```
+
+## 29 Febrero 
+Tras la tutoría de hoy,Julio me ha recomendado cambiar el proceso de instalación de opencv. 
+Ahora estoy intentando hacerlo usando pip.
 
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
