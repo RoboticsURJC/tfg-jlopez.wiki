@@ -96,7 +96,11 @@ Para ello el objetivo final es conseguir imprimir las piezas usando una impresor
 Además, estoy avanzando en el modelo pin hole y más concretamente con los [parámetros intrínsecos y la calibración de la cámara.](#parametros-intrínsecos)
   
 ## 27 Febrero
-Los problemas obtenidos siguendo el [tutorial](https://www.youtube.com/watch?v=QV1a1G4lL3U) fueron: 
+Primero usé un [tutorial](https://www.youtube.com/watch?v=QV1a1G4lL3U) pero no conseguía encontrar la solución al error que me aparecía y desistí a ese tutorial. También era una versión 3 a la 4 que es mi catual Raspberry. 
+Encontré [otro](https://www.youtube.com/watch?v=mBOfx-wRB2Q) y en este llegué al siguiente error cuando ejecutaba la siguiente línea.
+```
+
+```
 
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
