@@ -145,6 +145,21 @@ Prueba de ello:
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/opencv_succesful.png" width="40%" height="40%">
 </p>
 
+Hace semanas de este [tutorial]() extraje el código correspondiente a la calibración y al procesamiento para obtener los parámetros intrínsecos y la matriz de distorsión para poder probar el código en mi raspberry. 
+
+Hoy lo he podido probar pero debido a la instalación de la cámara, la imagen se muestra al revés: 
+
+imagnen cámara al revés 
+
+imagen estructura 
+cambiar la cámara 
+
+explicar que la estructura es distinta debido a que para lo del modelo pin hole se necesita que apunte la cámara hacia el suelo 
+
+1º prueba de los parámetros intrínsecos recta cámara.
+2º prueba de los parámetros intrínsecos mirando hacia abajo la cámara. 
+
+ 
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
 
