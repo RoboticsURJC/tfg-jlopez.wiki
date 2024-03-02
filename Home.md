@@ -125,7 +125,17 @@ pip3 install opencv-python
 ```
 Obtenía errores fatales de instalación (borré la terminal antes de tiempo por eso no los puedo mostrar)
 
-Decidí usar el siguiente [tutorial 
+Decidí usar el siguiente [tutorial](https://www.youtube.com/watch?v=Zsu16-SfaAg&t=82s) que seguía los siguientes pasos: 
+
+1º: Instalando los prerequisitos:
+```
+sudo apt-get install libhdf5-dev libhdf5-serial-dev libatlas-base-dev libjasper-dev libqtgui4 libqt4-test 
+```
+2: Instalando OpenCV 4 en Raspberry Pi
+```
+pip3 install opencv-contrib-python==4.1.0.25
+```
+En cuestión de pocos minutos, **opencv funcionaba correctamente**.
 
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
