@@ -137,6 +137,12 @@ pip3 install opencv-contrib-python==4.1.0.25
 ```
 En cuestión de pocos minutos, **opencv funcionaba correctamente**.
 
+Prueba de ello: 
+
+<p align="center">
+<img src="" width="40%" height="40%">
+</p>
+
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
 
