@@ -13,6 +13,7 @@ En este apartado se va a detallar los mínimos avances obtenidos según se desar
 2. [Octubre 2023](#octubre-2023)
 3. [Noviembre 2023](#noviembre-2023)
 4. [Febrero 2024](#febrero-2024)
+5. [Marzo 2024](#marzo-2024)
 
 ## Septiembre 2023
 
@@ -114,6 +115,10 @@ import cv2
 ## 29 Febrero 
 Tras la tutoría de hoy,Julio me ha recomendado cambiar el proceso de instalación de opencv. 
 Ahora estoy intentando hacerlo usando pip.
+
+# Marzo 2024
+## 2 Marzo
+Finalmente, tras varios intentos fallidos de instalación cuya duración era superior a las 2 horas y obteniendo los siguientes errores:
 
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
