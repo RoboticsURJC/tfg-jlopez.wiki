@@ -113,12 +113,19 @@ import cv2
 ```
 
 ## 29 Febrero 
-Tras la tutoría de hoy,Julio me ha recomendado cambiar el proceso de instalación de opencv. 
+Tras la tutoría de hoy, Julio me ha recomendado cambiar el proceso de instalación de opencv. 
 Ahora estoy intentando hacerlo usando pip.
 
 # Marzo 2024
 ## 2 Marzo
-Finalmente, tras varios intentos fallidos de instalación cuya duración era superior a las 2 horas y obteniendo los siguientes errores:
+Finalmente, tras varios intentos fallidos de instalación cuya duración era superior a las 2 horas ejecutando el siguiente comando: 
+ 
+```
+pip3 install opencv-python
+```
+Obtenía errores fatales de instalación (borré la terminal antes de tiempo por eso no los puedo mostrar)
+
+Decidí usar el siguiente [tutorial 
 
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
