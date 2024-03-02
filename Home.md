@@ -116,6 +116,8 @@ import cv2
 Tras la tutoría de hoy, Julio me ha recomendado cambiar el proceso de instalación de opencv. 
 Ahora estoy intentando hacerlo usando pip.
 
+Mientras tanto, he decidido cambiar mi forma de trabajar con la Raspberry y ahora en vez de usar un monitor de una tele con sus periféricos correspondientes, he decidido conectarme a través de la Raspberry usando VNC usando el siguiente [tutorial](https://www.youtube.com/watch?v=09fIAyeJi68): rápido y eficaz.
+
 # Marzo 2024
 ## 2 Marzo
 Finalmente, tras varios intentos fallidos de instalación cuya duración era superior a las 2 horas ejecutando el siguiente comando: 
@@ -140,7 +142,7 @@ En cuestión de pocos minutos, **opencv funcionaba correctamente**.
 Prueba de ello: 
 
 <p align="center">
-<img src="" width="40%" height="40%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/opencv_succesful.png" width="40%" height="40%">
 </p>
 
 # EVOLUCIÓN PROYECTO
