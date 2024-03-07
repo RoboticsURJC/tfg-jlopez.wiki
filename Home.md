@@ -173,9 +173,9 @@ Gracias a la ayuda de mi padre, pudimos hacer una estructura de metal temporal (
 
 Decidí dejarla en una posición de 90 grados con respecto al suelo para luego ir dejandola a mi gusto para que se vea más o menos el suelo.
 
-Sabiendo que los parámetros intrínsecos calculados a partir de la documentación son: 
+Sabiendo los [parámetros intrínsecos teóricos](#parámetros-intrínsecos-teóricos) 
 
-### primer intento de calibración (90 grados)
+### Primer intento de calibración (vertical)
 
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/gifs/cal1%20.gif" width="40%" height="40%">
@@ -183,28 +183,25 @@ Sabiendo que los parámetros intrínsecos calculados a partir de la documentaci�
   Salida de process.py.
 </p>
 
-Los valores finales obtenidos son: 
-
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/calibration/cal1values.png" width="40%" height="40%">
 <br>
   Valores de parámetros intrínsecos y la matriz de distorsión.
 </p>
 
-### segundo intento de calibración (90 grados)
+Como podemos ver los valores teóricos de la calibración no concuerdan ni tampoco con los del video.
+
+## 7 de Marzo
+### Segundo intento de calibración (vertical)
 El objetivo de probarlo una segunda vez es para comprobar si el problema era la luz. 
 
-imagnen cámara al revés 
 
-imagen estructura 
-cambiar la cámara 
 
-explicar que la estructura es distinta debido a que para lo del modelo pin hole se necesita que apunte la cámara hacia el suelo 
+### Tercer intento de calibración (horizontal)
+El objetivo de probarlo una tercera vez pero en este caso ya apuntando la cámara hacia el suelo. 
 
-1º prueba de los parámetros intrínsecos recta cámara.
-2º prueba de los parámetros intrínsecos mirando hacia abajo la cámara. 
 
- 
+
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
 
@@ -219,6 +216,7 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
    - [Hipótesis suelo](#hipótesis-suelo)
    - [Modelo Pin Hole](#modelo-pin-hole)
       * [Parámetros intrínsecos](#parámetros-intrínsecos)
+        - [Teóricos](#parámetros-intrínsecos-teóricos)
       * [Parámetros extrínsecos](#parámetros-extrínsecos)
 3. [Otras opciones a futuro](#otras-opciones-a-futuro)
 4. [Estructura de la memoria](#estructura-de-la-memoria)
@@ -336,7 +334,7 @@ De las páginas de documentación podemos obtener la siguiente información:
 Las fuentes consultadas son las siguientes: [Elinux](https://elinux.org/Rpi_Camera_Module#Technical_Parameters_.28v.2_board.29), [Spiedigitallibrary](https://www.spiedigitallibrary.org/journals/journal-of-electronic-imaging/volume-26/issue-01/013014/Laying-the-foundation-to-use-Raspberry-Pi-3-V2-camera/10.1117/1.JEI.26.1.013014.full?SSO=1#_=_), [Waveshare](https://www.waveshare.com/rpi-camera-v2.htm?sku=11633) y [Pi supply](https://uk.pi-supply.com/products/raspberry-pi-camera-board-v2-1-8mp-1080p)
 
 Los parámetros intrínsecos calculados a partir de la documentación son: 
-
+##### Parámetros intrínsecos teóricos
 
 #### Parámetros extrínsecos 
 
