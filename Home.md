@@ -209,8 +209,27 @@ El objetivo de probarlo una segunda vez es para comprobar si el problema era la 
   Valores de parámetros intrínsecos y la matriz de distorsión.
 </p>
 
+Debido a que las condiciones de luz no eran el problema, ya que se puede ver que han mejorado con respecto al test1 pero que los valores son similares a los del test1.
+Decidí indagar de nuevo en el código de calibration.py y de processing.py. 
+He descubierto lo siguiente: 
+
+```python
+cap.set(cv2.CAP_PROP_FRAME_WIDTH, 640)
+cap.set(cv2.CAP_PROP_FRAME_HEIGHT,480)
+cap.set(cv2.CAP_PROP_FPS,40)
+```
+Fijan la resolución y los FPS de la cámara. Se fija este valor porque si fueran valores mayores tardaría demasiado en procesarse las imágenes y los FPS decrecerían. Sin embargo, esto  genera un compromiso: si quiero agilidad (mayor número de FPS), las dimensiones de la cámara disminuyen (no tendría toda la visibilidad completa). Sólo tenemos esta [franja](https://picamera.readthedocs.io/en/release-1.13/fov.html?highlight=calibration#sensor-modes): 
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/sensor_area_2.jpg" width="50%" height="50%">
+<br>
+  Visión vs agilidad.
+</p> 
+
+Sólo nos quedaríamos con la franja morada. 
 
 ### Tercer intento de calibración (vertical)
+Así que decidí calibrar de nuevo alejando la cámara para que la mayoría se centrase en la franja morada descrita anteriormente. 
 
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/gifs/cal3.gif" width="40%" height="40%">
@@ -224,7 +243,7 @@ El objetivo de probarlo una segunda vez es para comprobar si el problema era la 
   Valores de parámetros intrínsecos y la matriz de distorsión.
 </p> 
 
-
+De nuevo los valores no coinciden pero estos se asemejan más a los del vídeo. Así que voy a calcular de nuevo los teóricos ya que yo creo que los valores de fijar la resolución influyen en sus parámetros intrínsecos.   
 
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
