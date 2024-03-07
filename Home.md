@@ -145,10 +145,16 @@ Prueba de ello:
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/opencv_succesful.png" width="40%" height="40%">
 </p>
 
-Hace semanas de este [tutorial](https://www.youtube.com/watch?v=XFBKwme5HYk) extraje el código correspondiente a la calibración y al procesamiento para obtener los parámetros intrínsecos y la matriz de distorsión para poder probar el código en mi raspberry. 
+Hace semanas de este [tutorial](https://www.youtube.com/watch?v=XFBKwme5HYk) extraje el código correspondiente a la **calibración** y al **procesamiento** para obtener los parámetros intrínsecos y la matriz de distorsión para poder probar el código en mi raspberry. 
 
-Hoy lo he podido probar pero debido a la instalación de la cámara, la imagen se muestra al revés: 
+Hoy lo he podido probar pero debido a la instalación de la cámara, la imagen se muestra al revés
 
+## 4 Marzo
+Finalmente descubrí cómo antes de operar con la cámara, darle la vuelta a la imagen con el siguiente trozo de código: 
+
+```python
+flipped_frame = cv2.flip(frame,0)
+```
 imagnen cámara al revés 
 
 imagen estructura 
