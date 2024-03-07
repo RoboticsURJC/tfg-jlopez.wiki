@@ -150,11 +150,50 @@ Hace semanas de este [tutorial](https://www.youtube.com/watch?v=XFBKwme5HYk) ext
 Hoy lo he podido probar pero debido a la instalación de la cámara, la imagen se muestra al revés
 
 ## 4 Marzo
-Finalmente descubrí cómo antes de operar con la cámara, darle la vuelta a la imagen con el siguiente trozo de código: 
-
+Finalmente descubrí cómo antes de operar con la cámara, darle la vuelta a la imagen con la siguiente función: 
 ```python
 flipped_frame = cv2.flip(frame,0)
 ```
+Tras comprobar que funcionaba, decidí hacer el primer intento de calibración. 
+Para ello usé el código de [calibration.py](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/calibration/calibration.py) para obtener imágenes hasque se presiona la tecla q y el código de [process.py](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/calibration/calibration_images/test1/process.py) para detectar el patrón y obtener finalmente los valores de los parámetros intrínsecos y de la matriz de distorsión (que esta realmente no nos hace falta).
+Recuerdo que la idea inicial de este código lo obtuve de un [vídeo de youtube](https://www.youtube.com/watch?v=XFBKwme5HYk)
+
+Antes del probarlo, es necesario cambiar la estructura de la imagen debido a que tiene que apuntar hacia abajo para poder obtener el modelo pin hole de la cámara y asumir la hipótesis suelo.
+Gracias a la ayuda de mi padre, pudimos hacer una estructura de metal temporal (ya que el objetivo final esque sea de impresión 3D): 
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/old.jpg" width="30%" height="30%">
+<br>
+  Antigua estructura
+</p>
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/newvertical.jpg" width="30%" height="30%">
+<br>
+  Nueva estructura 90 grados respecto del suelo
+</p>
+
+Decidí dejarla en una posición de 90 grados con respecto al suelo para luego ir dejandola a mi gusto para que se vea más o menos el suelo.
+
+Sabiendo que los parámetros intrínsecos calculados a partir de la documentación son: 
+
+### primer intento de calibración (90 grados)
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/gifs/cal1%20.gif" width="40%" height="40%">
+<br>
+  Salida de process.py.
+</p>
+
+Los valores finales obtenidos son: 
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/calibration/cal1values.png" width="40%" height="40%">
+<br>
+  Valores de parámetros intrínsecos y la matriz de distorsión.
+</p>
+
+### segundo intento de calibración (90 grados)
+El objetivo de probarlo una segunda vez es para comprobar si el problema era la luz. 
+
 imagnen cámara al revés 
 
 imagen estructura 
