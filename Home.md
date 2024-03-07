@@ -96,7 +96,7 @@ Debido a que necesito conseguir el modelo Pin Hole, es necesario modificar la es
 Para ello el objetivo final es conseguir imprimir las piezas usando una impresora 3D pero por falta de recursos, de manera temporal usaré una [estructura de aluminio]() y cinta de doble cara para sujetar la cámara. 
 Además, estoy avanzando en el modelo pin hole y más concretamente con los [parámetros intrínsecos y la calibración de la cámara.](#parametros-intrínsecos)
   
-## 27 Febrero
+### 27 Febrero
 Primero usé un [tutorial](https://www.youtube.com/watch?v=QV1a1G4lL3U) pero no conseguía encontrar la solución al error que me aparecía y desistí a ese tutorial. También era una versión 3 a la 4 que es mi catual Raspberry. 
 Encontré [otro](https://www.youtube.com/watch?v=mBOfx-wRB2Q) y en este llegué al siguiente error cuando ejecutaba la siguiente línea:
 ```
@@ -112,14 +112,14 @@ Seguí el resto de pasos y todos fueron conseguidos con éxito pero al abrir un 
 import cv2
 ```
 
-## 29 Febrero 
+### 29 Febrero 
 Tras la tutoría de hoy, Julio me ha recomendado cambiar el proceso de instalación de opencv. 
 Ahora estoy intentando hacerlo usando pip.
 
 Mientras tanto, he decidido cambiar mi forma de trabajar con la Raspberry y ahora en vez de usar un monitor de una tele con sus periféricos correspondientes, he decidido conectarme a través de la Raspberry usando VNC usando el siguiente [tutorial](https://www.youtube.com/watch?v=09fIAyeJi68): rápido y eficaz.
 
-# Marzo 2024
-## 2 Marzo
+## Marzo 2024
+### 2 Marzo
 Finalmente, tras varios intentos fallidos de instalación cuya duración era superior a las 2 horas ejecutando el siguiente comando: 
  
 ```
@@ -149,7 +149,7 @@ Hace semanas de este [tutorial](https://www.youtube.com/watch?v=XFBKwme5HYk) ext
 
 Hoy lo he podido probar pero debido a la instalación de la cámara, la imagen se muestra al revés
 
-## 4 Marzo
+### 4 Marzo
 Finalmente descubrí cómo antes de operar con la cámara, darle la vuelta a la imagen con la siguiente función: 
 ```python
 flipped_frame = cv2.flip(frame,0)
@@ -193,7 +193,7 @@ Sabiendo los [parámetros intrínsecos teóricos](#parámetros-intrínsecos-teó
 
 Como podemos ver los valores teóricos de la calibración no concuerdan ni tampoco con los del video.
 
-## 7 de Marzo
+### 7 de Marzo
 ### Segundo intento de calibración (vertical)
 El objetivo de probarlo una segunda vez es para comprobar si el problema era la luz.
 
