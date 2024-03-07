@@ -195,12 +195,34 @@ Como podemos ver los valores teóricos de la calibración no concuerdan ni tampo
 
 ## 7 de Marzo
 ### Segundo intento de calibración (vertical)
-El objetivo de probarlo una segunda vez es para comprobar si el problema era la luz. 
+El objetivo de probarlo una segunda vez es para comprobar si el problema era la luz.
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/gifs/cal2.gif" width="40%" height="40%">
+<br>
+  Salida de process.py.
+</p>
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/calibration/cal2values.png" width="60%" height="60%">
+<br>
+  Valores de parámetros intrínsecos y la matriz de distorsión.
+</p>
 
 
+### Tercer intento de calibración (vertical)
 
-### Tercer intento de calibración (horizontal)
-El objetivo de probarlo una tercera vez pero en este caso ya apuntando la cámara hacia el suelo. 
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/gifs/cal3.gif" width="40%" height="40%">
+<br>
+  Salida de process.py.
+</p>
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/calibration/cal3values.png" width="60%" height="60%">
+<br>
+  Valores de parámetros intrínsecos y la matriz de distorsión.
+</p> 
 
 
 
