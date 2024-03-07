@@ -156,7 +156,9 @@ flipped_frame = cv2.flip(frame,0)
 ```
 Tras comprobar que funcionaba, decidí hacer el primer intento de calibración. 
 Para ello usé el código de [calibration.py](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/calibration/calibration.py) para obtener imágenes hasque se presiona la tecla q y el código de [process.py](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/calibration/calibration_images/test1/process.py) para detectar el patrón y obtener finalmente los valores de los parámetros intrínsecos y de la matriz de distorsión (que esta realmente no nos hace falta).
-Recuerdo que la idea inicial de este código lo obtuve de un [vídeo de youtube](https://www.youtube.com/watch?v=XFBKwme5HYk)
+Recuerdo que la idea inicial de este código lo obtuve de un [vídeo de youtube](https://www.youtube.com/watch?v=XFBKwme5HYk).
+
+Como tabla de ejedrez usé [una plantilla](https://github.com/tizianofiorenzani/how_do_drones_work/blob/master/opencv/ChessBoard_9x6.jpg)
 
 Antes del probarlo, es necesario cambiar la estructura de la imagen debido a que tiene que apuntar hacia abajo para poder obtener el modelo pin hole de la cámara y asumir la hipótesis suelo.
 Gracias a la ayuda de mi padre, pudimos hacer una estructura de metal temporal (ya que el objetivo final esque sea de impresión 3D): 
