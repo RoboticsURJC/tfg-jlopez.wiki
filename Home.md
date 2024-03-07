@@ -379,7 +379,7 @@ Los parámetros obtenidos son:
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/calibration/intrinsecosteorico.jpg" width="50%" height="50%">
 <br>
-  Esquema matrices del modelo Pin Hole.
+  Esquema matrices del modelo Pin Hole v1.
 </p>
 De las páginas de documentación podemos obtener la siguiente información:
 
