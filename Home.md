@@ -262,7 +262,8 @@ A lo largo de estos días he estado teniendo problemas con el hecho de encontrar
 <br>
   Esquema matrices del modelo Pin Hole v1.
 </p>
-Finalmente informándome en distintas fuentes de información como: [Multiple View Geometry in Computer Vision (a partir página 155)](),[photography](), entre otros pude finalmente encontrar los valores adecuados. Lo puedes ver [aquí](#parámetros-intrínsecos-teóricos)
+
+Finalmente informándome en distintas fuentes de información como: [Multiple View Geometry in Computer Vision (a partir página 155)](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/Richard_Hartley_Andrew_Zisserman-Multiple_View_Geometry_in_Computer_Vision-EN.pdf),[photography](https://photo.stackexchange.com/questions/97213/finding-focal-length-from-image-size-and-fov), entre otros pude finalmente encontrar los valores adecuados. Lo puedes ver[aquí](#parámetros-intrínsecos-teóricos).
 
 
 # EVOLUCIÓN PROYECTO
@@ -391,7 +392,7 @@ Los parámetros intrínsecos definen la geometría interna y la óptica de la c�
 
 ##### Parámetros intrínsecos teóricos
 
-Las fuentes consultadas son las siguientes: [Elinux](https://elinux.org/Rpi_Camera_Module#Technical_Parameters_.28v.2_board.29), [Spiedigitallibrary](https://www.spiedigitallibrary.org/journals/journal-of-electronic-imaging/volume-26/issue-01/013014/Laying-the-foundation-to-use-Raspberry-Pi-3-V2-camera/10.1117/1.JEI.26.1.013014.full?SSO=1#_=_), [Waveshare](https://www.waveshare.com/rpi-camera-v2.htm?sku=11633) y [Pi supply](https://uk.pi-supply.com/products/raspberry-pi-camera-board-v2-1-8mp-1080p), [Multiple View Geometry in Computer Vision (a partir página 155)](),
+Las fuentes consultadas son las siguientes: [Elinux](https://elinux.org/Rpi_Camera_Module#Technical_Parameters_.28v.2_board.29), [Spiedigitallibrary](https://www.spiedigitallibrary.org/journals/journal-of-electronic-imaging/volume-26/issue-01/013014/Laying-the-foundation-to-use-Raspberry-Pi-3-V2-camera/10.1117/1.JEI.26.1.013014.full?SSO=1#_=_), [Waveshare](https://www.waveshare.com/rpi-camera-v2.htm?sku=11633) y [Pi supply](https://uk.pi-supply.com/products/raspberry-pi-camera-board-v2-1-8mp-1080p), [Multiple View Geometry in Computer Vision (a partir página 155)](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/Richard_Hartley_Andrew_Zisserman-Multiple_View_Geometry_in_Computer_Vision-EN.pdf),
 
 Los valores finalmente obtenidos son: 
 añadir imagen con los cálculos 
@@ -400,8 +401,13 @@ añadir imagen con los cálculos
 
 Para poder obtenerlos necesitamos mirar sus páginas de [documentación](https://github.com/RoboticsURJC/tfg-jlopez/wiki/C%C3%A1mara) y calcularlo usando normalmente un patrón estilo tablero de ajedrez que está bien definido. 
 Para poder conseguirlo se va a aplicar algún [algoritmo](https://www.youtube.com/watch?v=QV1a1G4lL3U) de los ya hechos.
-De todas las calibraciones, finalmente nos quedamos con los siguientes valores: 
-Añadir captura de pantalla
+De todas las calibraciones, finalmente nos quedamos con la media de los 10 últimos tests: 
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/calibration/intrinsicmedia.png" width="50%" height="50%">
+<br>
+  Matriz media de intrínsecos.
+</p>
 
 Podemos ver que lo teórico difiere de la realidad ya que existen muchos factores que pueden influir y auque el fabricante decida poner unos valores,cada cámara termina teniendo los suyos propios. 
 
