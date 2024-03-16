@@ -155,12 +155,12 @@ Finalmente descubrí cómo antes de operar con la cámara, darle la vuelta a la 
 flipped_frame = cv2.flip(frame,0)
 ```
 Tras comprobar que funcionaba, decidí hacer el primer intento de calibración. 
-Para ello usé el código de [calibration.py](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/calibration/calibration.py) para obtener imágenes hasque se presiona la tecla q y el código de [process.py](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/calibration/calibration_images/test1/process.py) para detectar el patrón y obtener finalmente los valores de los parámetros intrínsecos y de la matriz de distorsión (que esta realmente no nos hace falta).
+Para ello usé el código de [calibration.py](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/camera/calibration/calibration.py) para obtener imágenes en un bucle infinito cada 30 FPS y el código de [process.py](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/camera/calibration/process.py) para detectar el patrón y obtener finalmente los valores de los parámetros intrínsecos y de la matriz de distorsión (que esta realmente no nos hace falta).
 Recuerdo que la idea inicial de este código lo obtuve de un [vídeo de youtube](https://www.youtube.com/watch?v=XFBKwme5HYk).
 
 Como tabla de ejedrez usé [una plantilla](https://github.com/tizianofiorenzani/how_do_drones_work/blob/master/opencv/ChessBoard_9x6.jpg)
 
-Antes del probarlo, es necesario cambiar la estructura de la imagen debido a que tiene que apuntar hacia abajo para poder obtener el modelo pin hole de la cámara y asumir la hipótesis suelo.
+Antes del probarlo, es necesario cambiar la estructura de la cámara  debido a que tiene que apuntar hacia abajo para poder obtener el modelo pin hole de la cámara y asumir la hipótesis suelo.
 Gracias a la ayuda de mi padre, pudimos hacer una estructura de metal temporal (ya que el objetivo final esque sea de impresión 3D): 
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/old.jpg" width="30%" height="30%">
@@ -177,6 +177,7 @@ Decidí dejarla en una posición de 90 grados con respecto al suelo para luego i
 
 Sabiendo los [parámetros intrínsecos teóricos](#parámetros-intrínsecos-teóricos) 
 
+Hice 3 calibraciones con la cámara en horizontal y haciendo distintas pruebas
 ### Primer intento de calibración (vertical)
 
 <p align="center">
@@ -191,11 +192,8 @@ Sabiendo los [parámetros intrínsecos teóricos](#parámetros-intrínsecos-teó
   Valores de parámetros intrínsecos y la matriz de distorsión.
 </p>
 
-Como podemos ver los valores teóricos de la calibración no concuerdan ni tampoco con los del video.
-
 ### 7 de Marzo
 ### Segundo intento de calibración (vertical)
-El objetivo de probarlo una segunda vez es para comprobar si el problema era la luz.
 
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/gifs/cal2.gif" width="40%" height="40%">
@@ -209,7 +207,6 @@ El objetivo de probarlo una segunda vez es para comprobar si el problema era la 
   Valores de parámetros intrínsecos y la matriz de distorsión.
 </p>
 
-Debido a que las condiciones de luz no eran el problema, ya que se puede ver que han mejorado con respecto al test1 pero que los valores son similares a los del test1.
 Decidí indagar de nuevo en el código de calibration.py y de processing.py. 
 He descubierto lo siguiente: 
 
@@ -229,7 +226,6 @@ Fijan la resolución y los FPS de la cámara. Se fija este valor porque si fuera
 Sólo nos quedaríamos con la franja morada. 
 
 ### Tercer intento de calibración (vertical)
-Así que decidí calibrar de nuevo alejando la cámara para que la mayoría se centrase en la franja morada descrita anteriormente. 
 
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/gifs/cal3.gif" width="40%" height="40%">
@@ -243,7 +239,21 @@ Así que decidí calibrar de nuevo alejando la cámara para que la mayoría se c
   Valores de parámetros intrínsecos y la matriz de distorsión.
 </p> 
 
-De nuevo los valores no coinciden pero estos se asemejan más a los del vídeo. Así que voy a calcular de nuevo los teóricos ya que yo creo que los valores de fijar la resolución influyen en sus parámetros intrínsecos.   
+Estos 3 tests se almacenan en [Oldtests](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/camera/calibration/oldtests) y algunas de sus imágenes han sido eliminadas porque no se permitía que se subiesen al repo. 
+ 
+### 13-16 de Marzo
+
+Tras hacer estas pruebas decidí hacer una batería de 10 tests más (llamados como [Validtests](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/camera/calibration/validtests)) pero en esta ocasión con la cámara apuntando hacia el suelo (aunque no importaba porque en este caso los intrínsecos no varían aunque se cambie la posición de la cámara).
+
+El código de process.py fue modificado para que los valores de la matriz de intrínsecos fueran guardados en un .txt. 
+
+Tras los 10 tests, decidí únicamente almacenar en Validtests los .txt ya que las imágenes ocupan mucho espacio. Sin embargo, dentro de la propia Raspberry Pi he dejado una copia original con todas las imágenes; por si es necesario volver a consultar cualquier cosa. 
+
+Finalmente, de esas 10 pruebas pude calcular el valor medio final que lo podéis comprobar ejecutando [meanintrinsicmatrix.py](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/camera/calibration/validtests/meanintrisicmatrix.py): 
+```
+python3 meanintrinsicmatrix.py
+```
+
 
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
