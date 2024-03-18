@@ -395,7 +395,12 @@ Los parámetros intrínsecos definen la geometría interna y la óptica de la c�
 Las fuentes consultadas son las siguientes: [Elinux](https://elinux.org/Rpi_Camera_Module#Technical_Parameters_.28v.2_board.29), [Spiedigitallibrary](https://www.spiedigitallibrary.org/journals/journal-of-electronic-imaging/volume-26/issue-01/013014/Laying-the-foundation-to-use-Raspberry-Pi-3-V2-camera/10.1117/1.JEI.26.1.013014.full?SSO=1#_=_), [Waveshare](https://www.waveshare.com/rpi-camera-v2.htm?sku=11633) y [Pi supply](https://uk.pi-supply.com/products/raspberry-pi-camera-board-v2-1-8mp-1080p), [Multiple View Geometry in Computer Vision (a partir página 155)](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/Richard_Hartley_Andrew_Zisserman-Multiple_View_Geometry_in_Computer_Vision-EN.pdf),
 
 Los valores finalmente obtenidos son: 
-añadir imagen con los cálculos 
+
+<p align="center">
+<a href="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/parametros_intrinsecos.pdf">
+  <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/calibration/intrinsecoteoricobueno.jpeg" width="50%" height="50%" alt="Parámetros intrínsecos teóricos">
+</a>
+</p>
 
 ##### Parámetros intrínsecos calibración
 
@@ -409,7 +414,7 @@ De todas las calibraciones, finalmente nos quedamos con la media de los 10 últi
   Matriz media de intrínsecos.
 </p>
 
-Podemos ver que lo teórico difiere de la realidad ya que existen muchos factores que pueden influir y auque el fabricante decida poner unos valores,cada cámara termina teniendo los suyos propios. 
+Podemos ver que lo teórico difiere de la realidad ya que existen muchos factores que pueden influir y aunque el fabricante decida poner unos valores,cada cámara termina teniendo los suyos propios. 
 
 #### Parámetros extrínsecos 
 Los parámetros extrínsecos relacionan los sistemas de referencia del **mundo real y la cámara**, describiendo la posición y orientación de la cámara en el sistema de coordenadas del mundo real.
