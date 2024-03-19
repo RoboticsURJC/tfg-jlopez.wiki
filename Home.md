@@ -402,6 +402,7 @@ Los valores finalmente obtenidos son:
 </a>
 </p>
 
+cx = 320 px y cy = 240 px
 ##### Parámetros intrínsecos calibración
 
 Para poder obtenerlos necesitamos mirar sus páginas de [documentación](https://github.com/RoboticsURJC/tfg-jlopez/wiki/C%C3%A1mara) y calcularlo usando normalmente un patrón estilo tablero de ajedrez que está bien definido. 
