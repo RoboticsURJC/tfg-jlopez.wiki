@@ -497,6 +497,7 @@ Finalmente el modelo pinHole quedaría así:
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/complete_pinhole.png" width="80%" height="80%">
 </p> 
 
+El código está en [pinhole.py](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/camera/pinhole.py)
 Aquí puedes ver ejemplos de tests que he hecho: 
 
 * **test 1:** 
