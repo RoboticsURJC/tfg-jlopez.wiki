@@ -494,14 +494,28 @@ Sin embargo para poder representar un punto en el eje y habrá que añadirle un 
 
 Finalmente el modelo pinHole quedaría así: 
 <p align="center">
-<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/complete_pinhole.png" width="50%" height="50%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/complete_pinhole.png" width="80%" height="80%">
 </p> 
 
-Aquí puedes ver ejemplos de 2 tests que he hecho: 
+Aquí puedes ver ejemplos de tests que he hecho: 
+
+* **test 1:** 
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/test1.png" width="80%" height="80%">
+</p> 
+En este test va al punto (90,0) (en mm) y comparando con la raya hecha en lápiz que se trataría del objetivo se asemeja mucho al punto deseado. 
+Yo creo que no es exacto ya que el valor de cx y cy no es el teórico.  
+
+
+* **test 2:** 
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/test2.png" width="80%" height="80%">
+</p> 
+En este test va al punto (90,50) (en mm) y comparando con la raya hecha en lápiz que se trataría del objetivo se asemeja mucho al punto deseado en el eje x pero en el eje y no se parece en nada a lo deseado. 
+Yo creo que lo del eje y es debido a que el campo de visión en el eje y no es recto. 
 
 
 Filtro de color ...
-
 
 ## Otras opciones a futuro
 - 2 cámaras (es por donde vamos a tirar) 
