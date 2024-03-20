@@ -265,6 +265,9 @@ A lo largo de estos días he estado teniendo problemas con el hecho de encontrar
 
 Finalmente informándome en distintas fuentes de información como: [Multiple View Geometry in Computer Vision (a partir página 155)](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/Richard_Hartley_Andrew_Zisserman-Multiple_View_Geometry_in_Computer_Vision-EN.pdf),[photography](https://photo.stackexchange.com/questions/97213/finding-focal-length-from-image-size-and-fov), entre otros pude finalmente encontrar los valores adecuados. Lo puedes ver[aquí](#parámetros-intrínsecos-teóricos).
 
+### 18-19 de Marzo
+A lo largo de estos días he estado trabajando con los [parámetros extrínsecos](#parámetros-extrínsecos) y haciendo las primeras pruebas del [modelo pinHole](#pruebas-modelo-pin-hole)
+
 
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
@@ -422,14 +425,82 @@ Podemos ver que lo teórico difiere de la realidad ya que existen muchos factore
 #### Parámetros extrínsecos 
 Los parámetros extrínsecos relacionan los sistemas de referencia del **mundo real y la cámara**, describiendo la posición y orientación de la cámara en el sistema de coordenadas del mundo real.
 
-Información más completa [aquí](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/07_VA_Geometr%C3%ADa_y_Calibraci%C3%B3n.pdf)
+Usando reglas podemos obtener los parámetros extrínsecos de la cámara: 
 
-añadir imágen de cómo está torcido y cómo funcionan los ejes: EXPLICARLO
+* **Traslación**: la cámara se encuentra a 11cm del suelo
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/height.jpg" width="50%" height="50%">
+</p>
 
+* **Rotación**: la rotación se produce sobre el eje y
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/rotation.jpg" width="50%" height="50%">
+</p>
+
+  Y por lo tanto en la matriz de extrínsecos la forma que sigue es la siguiente: 
+ 
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/roty.png" width="50%" height="50%">
+</p>
+
+ Usando un transportador podemos ver lo inclinado que se encuentra la cámara: 
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/cameradegrees.jpeg" width="50%" height="50%">
+</p>
+
+Referencias: [PDF visión](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/07_VA_Geometr%C3%ADa_y_Calibraci%C3%B3n.pdf) , [Multiple View Geometry in Computer Vision (a partir página 155)](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/Richard_Hartley_Andrew_Zisserman-Multiple_View_Geometry_in_Computer_Vision-EN.pdf),
 
 #### Pruebas modelo Pin Hole
 
-Cartulina, filtro de color....
+Para probar el modelo pinHole es necesario fijar las conversiones de las coordenadas (del mundo en mm y las de la cámara en px) para hacernos a la idea de si lo estamos haciendo bien o no. 
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/conversions_coords.jpg" width="50%" height="50%">
+</p>
+
+También usando reglas he estado calculando el campo de visión de la cámara en la vida real y podemos notar que el eje y no es completamente recto. 
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/environment.jpg" width="50%" height="50%">
+</p>
+
+Sabiendo ya la traslación y la rotación de la cámara podemos hacer las pruebas del modelo pinhole conseguido.
+
+Es importante teneren cuenta que al calcular el punto en 2D devolverá valores muy grandes en x,y,z y para obtener finalmente el punto 2D se normaliza dicho valor dividiendo x/z e y/z. 
+
+Si le pedía el punto (0,0,0) me tenía que devolver un punto en la esquina inferior derecha (como muestra las conversiones de coordenadas) pero me devolvía los valores de (311,231) los mismos valores que los centroides (cx,cy)
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/set_example.jpg" width="50%" height="50%">
+</p> 
+
+Otros valores también se notaban que estaban desplazados con respecto de (cx,cy)
+
+Ante un buen rato sin saber solucionarlo se me ocurrió hacer una regresión lineal pero tampoco tenía mucho sentido. 
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/linearx.png" width="50%" height="50%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/lineary.png" width="50%" height="50%">
+</p> 
+Primero se refiere a Xcamara(px) y el segundo en Ycamara(px)
+
+Finalmente tras variass pruebas se me ocurrió hacer un desplazamiento de los valores hacia la esquina inferior derecha 
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/move_point.jpg" width="50%" height="50%">
+</p> 
+Así quedarían finalmente los puntos. 
+
+Sin embargo para poder representar un punto en el eje y habrá que añadirle un signo negativo delante para poder situarlo en su lugar correcto. 
+
+Finalmente el modelo pinHole quedaría así: 
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/complete_pinhole.png" width="50%" height="50%">
+</p> 
+
+Aquí puedes ver ejemplos de 2 tests que he hecho: 
+
+
+Filtro de color ...
 
 
 ## Otras opciones a futuro
