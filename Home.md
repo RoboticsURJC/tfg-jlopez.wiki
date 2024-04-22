@@ -68,14 +68,14 @@ Acabo de crear **mi primer programa** y he comprobado que los motores de las rue
 Investigando por internet he encontrado varios ejemplos:
 
 - Reconstrucción en 3D usando un [brazo robótico](https://www.youtube.com/watch?v=6-d2MBIzApY)
-- Roznere, Monika, Philippos Mordohai, Ioannis Rekleitis, and Alberto Quattrini Li. "3-D Reconstruction Using Monocular Camera and Lights: Multi-View Photometric Stereo for Non-Stationary Robots." In 2023 IEEE International Conference on Robotics and Automation (ICRA), pp. 1026-1032. IEEE, 2023. (paper está descargado)
-- A Robotized Raspberry-Based System for Pothole 3D Reconstruction and Mapping (paper descargado)
+- Roznere, Monika, Philippos Mordohai, Ioannis Rekleitis, and Alberto Quattrini Li. [3-D Reconstruction Using Monocular Camera and Lights: Multi-View Photometric Stereo for Non-Stationary Robots.](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/3-D_Reconstruction_Using_Monocular_Camera_and_Lights_Multi-View_Photometric_Stereo_for_Non-Stationary_Robots.pdf) In 2023 IEEE International Conference on Robotics and Automation (ICRA), pp. 1026-1032. IEEE, 2023. 
+- [A Robotized Raspberry-Based System for Pothole 3D Reconstruction and Mapping](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/sensors-23-05860-v2.pdf) 
 
 ### 17-20 Febrero
 Son días de profundizar acerca de la hipótesis suelo, del modelo pin hole, de cambiar un poco el estilo de la wiki (estoy usando Markdown y los cambios los estoy subiendo en el apartado de **code** a Github y de hacer pruebas con la cámara y con los motores.
 
 Finalmente, a lo largo de esos días pude finalmente entender qué es la hipótesis suelo (en el mundo 3D la Z es 0).
-Gracias a recuperar apuntes de la asignatura de Visión Artificial, he podido refrescar conocimientos del mundo 3D y 2D. 
+Gracias a [recuperar apuntes de la asignatura de Visión Artificial](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/07_VA_Geometr%C3%ADa_y_Calibraci%C3%B3n.pdf), he podido refrescar conocimientos del mundo 3D y 2D. 
 En relación a la wiki, he creido más adecuado el reestructurar la información en 2 partes: [Diario](#diario) y [Evolución del proyecto](#evolucion-del-proyecto) y añadir sus respectivos índices.
 He podido hacer pruebas con los motores e investigar más acerca de los servo motores. Toda la información la tienes disponible [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Motores).
 
@@ -160,7 +160,7 @@ Recuerdo que la idea inicial de este código lo obtuve de un [vídeo de youtube]
 
 Como tabla de ejedrez usé [una plantilla](https://github.com/tizianofiorenzani/how_do_drones_work/blob/master/opencv/ChessBoard_9x6.jpg)
 
-Antes del probarlo, es necesario cambiar la estructura de la cámara  debido a que tiene que apuntar hacia abajo para poder obtener el modelo pin hole de la cámara y asumir la hipótesis suelo.
+Antes del probarlo, es necesario cambiar la estructura de la cámara debido a que tiene que apuntar hacia abajo para poder obtener el modelo pin hole de la cámara y asumir la hipótesis suelo.
 Gracias a la ayuda de mi padre, pudimos hacer una estructura de metal temporal (ya que el objetivo final esque sea de impresión 3D): 
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/old.jpg" width="30%" height="30%">
@@ -215,7 +215,7 @@ cap.set(cv2.CAP_PROP_FRAME_WIDTH, 640)
 cap.set(cv2.CAP_PROP_FRAME_HEIGHT,480)
 cap.set(cv2.CAP_PROP_FPS,40)
 ```
-Fijan la resolución y los FPS de la cámara. Se fija este valor porque si fueran valores mayores tardaría demasiado en procesarse las imágenes y los FPS decrecerían. Sin embargo, esto  genera un compromiso: si quiero agilidad (mayor número de FPS), las dimensiones de la cámara disminuyen (no tendría toda la visibilidad completa). Sólo tenemos esta [franja](https://picamera.readthedocs.io/en/release-1.13/fov.html?highlight=calibration#sensor-modes): 
+Fijan la resolución y los FPS de la cámara. Se fija este valor porque si fueran valores mayores tardaría demasiado en procesarse las imágenes y los FPS decrecerían. Sin embargo, esto genera un compromiso: si quiero agilidad (mayor número de FPS), las dimensiones de la cámara disminuyen (no tendría toda la visibilidad completa). Sólo tenemos esta [franja](https://picamera.readthedocs.io/en/release-1.13/fov.html?highlight=calibration#sensor-modes): 
 
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/sensor_area_2.jpg" width="50%" height="50%">
@@ -263,7 +263,7 @@ A lo largo de estos días he estado teniendo problemas con el hecho de encontrar
   Esquema matrices del modelo Pin Hole v1.
 </p>
 
-Finalmente informándome en distintas fuentes de información como: [Multiple View Geometry in Computer Vision (a partir página 155)](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/Richard_Hartley_Andrew_Zisserman-Multiple_View_Geometry_in_Computer_Vision-EN.pdf),[photography](https://photo.stackexchange.com/questions/97213/finding-focal-length-from-image-size-and-fov), entre otros pude finalmente encontrar los valores adecuados. Lo puedes ver[aquí](#parámetros-intrínsecos-teóricos).
+Finalmente informándome en distintas fuentes de información como: "Multiple View Geometry in Computer Vision" (a partir página 155),[photography](https://photo.stackexchange.com/questions/97213/finding-focal-length-from-image-size-and-fov), entre otros pude finalmente encontrar los valores adecuados. Lo puedes ver[aquí](#parámetros-intrínsecos-teóricos).
 
 ### 18-19 de Marzo
 A lo largo de estos días he estado trabajando con los [parámetros extrínsecos](#parámetros-extrínsecos) y haciendo las primeras pruebas del [modelo pinHole](#pruebas-modelo-pin-hole)
