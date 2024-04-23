@@ -383,6 +383,8 @@ Al mismo tiempo hacía medidas del entorno en la vida real.
 
 Aquí puedes ver ejemplos del código. Los valores no son exactos pero tienen mejor pinta que los obtenidos de pinhole.py
 
+<iframe width="560" height="315" src="https://www.youtube.com/watch?v=npwgAJSrdv8" frameborder="0" allowfullscreen></iframe>
+
 </details>
 
 ## Abril 
