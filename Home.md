@@ -371,22 +371,30 @@ Lo incluyo para hacer un exhaustivo seguimiento de este proyecto.
  
 ### 20-25 Marzo
 
+Tras la tutoría y darme cuenta que el enfoque que estaba llevando no era el correcto, decidí cambiar mi visión y estudiar el código del profe para poder entender cómo lo había hecho o al menos saber cómo hacerlo. 
+
+El primer consejo que recibí y apliqué fue el de crear un filtro que detectase patrones de color. De ese filtro obtener sus coordenadas en píxeles, pasarlas a las del frame de la cámara y finalmente realizar su retroproyección. Todo este código lo hice yo. 
+
+Para realizarlo, hice varias versiones de ello: [pinhole2.py]() y [pinhole3.py]()
+
+Sin embargo, no terminé de entenderlo y decidí partir de un ejemplo de Julio para poder entenderlo. Todo el contenido está en [cameraPibot]()
+
+Al mismo tiempo hacía medidas del entorno en la vida real. 
+
+Aquí puedes ver ejemplos del código. Los valores no son exactos pero tienen mejor pinta que los obtenidos de pinhole.py
+
 </details>
-
-## Abril 2024
-
-### 4-21 Abril 
-Cartulina, la estructura
-
-### 22 Abril: Tutoría con Jose Miguel 
-
 
 
 <details>
 <summary>¡Despliégame!</summary>
 
 <br></br>
-Aquí el contenido de abril
+
+### 4-21 Abril 
+Cartulina, la estructura
+
+### 22 Abril: Tutoría con Jose Miguel 
 
 </details>
 
