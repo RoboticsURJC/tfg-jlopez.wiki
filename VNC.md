@@ -26,7 +26,9 @@ Esto no es 100% seguro por lo que es necesario encontrar una solución:
 
 - Otra opción y es la que estoy usando es **mirar dentro de mi red WIFI** qué IP se ha asignado a cada dispositivo: 
      *  Cuando estoy fuera de casa, uso mi teléfono como de router y lo puedo mirar.
-INCLUIR FOTO 
+
      *  Dentro de casa tengo una red Mesh que la puedo controlar desde mi movil y puedo ver qué IP está disponible.
 
-INCLUIR FOTO 
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/Tenda%20WiFi.jpg" width="40%" height="40%">
+</p> 
