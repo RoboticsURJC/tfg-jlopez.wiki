@@ -325,7 +325,7 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
       * [Impresión 3D](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#impresión-3d)
 2. Software
    - [Modelo Pin Hole](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Modelo-Pin-Hole)
-      * [Parámetros intrínsecos](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Modelo-Pin-Hole)#parámetros-intrínsecos)
+      * [Parámetros intrínsecos](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Modelo-Pin-Hole#parámetros-intrínsecos)
         - [Teóricos](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Modelo-Pin-Hole#parámetros-intrínsecos-teóricos)
         - [Prácticos](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Modelo-Pin-Hole#parámetros-intrínsecos-prácticos)
       * [Parámetros extrínsecos](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Modelo-Pin-Hole#parámetros-extrínsecos)
