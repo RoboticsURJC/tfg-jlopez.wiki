@@ -301,6 +301,7 @@ Finalmente informándome en distintas fuentes de información como: "Multiple Vi
 ### 18-19 de Marzo
 A lo largo de estos días he estado trabajando con los [parámetros extrínsecos](#parámetros-extrínsecos) y haciendo las primeras pruebas del [modelo pinHole](#pruebas-modelo-pin-hole)
 
+También estuve haciendo la siguiente [investigación FALLIDA](), pero bueno, es un avance. 
 </details>
 
 ## Abril 2024
