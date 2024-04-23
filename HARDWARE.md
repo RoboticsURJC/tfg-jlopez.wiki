@@ -1,5 +1,3 @@
-## Hardware
-
 ### Materiales
 
 <p align="center">
