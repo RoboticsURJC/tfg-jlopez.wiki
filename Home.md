@@ -7,15 +7,20 @@ Has llegado al apartado de mi wiki que usaré para ir contando todo el proceso q
 Se va a dividir a su vez en 2 apartados muy importantes: 
 
 # DIARIO 
-En este apartado se va a detallar los mínimos avances obtenidos según se desarrolla la investigación.
+En este apartado se va a detallar los mínimos avances obtenidos según se desarrolla la investigación. 
+Dentro de cada desplegable podrás encontrar toda la información al respecto. 
 
 1. [Septiembre 2023](#septiembre-2023)
 2. [Octubre 2023](#octubre-2023)
 3. [Noviembre 2023](#noviembre-2023)
 4. [Febrero 2024](#febrero-2024)
 5. [Marzo 2024](#marzo-2024)
+6. [Abril 2024](#abril-2024)
 
 ## Septiembre 2023
+
+<details>
+<summary>¡Despliégame!</summary>
 
 Primero de todo contaros que tengo un problema: me gustan todas las ramas de la robótica y nose hacia dónde enfocarme; por lo que, se está complicando la decisión final del tema de mi TFG. Sin embargo, lo que sí que no puedo discutir es acerca de que me gustaría proporcionar una solución low-cost a la sociedad. 
 Me gustaría tomar alguna de las siguientes líneas:
@@ -23,7 +28,13 @@ Me gustaría tomar alguna de las siguientes líneas:
 *   **Agricultura:** Vengo de un pueblo, el campo y los cultivos han sido algo muy presente en mi entorno: el campo está a pocos metros de mi casa. Para poder hacer pruebas, tengo un amigo con tierras y me permite hacer pruebas allí.
 *   **Espacio:** Me apasiona el espacio y siempre he soñado con trabajar para la NASA. Sin embargo, veo más complicado poder encontrar aplicaciones e información necesaria para poder tirar hacia esta rama. 
 
+</details>
+
 ## Octubre 2023
+
+<details>
+<summary>¡Despliégame!</summary>
+
 Todavía sigo indecisa con cerrar un tema en concreto para poder empezar a tope con el TFG pero este mes me tengo que decidir sí o sí. 
 
 Hasta ahora he encontrado las siguientes posibles aplicaciones/lineas de investigación de los siguientes temas: 
@@ -37,7 +48,13 @@ Conferencia: Villafranca del Castillo - Machine Learning meets galaxy classifica
 
 *   **Otras aplicaciones:** Otra opción que me ha llamado la atención es el uso de un robot low-cost y conseguir hacer reconstrucción en 3D. Me ha llamado la atención y me ha pasado un enlace de una persona importante en este campo pero usando un robot de mejor calidad. Se llama [Andrew Davison](https://www.doc.ic.ac.uk/~ajd/publications.html)
 
-## Noviembre 2023 
+</details>
+
+## Noviembre 2023
+
+<details>
+<summary>¡Despliégame!</summary>
+
 Este mes está siendo muy agobiante porque hay muchas prácticas que entregar y también exámenes pero bueno, es lo común en esta época. A pesar de todo esto creo que YA tengo claro qué tema voy a realizar y con el que creo que voy a aprender mucho y también va a provocarme algún dolor de cabeza, pero bueno me gustan los retos y las ganas no me van a faltar. 
 
 Finalmente el tema decidido va a ser: RECONSTRUCCIÓN 3D (de todo el entorno o solo objetos: me lo tengo que pensar) USANDO UN ROBOT MÓVIL LOW-COST para profundizar en el conocimiento de técnicas de reconstrucción y poder ver el potencial que podemos sacar de un robot low cost y así poder conseguir facilitar el conocimiento a gente que no disponga de grandes recursos (como soy yo). 
@@ -54,7 +71,12 @@ Pensé 2 prototipos que dependiendo del objetivo final se parecerá más a uno u
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/prototipo_sin_laser.jpeg" width="40%" height="60%">
 </p>
 
+</details>
+
 ## Febrero 2024
+
+<details>
+<summary>¡Despliégame!</summary>
 
 Tras 2 meses cargados por la exigencia de 4º de carrera y provocando el impedimento de continuar con el proyecto, vuelvo con más ganas que nunca para llevar a cabo este proyecto. 
 
@@ -118,7 +140,13 @@ Ahora estoy intentando hacerlo usando pip.
 
 Mientras tanto, he decidido cambiar mi forma de trabajar con la Raspberry y ahora en vez de usar un monitor de una tele con sus periféricos correspondientes, he decidido conectarme a través de la Raspberry usando VNC usando el siguiente [tutorial](https://www.youtube.com/watch?v=09fIAyeJi68): rápido y eficaz.
 
+</details>
+
 ## Marzo 2024
+
+<details>
+<summary>¡Despliégame!</summary>
+
 ### 2 Marzo
 Finalmente, tras varios intentos fallidos de instalación cuya duración era superior a las 2 horas ejecutando el siguiente comando: 
  
@@ -268,6 +296,15 @@ Finalmente informándome en distintas fuentes de información como: "Multiple Vi
 ### 18-19 de Marzo
 A lo largo de estos días he estado trabajando con los [parámetros extrínsecos](#parámetros-extrínsecos) y haciendo las primeras pruebas del [modelo pinHole](#pruebas-modelo-pin-hole)
 
+</details>
+
+## Abril 2024
+
+<details>
+<summary>¡Despliégame!</summary>
+
+Aquí el contenido de abril
+</details>
 
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
