@@ -344,6 +344,10 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
 </p>
 
 #### Raspberry pi 4 
+
+<details>
+<summary></summary>
+
 **Conexiones placa**
 
 Para poder comprobar todas las conexiones de la raspberry pi 4 se podrá hacer ejecutando el comando:
@@ -373,6 +377,8 @@ Resultado final:
 </p>
 
 Finalmente, Julio me recomendó quitar el empalme debido a que los motores se pueden quedar sin amperaje.  
+
+</details>
 
 #### [Motores](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Motores)
 
