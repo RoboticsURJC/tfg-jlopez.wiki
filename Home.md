@@ -382,18 +382,18 @@ Sin embargo, no terminé de entenderlo y decidí partir de un ejemplo de Julio p
 Al mismo tiempo hacía medidas del entorno en la vida real. 
 
 <p align="center">
-<img src="imagen teléfono" width="80%" height="80%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/rwm1.jpg" width="80%" height="80%">
 
-<img src="imagen teléfono" width="80%" height="80%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/rwm2.jpg" width="80%" height="80%">
 
-<img src="imagen teléfono" width="80%" height="80%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/rwm3.jpg" width="80%" height="80%">
 </p> 
 
 Aquí puedes ver ejemplos del código. Los valores no son exactos pero tienen mejor pinta que los obtenidos de pinhole.py
 
 
 <p align="center">
-<img src="imagen ordenador" width="80%" height="80%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/ejemploscamerapibot.png" width="80%" height="80%">
 </p> 
 
 <p align="center">
