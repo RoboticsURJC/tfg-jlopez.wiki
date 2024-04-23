@@ -375,9 +375,9 @@ Tras la tutoría y darme cuenta que el enfoque que estaba llevando no era el cor
 
 El primer consejo que recibí y apliqué fue el de crear un filtro que detectase patrones de color. De ese filtro obtener sus coordenadas en píxeles, pasarlas a las del frame de la cámara y finalmente realizar su retroproyección. Todo este código lo hice yo. 
 
-Para realizarlo, hice varias versiones de ello: [pinhole2.py]() y [pinhole3.py]()
+Para realizarlo, hice varias versiones de ello: [pinhole2.py](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/camera/pinhole2.py) y [pinhole3.py](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/camera/pinhole3.py)
 
-Sin embargo, no terminé de entenderlo y decidí partir de un ejemplo de Julio para poder entenderlo. Todo el contenido está en [cameraPibot]()
+Sin embargo, no terminé de entenderlo y decidí partir de un ejemplo de Julio para poder entenderlo. Todo el contenido está en **[cameraPibot]**(https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/camera/cameraPibot)
 
 Al mismo tiempo hacía medidas del entorno en la vida real. 
 
@@ -389,22 +389,14 @@ Al mismo tiempo hacía medidas del entorno en la vida real.
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/rwm3.jpg" width="80%" height="80%">
 </p> 
 
-Aquí puedes ver ejemplos del código. Los valores no son exactos pero tienen mejor pinta que los obtenidos de pinhole.py
-
+Aquí puedes ver un ejemplo de la ejecución. Los valores no son exactos pero tienen mejor pinta que los obtenidos de pinhole.py
 
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/ejemploscamerapibot.png" width="80%" height="80%">
 </p> 
 
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=npwgAJSrdv8">
-    <img src="https://img.youtube.com/vi/npwgAJSrdv8/0.jpg" alt="Demo del proyecto">
-  </a>
-<br></br>
-El video está al x2
-</p>
 
-
+ EL ORDEN DELOS EJES (tanto mundo real como el 2d) -> INCLUIR DIBUJO AL RESPECTO DE COMO CREE JULIO -> SI LO CONSIGO INCLUIR LO EN LA PARTE DE EVOLUCIÓN DEL PROYECTO
 </details>
 
 ## Abril 
@@ -414,9 +406,31 @@ El video está al x2
 
 <br></br>
 ### 4-21 Abril 
-Cartulina, la estructura
 
+Tuve que cambiar la cámara que dejó de funcionar
+Incluir gif de la cartulina,
+
+El video ya incluye la cuadrícula
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=npwgAJSrdv8">
+    <img src="https://img.youtube.com/vi/npwgAJSrdv8/0.jpg" alt="Demo del proyecto">
+  </a>
+<br></br>
+El video está al x2
+</p>
+
+como los valores no me coinciden y tras buscar info sigo sin conseguir nada, pido ayuda a Jose Miguel
+ explicar la estructura cómo se ha modificado ( tornillos, velcro, agujero metal para poner del derecho la cámara ...) -> incluir imagen del wip y de la estrutura final
+
+La cámara está al derecho 
 ### 22 Abril: Tutoría con Jose Miguel 
+
+Otra opción me dio: 
+- Aplicar matriz de distorsión (skew)
+- Incluir el libro de referencias de Jose Miguel y leer lo detenidamente
+- hacer de pixeles a 3d obteniendo la z y sacando la regla de 3 
+- hacer un urdf 
+- aprender sobre las tf 
 
 </details>
 
