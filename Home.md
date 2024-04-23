@@ -22,6 +22,7 @@ Dentro de cada desplegable podrás encontrar toda la información al respecto.
 <details>
 <summary>¡Despliégame!</summary>
 
+<br></br>
 Primero de todo contaros que tengo un problema: me gustan todas las ramas de la robótica y nose hacia dónde enfocarme; por lo que, se está complicando la decisión final del tema de mi TFG. Sin embargo, lo que sí que no puedo discutir es acerca de que me gustaría proporcionar una solución low-cost a la sociedad. 
 Me gustaría tomar alguna de las siguientes líneas:
 *   **Educación:** Desde pequeña siempre me ha gustado la docencia y el arte de saber enseñar. De siempre me ha gustado hablar y poder transmitir mis conocimientos al resto de personas. Para poder hacer pruebas, en mi antiguo instituto me han dado la oportunidad de poder hacerlas allí.
@@ -35,6 +36,7 @@ Me gustaría tomar alguna de las siguientes líneas:
 <details>
 <summary>¡Despliégame!</summary>
 
+<br></br>
 Todavía sigo indecisa con cerrar un tema en concreto para poder empezar a tope con el TFG pero este mes me tengo que decidir sí o sí. 
 
 Hasta ahora he encontrado las siguientes posibles aplicaciones/lineas de investigación de los siguientes temas: 
@@ -55,6 +57,7 @@ Conferencia: Villafranca del Castillo - Machine Learning meets galaxy classifica
 <details>
 <summary>¡Despliégame!</summary>
 
+<br></br>
 Este mes está siendo muy agobiante porque hay muchas prácticas que entregar y también exámenes pero bueno, es lo común en esta época. A pesar de todo esto creo que YA tengo claro qué tema voy a realizar y con el que creo que voy a aprender mucho y también va a provocarme algún dolor de cabeza, pero bueno me gustan los retos y las ganas no me van a faltar. 
 
 Finalmente el tema decidido va a ser: RECONSTRUCCIÓN 3D (de todo el entorno o solo objetos: me lo tengo que pensar) USANDO UN ROBOT MÓVIL LOW-COST para profundizar en el conocimiento de técnicas de reconstrucción y poder ver el potencial que podemos sacar de un robot low cost y así poder conseguir facilitar el conocimiento a gente que no disponga de grandes recursos (como soy yo). 
@@ -78,6 +81,7 @@ Pensé 2 prototipos que dependiendo del objetivo final se parecerá más a uno u
 <details>
 <summary>¡Despliégame!</summary>
 
+<br></br>
 Tras 2 meses cargados por la exigencia de 4º de carrera y provocando el impedimento de continuar con el proyecto, vuelvo con más ganas que nunca para llevar a cabo este proyecto. 
 
 ### 6 Febrero
@@ -147,6 +151,7 @@ Mientras tanto, he decidido cambiar mi forma de trabajar con la Raspberry y ahor
 <details>
 <summary>¡Despliégame!</summary>
 
+<br></br>
 ### 2 Marzo
 Finalmente, tras varios intentos fallidos de instalación cuya duración era superior a las 2 horas ejecutando el siguiente comando: 
  
@@ -303,7 +308,9 @@ A lo largo de estos días he estado trabajando con los [parámetros extrínsecos
 <details>
 <summary>¡Despliégame!</summary>
 
+<br></br>
 Aquí el contenido de abril
+
 </details>
 
 # EVOLUCIÓN PROYECTO
@@ -346,8 +353,9 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
 #### Raspberry pi 4 
 
 <details>
-<summary></summary>
+<summary>Aquí encontrarás toda la información sobre la placa</summary>
 
+<br></br>
 **Conexiones placa**
 
 Para poder comprobar todas las conexiones de la raspberry pi 4 se podrá hacer ejecutando el comando:
@@ -378,17 +386,44 @@ Resultado final:
 
 Finalmente, Julio me recomendó quitar el empalme debido a que los motores se pueden quedar sin amperaje.  
 
+Para la sujección de la misma, Julio me propuso usar velcro pero debido al rodaje diario que ha recibido, no terminaba de ofrecer la estabilidad y sujección que necesitaba. 
+
+Por lo tanto, mientras que todavía no he podido desarrollar las piezas en 3D, estoy buscando otra solución. 
+
+Incluir la estructura que haga con mi padre si lo consigo (aluminio...)
+
 </details>
 
-#### [Motores](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Motores)
 
-#### [Cámara](https://github.com/RoboticsURJC/tfg-jlopez/wiki/C%C3%A1mara)
+#### Motores
+<details>
+<summary>Aquí encontrarás toda la información sobre los motores</summary>
+
+<br></br>
+[Información completa](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Motores)
+</details>
+
+#### Cámara
+<details>
+<summary>Aquí encontrarás toda la información sobre la cámara</summary>
+
+<br></br>
+[Información completa](https://github.com/RoboticsURJC/tfg-jlopez/wiki/C%C3%A1mara)
+</details>
+
 
 ### Estructura
 Para sujetar todos los elementos, se ha usado aluminio. 
-
 Debido a que la cámara apuntaba hacia arriba, he tenido que modificar dicha estructura para que finalmente apunte hacia abajo.
+
 Resultado final: 
+
+INCLUIR IMAGEN DE LA ESTRUCTURA DELANTERA
+
+Otra parte que he decidio hacer de aluminio mientras no disponga de la batería es una elevación de la placa para que los componentes (en este caso la cámara) no queden tirantes y se puedan dañar. 
+
+Sin embargo, el objetivo final de todo esto es que la estructura completa sea hecha por impresión 3D para que cualquiera pueda imprimirla y usarla sin necesidad de otro material. 
+
 #### Impresión 3D
 - Imprimirla en la universidad 
 - Diseñar con Freecad y documentar todo el proceso
