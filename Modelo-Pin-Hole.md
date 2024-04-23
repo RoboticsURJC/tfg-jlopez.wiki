@@ -162,12 +162,3 @@ Yo creo que lo del eje y es debido a que el campo de visión en el eje y no es r
 
 
 Filtro de color ...
-
-## Otras opciones a futuro
-- 2 cámaras (es por donde vamos a tirar) 
-- Añadir un láser 180º aunque lo óptimo sería hacerlo a mano para seguir con la filosofía low-cost
-
-## Estructura de la memoria
-
-- Incluir qué es la robótica 
-- Estado del arte ...
