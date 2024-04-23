@@ -334,7 +334,7 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
         - [Usando profundidad](#usando-profundidad)
     - [Otros desarrollos](#otros-desarrollos)
 3. [Otras opciones a futuro](#otras-opciones-a-futuro)
-4. [Estructura de la memoria](#estructura-de-la-memoria)
+4. [Estructura de la memoria](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Estructura-de-la-memoria)
 
 # FUNCIONAMIENTO DE LOS PAPERS Y REFERENCIAS 
 - Electronics -> Revista
