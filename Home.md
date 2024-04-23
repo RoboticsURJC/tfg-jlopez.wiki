@@ -424,6 +424,8 @@ Otra parte que he decidio hacer de aluminio mientras no disponga de la batería 
 
 Sin embargo, el objetivo final de todo esto es que la estructura completa sea hecha por impresión 3D para que cualquiera pueda imprimirla y usarla sin necesidad de otro material. 
 
+INCLUIR VIDEO DEL PROCESO DE ELABORACIÓN 
+
 #### Impresión 3D
 - Imprimirla en la universidad 
 - Diseñar con Freecad y documentar todo el proceso
