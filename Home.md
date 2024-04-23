@@ -298,7 +298,7 @@ A lo largo de estos días he estado teniendo problemas con el hecho de encontrar
 
 Finalmente informándome en distintas fuentes de información como: "Multiple View Geometry in Computer Vision" (a partir página 155),[photography](https://photo.stackexchange.com/questions/97213/finding-focal-length-from-image-size-and-fov), entre otros pude finalmente encontrar los valores adecuados. Lo puedes ver[aquí](#parámetros-intrínsecos-teóricos).
 
-### 18-19 de Marzo
+### 18-20 de Marzo
 A lo largo de estos días he estado trabajando con los [parámetros extrínsecos](#parámetros-extrínsecos) y haciendo las primeras pruebas del [modelo pinHole](#pruebas-modelo-pin-hole)
 
 También estuve haciendo la siguiente investigación FALLIDA, pero bueno, es un avance:
@@ -365,13 +365,22 @@ Yo creo que no es exacto ya que el valor de cx y cy no es el teórico.
 En este test va al punto (90,50) (en mm) y comparando con la raya hecha en lápiz que se trataría del objetivo se asemeja mucho al punto deseado en el eje x pero en el eje y no se parece en nada a lo deseado. 
 Yo creo que lo del eje y es debido a que el campo de visión en el eje y no es recto. 
 
-Realmente, no se puede tomar esta investigación como válida porque estaba moviendo orígenes de coordenadas cuando no debía, tomando mal los giros; es decir, todo el concepto general. 
+Realmente, no se puede tomar esta investigación como válida porque estaba moviendo orígenes de coordenadas cuando no debía, tomando mal los giros; es decir, todo el concepto general. Julio en la tutoría me corrigió por eso digo que no lo estaba enfocando bien. 
 
 Lo incluyo para hacer un exhaustivo seguimiento de este proyecto. 
  
+### 20-25 Marzo
+
 </details>
 
 ## Abril 2024
+
+### 4-21 Abril 
+Cartulina, la estructura
+
+### 22 Abril: Tutoría con Jose Miguel 
+
+
 
 <details>
 <summary>¡Despliégame!</summary>
