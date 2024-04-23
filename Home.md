@@ -385,12 +385,12 @@ Aquí puedes ver ejemplos del código. Los valores no son exactos pero tienen me
 
 </details>
 
+## Abril 
 
 <details>
 <summary>¡Despliégame!</summary>
 
 <br></br>
-
 ### 4-21 Abril 
 Cartulina, la estructura
 
