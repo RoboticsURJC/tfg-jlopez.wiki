@@ -38,6 +38,7 @@
 * El tutor no podrá participar en el tribunal. 
 
 ### Reglamento EIF
+
 * Realizar el TFG en castellano
 * El acto de defensa y evaluación de cada TFG en la EIF se realizará de forma pública presencial y constará de cuatro partes: 
   - Exposición del trabajo realizado por parte del estudiante de duración aproximada de 15-20 minutos. 
@@ -49,15 +50,27 @@
   - En el acta de calificación debe indicarse la nota final otorgada al TFG de forma categórica (Suspenso, Aprobado, Notable o Sobresaliente) y numérica (nota entre 0 y 10 redondeada al primer decimal). Si es sobresaliente, puede ser matrícula de honor.
 
 ## Indicaciones sobre la memoria de los TFG en la EIF. 
- 
 
- 
+* Los TFG de los grados de la EIF se documentarán con una memoria que tendrán una extensión máxima de 100 páginas (sin contar anexos).
+* La memoria está escrita en tamaño DIN A4 con formato legible (p.ej: márgenes de 2.5 cm, letra Times New Roman tamaño 12, espaciado 1.5). La estructura de la memoria podrá variar pero puede contar con: 
+  - Portada
+  - Resumen (máximo una página, se recomienda la estructura: antecedentes, objetivos, métodos, resultados y conclusiones)
+  - Índice
+  - Introducción (incluyendo el planteamiento del problema)
+  - Objetivos (incluyendo, en su caso, los requisitos o especificaciones formales del trabajo realizado)
+  - Descripción del trabajo desarrollado (que puede abarcar varios apartados, incluyendo, en su caso, metodología, diseño, materiales, realización , resultados y pruebas)
+  - Conclusiones (incluyendo, en su caso, líneas de trabajos futuros y mencionando obligatoriamente las competencias-conocimientos y/o capacidades del grado que el o la estudiante ha aplicado al TFG y las nuevas competencias-conocimientos y/o capacidades que el o la estudiante ha adquirido con la realización del TFG)
+  - Bibliografía
+  - Anexos (si fueran necesarios, incluyendo, en su caso, glosarios, manuales de usuario, encuestas, licencias...)
+  - En el caso que sea procedente acompañar software u otro material digital, las URL de loa enlaces en los que se puede encontrar estos materiales en línea deberán aparecer claramente referenciados en un anexo.
+
 ## Fechas para defender el proyecto:
 
-* octubre 
-* marzo 
-* junio 
-* julio
+* Octubre 
+* Marzo 
+* Junio 
+* Julio
 
 ## Rúbrica de Evaluación 
-Añade link 
+
+La descripción completa de este apartado aparece en las páginas 13 y 14 del [reglamento específico del TFG en la EIF](https://www.urjc.es/images/facultades/eif/documentos/Reglamento_TFG_EIF_aprobado_JE_18_10_23.pdf).
