@@ -4,7 +4,7 @@ Para poder redactar la memoria es necesario tener en mente una estructura para n
  *   ****Licencia Creative Commons****
   *  ****Agradecimientos****
  *   ****Resumen****
- *  **** Abstract****
+ *  ****Abstract****
  *   ****Acrónimos****
  *   ****Índice general/figuras/tablas****
  *   ****Listado de códigos/ecuaciones****
