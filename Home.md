@@ -74,10 +74,11 @@ Pensé 2 prototipos que dependiendo del objetivo final se parecerá más a uno u
  width="40%" height="40%">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/prototipo_sin_laser.jpeg" width="40%" height="60%">
 </p>
-En relación a Andrew Davison, he estado leyendo los siguientes papers y son los que más me pueden aportar para mi investigación: 
-- Real Time Simultaneous Localization and Mapping with Single Camera
-- SLAM with single camera
-- Live Dense Reconstruction with a Single Moving Camera
+En relación a Andrew Davison, he estado leyendo los siguientes papers y son los que más me pueden aportar para mi investigación usando una única cámara: 
+
+- [Real Time Simultaneous Localization and Mapping with Single Camera](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/davison_iccv2003_231108_174001.pdf): En este se usa EKF para hacer que el robot se mueva lento y de forma suave. Puede ser útil cuando le de movimiento al robot ya que es el controlador más sofisticado.
+- [SLAM with single camera](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/davison_cml2002.pdf). En este caso usa las representaciones de posición y orientación con quaterniones y también comenta cosas del EKF. Lo más importante es cuando en la página 5 habla sobre conversioens de 2D y 3D y comenta que en dichas conversiones la profundidad se pierde. 
+- [Live Dense Reconstruction with a Single Moving Camera](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/newcombe_davison_cvpr2010.pdf): Se produce una introducción a teorías probabilísticas,es denso y costoso (necesita mucha GPU), se muestra la fórmula de la proyección y retroproyección y el objetivo es aplicarlo a a sistemas robóticos avanzados.
 </details>
 
 ## Febrero 2024
