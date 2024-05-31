@@ -106,8 +106,8 @@ Investigando por internet he encontrado varios ejemplos:
 Son días de profundizar acerca de la hipótesis suelo, del modelo pin hole, de cambiar un poco el estilo de la wiki (estoy usando Markdown y los cambios los estoy subiendo en el apartado de **code** a Github y de hacer pruebas con la cámara y con los motores.
 
 Finalmente, a lo largo de esos días pude finalmente entender qué es la hipótesis suelo (en el mundo 3D la Z es 0).
-Gracias a [recuperar apuntes de la asignatura de Visión Artificial](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/07_VA_Geometr%C3%ADa_y_Calibraci%C3%B3n.pdf), he podido refrescar conocimientos del mundo 3D y 2D. 
-En relación a la wiki, he creido más adecuado el reestructurar la información en 2 partes: [Diario](#diario) y [Evolución del proyecto](#evolucion-del-proyecto) y añadir sus respectivos índices.
+Gracias a recuperar apuntes de la asignatura de Visión Artificial basados en [Conceptos y Métodos en Visión por Comptuador](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/07_VA_Geometr%C3%ADa_y_Calibraci%C3%B3n.pdf), he podido refrescar conocimientos del mundo 3D y 2D. 
+En relación a la wiki, he creido más adecuado el reestructurar la información en 2 partes: [Diario](#diario) y [Evolución del proyecto](#evoluci%C3%B3n-proyecto) y añadir sus respectivos índices.
 He podido hacer pruebas con los motores e investigar más acerca de los servo motores. Toda la información la tienes disponible [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Motores).
 
 ### 21 Febrero
@@ -124,7 +124,7 @@ Hoy he tenido tutoría y hemos hablado de los siguientes temas:
 El día de hoy he aprendido a manejar Concepts para el desarrollo de gráficos potentes. Un ejemplo de imágenes es: [modelo Pin hole](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/esquema_pinhole_matrices.jpg)
 
 Debido a que necesito conseguir el modelo Pin Hole, es necesario modificar la estructura; ya que apunta hacia arriba y no podríamos tener en cuenta la hipótesis suelo. 
-Para ello el objetivo final es conseguir imprimir las piezas usando una impresora 3D pero por falta de recursos, de manera temporal usaré una [estructura de aluminio]() y cinta de doble cara para sujetar la cámara. 
+Para ello el objetivo final es conseguir imprimir las piezas usando una impresora 3D pero por falta de recursos, de manera temporal usaré una estructura de aluminio y cinta de doble cara para sujetar la cámara. 
 Además, estoy avanzando en el modelo pin hole y más concretamente con los [parámetros intrínsecos y la calibración de la cámara.](#parametros-intrínsecos)
   
 ### 27 Febrero
@@ -147,7 +147,7 @@ import cv2
 Tras la tutoría de hoy, Julio me ha recomendado cambiar el proceso de instalación de opencv. 
 Ahora estoy intentando hacerlo usando pip.
 
-Mientras tanto, he decidido cambiar mi forma de trabajar con la Raspberry y ahora en vez de usar un monitor de una tele con sus periféricos correspondientes, he decidido conectarme a través de la Raspberry usando VNC usando el siguiente [tutorial](https://www.youtube.com/watch?v=09fIAyeJi68): rápido y eficaz.
+Mientras tanto, he decidido cambiar mi forma de trabajar con la Raspberry y ahora en vez de usar un monitor de una tele con sus periféricos correspondientes, he decidido conectarme a través de la Raspberry usando [VNC](https://github.com/RoboticsURJC/tfg-jlopez/wiki/VNC) usando el siguiente [tutorial](https://www.youtube.com/watch?v=09fIAyeJi68): rápido y eficaz.
 
 </details>
 
@@ -291,7 +291,7 @@ Finalmente, de esas 10 pruebas pude calcular el valor medio final que lo podéis
 ```
 python3 meanintrinsicmatrix.py
 ```
-El resultado final lo puedes ver [aquí](#parámetros-intrínsecos-calibración)
+El resultado final lo puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Modelo-Pin-Hole#par%C3%A1metros-intr%C3%ADnsecos-pr%C3%A1cticos)
 
 A lo largo de estos días he estado teniendo problemas con el hecho de encontrar los valores teóricos ya que los valores iniciales no coincidían con el valor medio: 
 
@@ -301,12 +301,12 @@ A lo largo de estos días he estado teniendo problemas con el hecho de encontrar
   Esquema matrices del modelo Pin Hole v1.
 </p>
 
-Finalmente informándome en distintas fuentes de información como: "Multiple View Geometry in Computer Vision" (a partir página 155),[photography](https://photo.stackexchange.com/questions/97213/finding-focal-length-from-image-size-and-fov), entre otros pude finalmente encontrar los valores adecuados. Lo puedes ver[aquí](#parámetros-intrínsecos-teóricos).
+Finalmente informándome en distintas fuentes de información como: "Multiple View Geometry in Computer Vision" (a partir página 155),[photography](https://photo.stackexchange.com/questions/97213/finding-focal-length-from-image-size-and-fov), entre otros pude finalmente encontrar los valores adecuados. Lo puedes ver[aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Modelo-Pin-Hole#par%C3%A1metros-intr%C3%ADnsecos-te%C3%B3ricos).
 
 ### 18-20 de Marzo
-A lo largo de estos días he estado trabajando con los [parámetros extrínsecos](#parámetros-extrínsecos) y haciendo las primeras pruebas del [modelo pinHole](#pruebas-modelo-pin-hole)
+A lo largo de estos días he estado trabajando con los [parámetros extrínsecos](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Modelo-Pin-Hole#par%C3%A1metros-extr%C3%ADnsecos) y haciendo las primeras pruebas del [modelo pinHole](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Modelo-Pin-Hole#pruebas)
 
-También estuve haciendo la siguiente investigación FALLIDA, pero bueno, es un avance:
+También estuve haciendo la siguiente **investigación FALLIDA**, pero bueno, es un avance:
 
 Para probar el modelo pinHole es necesario fijar las conversiones de las coordenadas (del mundo en mm y las de la cámara en px) para hacernos a la idea de si lo estamos haciendo bien o no. 
 
@@ -370,7 +370,7 @@ Yo creo que no es exacto ya que el valor de cx y cy no es el teórico.
 En este test va al punto (90,50) (en mm) y comparando con la raya hecha en lápiz que se trataría del objetivo se asemeja mucho al punto deseado en el eje x pero en el eje y no se parece en nada a lo deseado. 
 Yo creo que lo del eje y es debido a que el campo de visión en el eje y no es recto. 
 
-Realmente, no se puede tomar esta investigación como válida porque estaba moviendo orígenes de coordenadas cuando no debía, tomando mal los giros; es decir, todo el concepto general. Julio en la tutoría me corrigió por eso digo que no lo estaba enfocando bien. 
+Realmente, **no se puede tomar esta investigación como válida ¡¡¡IMPORTANTE!!!** porque estaba moviendo orígenes de coordenadas cuando no debía, tomando mal los giros; es decir, todo el concepto general. Julio en la tutoría me corrigió por eso digo que no lo estaba enfocando bien. 
 
 Lo incluyo para hacer un exhaustivo seguimiento de este proyecto. 
  
@@ -399,9 +399,6 @@ Aquí puedes ver un ejemplo de la ejecución. Los valores no son exactos pero ti
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/ejemploscamerapibot.png" width="80%" height="80%">
 </p> 
-
-
- EL ORDEN DELOS EJES (tanto mundo real como el 2d) -> INCLUIR DIBUJO AL RESPECTO DE COMO CREE JULIO -> SI LO CONSIGO INCLUIR LO EN LA PARTE DE EVOLUCIÓN DEL PROYECTO
 </details>
 
 ## Abril 
@@ -412,10 +409,18 @@ Aquí puedes ver un ejemplo de la ejecución. Los valores no son exactos pero ti
 <br></br>
 ### 4-21 Abril 
 
-Tuve que cambiar la cámara que dejó de funcionar
-Incluir gif de la cartulina,
+Tras la última tutoría, tuve que cambiar la cámara porque dejó de funcionar. 
 
-El video ya incluye la cuadrícula
+Además, a lo largo de estos días he tenido que dividir una cartulina de tamaño DIN A3 en cuadrados de 1x1 cm para que las medidas tomadas sean más fiables.
+Aquí puedes ver un proceso decómo lo he ido haciendo: 
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/env_design/env1.jpg" width="20%" height="20%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/env_design/env2.jpg" width="20%" height="20%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/env_design/env3.jpg" width="20%" height="20%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/env_design/env4.jpg" width="20%" height="20%">
+</p> 
+  
+Continué haciendo pruebas con los ejemplos que tenía: 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=npwgAJSrdv8">
     <img src="https://img.youtube.com/vi/npwgAJSrdv8/0.jpg" alt="Demo del proyecto">
@@ -424,10 +429,10 @@ El video ya incluye la cuadrícula
 El video está al x2
 </p>
 
-como los valores no me coinciden y tras buscar info sigo sin conseguir nada, pido ayuda a Jose Miguel
- explicar la estructura cómo se ha modificado ( tornillos, velcro, agujero metal para poner del derecho la cámara ...) -> incluir imagen del wip y de la estrutura final
+Como los valores no me coinciden y tras buscar información sigo sin conseguir nada, pido ayuda a Jose Miguel, un profesor que me impartió Visión Artificial en la carrera. 
 
-La cámara está al derecho 
+Además, la estructura ha tenido que ser modificada. Puedes encontrar toda la información [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#estructura)
+
 ### 22 Abril: Tutoría con Jose Miguel 
 
 Otra opción me dio: 
@@ -439,6 +444,15 @@ Otra opción me dio:
 
 </details>
 
+
+## Mayo 
+
+<details>
+<summary>¡Despliégame!</summary>
+
+<br></br>
+
+</details>
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
 
