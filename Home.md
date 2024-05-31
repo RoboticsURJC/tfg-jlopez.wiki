@@ -401,7 +401,7 @@ Aquí puedes ver un ejemplo de la ejecución. Los valores no son exactos pero ti
 </p> 
 </details>
 
-## Abril 
+## Abril 2024
 
 <details>
 <summary>¡Despliégame!</summary>
@@ -445,7 +445,7 @@ Otra opción me dio:
 </details>
 
 
-## Mayo 
+## Mayo 2024
 
 <details>
 <summary>¡Despliégame!</summary>
