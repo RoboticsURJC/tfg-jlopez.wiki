@@ -382,7 +382,7 @@ El primer consejo que recibí y apliqué fue el de crear un filtro que detectase
 
 Para realizarlo, hice varias versiones de ello: [pinhole2.py](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/camera/pinhole2.py) y [pinhole3.py](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/camera/pinhole3.py)
 
-Sin embargo, no terminé de entenderlo y decidí partir de un ejemplo de Julio para poder entenderlo. Todo el contenido está en **[cameraPibot]**(https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/camera/cameraPibot)
+Sin embargo, no terminé de entenderlo y decidí partir de un ejemplo de Julio para poder entenderlo. Todo el contenido está en [**cameraPibot**](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/camera/cameraPibot)
 
 Al mismo tiempo hacía medidas del entorno en la vida real. 
 
