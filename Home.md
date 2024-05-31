@@ -16,6 +16,7 @@ Dentro de cada desplegable podrás encontrar toda la información al respecto.
 4. [Febrero 2024](#febrero-2024)
 5. [Marzo 2024](#marzo-2024)
 6. [Abril 2024](#abril-2024)
+7. [Mayo 2024](#mayo-2024)
 
 ## Septiembre 2023
 
@@ -48,7 +49,7 @@ Hasta ahora he encontrado las siguientes posibles aplicaciones/lineas de investi
 *   **Espacio:** En relación a esta no he encontrado mucho acerca de esta opción pero tras la reunión de hoy me ha comentado que existe la siguiente conferencia acerca de laprendizaje automático y las galaxias: link [aquí](https://www.cosmos.esa.int/web/ml-gc/home) 
 Conferencia: Villafranca del Castillo - Machine Learning meets galaxy classification (21 y 22 de Noviembre) 
 
-*   **Otras aplicaciones:** Otra opción que me ha llamado la atención es el uso de un robot low-cost y conseguir hacer reconstrucción en 3D. Me ha llamado la atención y me ha pasado un enlace de una persona importante en este campo pero usando un robot de mejor calidad. Se llama [Andrew Davison](https://www.doc.ic.ac.uk/~ajd/publications.html)
+*   **Otras aplicaciones:** Otra opción que me ha llamado la atención es el uso de un robot low-cost y conseguir hacer reconstrucción en 3D. Me ha llamado la atención y me ha pasado un enlace de una persona importante en este campo pero usando un robot de mejor calidad. Se llama [Andrew Davison](https://www.doc.ic.ac.uk/~ajd/publications.html).
 
 </details>
 
@@ -73,7 +74,10 @@ Pensé 2 prototipos que dependiendo del objetivo final se parecerá más a uno u
  width="40%" height="40%">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/prototipo_sin_laser.jpeg" width="40%" height="60%">
 </p>
-
+En relación a Andrew Davison, he estado leyendo los siguientes papers y son los que más me pueden aportar para mi investigación: 
+- Real Time Simultaneous Localization and Mapping with Single Camera
+- SLAM with single camera
+- Live Dense Reconstruction with a Single Moving Camera
 </details>
 
 ## Febrero 2024
