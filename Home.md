@@ -416,7 +416,7 @@ Aquí puedes ver un proceso decómo lo he ido haciendo:
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/env_design/env1.jpg" width="20%" height="20%">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/env_design/env2.jpg" width="20%" height="20%">
-<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/env_design/env3.jpg" width="20%" height="20%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/env_design/env3.jpeg" width="20%" height="20%">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/env_design/env4.jpg" width="20%" height="20%">
 </p> 
   
