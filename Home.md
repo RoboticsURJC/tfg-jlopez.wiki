@@ -453,11 +453,11 @@ Otra opción me dio:
 <br></br>
 
 ### 1-3 Junio
-Finales de Abril y todo Mayo ha sido muy duro porque tenía que acabar la última asignatura de la carrera (la más difícil y con los profesores más duros a mi parecer) y quería poder sacar la asignatura adelante lo mejor posible ( lo wue provocó que dejase de lado el TFG y por eso no hay casi actualización de dichos meses). Afortunadamente he tenido un 9 de nota final y estoy muy contenta. 
+Finales de Abril y todo Mayo ha sido muy duro porque tenía que acabar la última asignatura de la carrera (la más difícil y con los profesores más duros a mi parecer) y quería poder sacar la asignatura adelante lo mejor posible (lo que provocó que dejase de lado el TFG y por eso no hay casi actualización de dichos meses). Afortunadamente he tenido un 9 de nota final y estoy muy contenta. 
 
 Desde febrero hasta ahora he tenido que ir compaginando tanto la asignatura como el TFG además de problemas personales; lo que me hizo desanimarme con el TFG. He llegado a replantearme el proyecto varias veces y creo que ahora he encontrado una opción que me motiva mucho. Dicha opción es: "Robot low-cost que detecta irregularidades en el pavimento y facilita su reconstrucción"
  
-Esta última semana he estado dándole un nuevo aire a la wiki y depurando mucha documentación e imágenes innecesarias. 
+Esta última semana he estado dándole un nuevo aire a la wiki y depurando mucha documentación e imágenes innecesarias. También he estado leyendo TFGs de compañeros para saber más o menos qué estructura siguen al igual que toda la normativa de TFGs para que no se me escape ningún tipo de detalle a la hora de la evaluación. 
 </details>
 
 # EVOLUCIÓN PROYECTO
@@ -484,6 +484,7 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
 3. [VNC](https://github.com/RoboticsURJC/tfg-jlopez/wiki/VNC)
 4. [Otras opciones a futuro](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Otras-opciones-a-futuro)
 5. [Estructura de la memoria](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Estructura-de-la-memoria)
+6. [Memoria del proyecto pdf](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/memoria/memoria.pdf)
 
 # FUNCIONAMIENTO DE LOS PAPERS Y REFERENCIAS 
 - Electronics -> Revista
@@ -495,11 +496,11 @@ En cada referencia que encuentre, existe un .bib y lo que te devuelve ese .bib l
 # [REGLAMENTO TFG](https://github.com/RoboticsURJC/tfg-jlopez/wiki/REGLAMENTO-TFG) 
 
 # OBJETIVOS ACTUALES
-- Seguir con lo del modelo pin hole.
-- Creación carpeta "memoria" y empezar a usar LATEX.
+- Volver a calibrar la cámara
+- Seguir con lo del modelo pin hole (y acabarlo también).
 - Crear el diseño en 3D y hacer sus planos en Freecad. (esperarnos ya que tiramos por usar 2 cámaras y 2 Pi y ya la estructura cambia) 
 - Terminar de probar su funcionamiento completo.
 - Continuar con la investigación.
 - Acabar todo el proyecto este año.
-- Buscar algún ejemplo del estado del arte. (de 2 cámaras) 
+- Buscar algún ejemplo del estado del arte de los "potholes detection". 
 - Instalar Fritzing y hacer esquema de conexiones.
