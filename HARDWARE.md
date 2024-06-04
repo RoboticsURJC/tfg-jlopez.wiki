@@ -76,12 +76,17 @@ Incluir la estructura que haga con mi padre si lo consigo (aluminio...)
 
 ### Estructura
 El robot inicialmente venía con la siguiente estructura: 
+<p align="center">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/Original.png">
+</p>
 
 
 
 Sin embargo, para el desarrollo del proyecto necesitaba que la disposición de la cámara fuese hacia abajo para poder profundizar con el modelo pinhole y debido a problemas a lo largo del desarrollo he tenido que modificar la estructura que finalmente ha quedado así: 
 
-
+<p align="center">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/Newmetalstructure.jpg" width="20%" height="20%">
+</p>
 
 
 Para sujetar todos los elementos, se ha usado aluminio y la caja que hay sobre la placa es de plástico. Cuya finalidad es para que los elementos que hay sobre ella no se puedan dañar. 
