@@ -75,20 +75,21 @@ Incluir la estructura que haga con mi padre si lo consigo (aluminio...)
 
 
 ### Estructura
-Para sujetar todos los elementos, se ha usado aluminio. 
-Debido a que la cámara apuntaba hacia arriba, he tenido que modificar dicha estructura para que finalmente apunte hacia abajo.
+El robot inicialmente venía con la siguiente estructura: 
 
-Resultado final: 
 
-INCLUIR IMAGEN DE LA ESTRUCTURA DELANTERA
 
-Otra parte que he decidio hacer de aluminio mientras no disponga de la batería es una elevación de la placa para que los componentes (en este caso la cámara) no queden tirantes y se puedan dañar. 
+Sin embargo, para el desarrollo del proyecto necesitaba que la disposición de la cámara fuese hacia abajo para poder profundizar con el modelo pinhole y debido a problemas a lo largo del desarrollo he tenido que modificar la estructura que finalmente ha quedado así: 
+
+
+
+
+Para sujetar todos los elementos, se ha usado aluminio y la caja que hay sobre la placa es de plástico. Cuya finalidad es para que los elementos que hay sobre ella no se puedan dañar. 
 
 Sin embargo, el objetivo final de todo esto es que la estructura completa sea hecha por impresión 3D para que cualquiera pueda imprimirla y usarla sin necesidad de otro material. 
 
-INCLUIR VIDEO DEL PROCESO DE ELABORACIÓN 
 
 #### Impresión 3D
-- Imprimirla en la universidad 
+- Imprimirla en la universidad/instituto
 - Diseñar con Freecad y documentar todo el proceso
 
