@@ -16,7 +16,7 @@ Dentro de cada desplegable podrás encontrar toda la información al respecto.
 4. [Febrero 2024](#febrero-2024)
 5. [Marzo 2024](#marzo-2024)
 6. [Abril 2024](#abril-2024)
-7. [Mayo 2024](#mayo-2024)
+7. [Junio 2024](#junio-2024)
 
 ## Septiembre 2023
 
@@ -445,13 +445,19 @@ Otra opción me dio:
 </details>
 
 
-## Mayo 2024
+## Junio 2024
 
 <details>
 <summary>¡Despliégame!</summary>
 
 <br></br>
 
+### 1-3 Junio
+Finales de Abril y todo Mayo ha sido muy duro porque tenía que acabar la última asignatura de la carrera (la más difícil y con los profesores más duros a mi parecer) y quería poder sacar la asignatura adelante lo mejor posible ( lo wue provocó que dejase de lado el TFG y por eso no hay casi actualización de dichos meses). Afortunadamente he tenido un 9 de nota final y estoy muy contenta. 
+
+Desde febrero hasta ahora he tenido que ir compaginando tanto la asignatura como el TFG además de problemas personales; lo que me hizo desanimarme con el TFG. He llegado a replantearme el proyecto varias veces y creo que ahora he encontrado una opción que me motiva mucho. Dicha opción es: "Robot low-cost que detecta irregularidades en el pavimento y facilita su reconstrucción"
+ 
+Esta última semana he estado dándole un nuevo aire a la wiki y depurando mucha documentación e imágenes innecesarias. 
 </details>
 
 # EVOLUCIÓN PROYECTO
