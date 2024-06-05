@@ -461,7 +461,7 @@ Esta última semana he estado dándole un nuevo aire a la wiki y depurando mucha
 
 Además acabo de subir una versión de la memoria en pdf con la portada en su 80% y también he querido ya dejar listo el apartado de agradecimientos. Spoiler: más de una lagrimita he derramado. 
 
-# 5- de junio
+### 5- de junio
 Hoy he realizado una nueva calibración de la cámara ya que la tuve que reemplazar y cambiarla su orientación. Todo el contenido de la misma se encuentra en [valid_tests](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/camera/calibration/valid_tests) y la anterior válida se encuentra en [old_tests/test4](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/camera/calibration/old_tests/test4). 
 
 He decidido que para sacar lo del modelo pinhole siguiendo las indicaciones que me dijo Jose Miguel, a nivel teórico parece que funciona pero es necesario también probarlo con el código. Todo el contenido lo tienes [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Usando-profundidad).
