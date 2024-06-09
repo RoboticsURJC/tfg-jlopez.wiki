@@ -467,36 +467,53 @@ Hoy he realizado una nueva calibración de la cámara ya que la tuve que reempla
 He decidido probar a sacar lo del modelo pinhole siguiendo las indicaciones que me dijo Jose Miguel.
 
 Es importante recordar cómo funcionan los distintos sistemas de coordenadas
-AÑADIR FOTO 
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/estimated_depth/pinholecoordinates.png" width="40%" height="40%">
+</p> 
 
 La he obtenido a través de [esta web](https://www.researchgate.net/figure/Pinhole-Camera-Model-ideal-projection-of-a-3D-object-on-a-2D-image_fig1_326518096)
 
 Por lo tanto el sistema de coordenadas de la cámara de mi robot quedaría así: 
 
-AÑEDIR IMAGEN DEL SISTEMA DE COORDENADAS
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/estimated_depth/cameraaxis.jpg" width="40%" height="40%">
+</p> 
 
 Primero de todo es importante tener en cuenta que para la conversión de 2D a 3D existen estas fórmulas: 
 
-AÑADIR FOTO DE LAS FÓRMULAS
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/estimated_depth/2D23D.png" width="40%" height="40%">
+</p> 
 
 Dentro de la fórmula, x e y son los píxeles en 2D; cx, cy, fx y fy se obtienen de la nueva matriz de intrínsecos y finalmente d es el valor que es necesario estimar. 
 
 ¿Cómo se puede hacer? 
-AÑADIR FOTOS DE: - LA IMAGEN 2D
-- MEDIDA DE LOS EXTREMOS INFERIORES
-- MEDIDA DE LOS EXTREMOS SUPERIORES
 
-Sabiendo las coordenadas de los extremos y las medidas realizadas a mano en la vida real, podemos estimar su relación usando una herramienta matemática. Esta herramienta fue complicada de encontrar ya que hay en juego 2 variables para un valor en concreto. Finalmente, tras investigar decidí usar **Interpolación bilineal**. [Este video](https://www.youtube.com/watch?v=va8vFViss90) explica más detalladamente cómo funciona. En este libro también encontré información muy relevante. [Esta web](https://es.wikipedia.org/wiki/Interpolaci%C3%B3n_bilineal) también fue de gran ayuda.
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/estimated_depth/camerapixelcoordinates.jpg" width="40%" height="40%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/estimated_depth/worldvisionpoints.jpg" width="40%" height="40%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/estimated_depth/highermetricswc.jpg" width="40%" height="40%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/estimated_depth/lowermetricswc.jpg" width="40%" height="40%">
+</p> 
+  
+Imágenes realizadas usando Samsung Notes
 
-AÑADIR LIBRO
+Sabiendo las coordenadas de los extremos y las medidas realizadas a mano en la vida real, podemos estimar su relación usando una herramienta matemática. Esta herramienta fue complicada de encontrar ya que hay en juego 2 variables para un valor en concreto. Finalmente, tras investigar decidí usar **Interpolación bilineal**. [Este video](https://www.youtube.com/watch?v=va8vFViss90) explica más detalladamente cómo funciona. En [este libro](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/advanced-computing-in-electron-microscopy-3nbsped-3030332594-9783030332594_compress.pdf) también encontré información muy relevante. [Esta web](https://es.wikipedia.org/wiki/Interpolaci%C3%B3n_bilineal) también fue de gran ayuda.
+
 
 De toda la información encontrada pude llegar a la conclusión de que siguiendo la siguiente fórmula se puede llegar a obtener el valor buscado. 
 
-AÑADIR IMAGEN FÓRMULA
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/estimated_depth/bilinearinterpolation.png" width="80%" height="80%">
+</p> 
+  
 
 Por ejemplo: 
 
 Si tenemos el pixel (100,200), despejando la fórmula, obtenemos que se encuentra a 29.375 cm.
+
+Todo el código implementado se encuentra en [2D_to_3D_using_bp](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/camera/2D_to_3D_using_bp)
 
 A dia de hoy, según las pruebas obtenidas todavía no consigo dejarlo perfecto pero bueno, en la tutoría espero solventar mis dudas. 
 
