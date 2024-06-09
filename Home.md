@@ -466,7 +466,7 @@ Hoy he realizado una nueva calibración de la cámara ya que la tuve que reempla
 
 He decidido probar a sacar lo del modelo pinhole siguiendo las indicaciones que me dijo Jose Miguel.
 
-Es importante recordar cómo funionan los distintos sistemas de coordenadas
+Es importante recordar cómo funcionan los distintos sistemas de coordenadas
 AÑADIR FOTO 
 
 La he obtenido a través de [esta web](https://www.researchgate.net/figure/Pinhole-Camera-Model-ideal-projection-of-a-3D-object-on-a-2D-image_fig1_326518096)
@@ -490,7 +490,15 @@ Sabiendo las coordenadas de los extremos y las medidas realizadas a mano en la v
 
 AÑADIR LIBRO
 
+De toda la información encontrada pude llegar a la conclusión de que siguiendo la siguiente fórmula se puede llegar a obtener el valor buscado. 
 
+AÑADIR IMAGEN FÓRMULA
+
+Por ejemplo: 
+
+Si tenemos el pixel (100,200), despejando la fórmula, obtenemos que se encuentra a 29.375 cm.
+
+A dia de hoy, según las pruebas obtenidas todavía no consigo dejarlo perfecto pero bueno, en la tutoría espero solventar mis dudas. 
 
 </details>
 
