@@ -461,10 +461,24 @@ Esta última semana he estado dándole un nuevo aire a la wiki y depurando mucha
 
 Además acabo de subir una versión de la memoria en pdf con la portada en su 80% y también he querido ya dejar listo el apartado de agradecimientos. Spoiler: más de una lagrimita he derramado. 
 
-### 5- de junio
-Hoy he realizado una nueva calibración de la cámara ya que la tuve que reemplazar y cambiarla su orientación. Todo el contenido de la misma se encuentra en [valid_tests](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/camera/calibration/valid_tests) y la anterior válida se encuentra en [old_tests/test4](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/camera/calibration/old_tests/test4). 
+### 5-9 de junio
+Hoy he realizado una nueva calibración de la cámara ya que la tuve que reemplazar y cambiarla su orientación. Todo el contenido de la misma se encuentra en [valid_tests](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/camera/calibration/valid_tests) y la anterior válida se encuentra en [old_tests/test4](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/camera/calibration/old_tests/test4). También he decidido almacenar la matriz de distorsión y calcular su media como hacía con la de los parámetros intrínsecos.
 
-He decidido que para sacar lo del modelo pinhole siguiendo las indicaciones que me dijo Jose Miguel, a nivel teórico parece que funciona pero es necesario también probarlo con el código. Todo el contenido lo tienes [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Usando-profundidad).
+He decidido probar a sacar lo del modelo pinhole siguiendo las indicaciones que me dijo Jose Miguel.
+
+Primero de todo es importante tener en cuenta que para la conversión de 2D a 3D existen estas fórmulas: 
+
+AÑADIR FOTO DE LAS FÓRMULAS
+
+Dentro de la fórmula, x e y son los píxeles en 2D; cx, cy, fx y fy se obtienen de la nueva matriz de intrínsecos y finalmente d es el valor que es necesario estimar. 
+
+¿Cómo se puede hacer? 
+AÑADIR FOTOS DE: - LA IMAGEN 2D
+- MEDIDA DE LOS EXTREMOS INFERIORES
+- MEDIDA DE LOS EXTREMOS SUPERIORES
+Sabiendo las coordenadas de los extremos y las medidas realizadas a mano en la vida real, podemos estimar su relación usando una herramienta matemática. Esta herramienta fue complicada de encontrar ya que hay en juego 2 variables para un valor en concreto. Finalmente, tras investigar decidí usar **Interpolación bilineal**. [Este video](https://www.youtube.com/watch?v=va8vFViss90) explica más detalladamente cómo funciona
+   
+
 
 </details>
 
