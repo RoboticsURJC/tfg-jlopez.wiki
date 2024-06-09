@@ -466,6 +466,15 @@ Hoy he realizado una nueva calibración de la cámara ya que la tuve que reempla
 
 He decidido probar a sacar lo del modelo pinhole siguiendo las indicaciones que me dijo Jose Miguel.
 
+Es importante recordar cómo funionan los distintos sistemas de coordenadas
+AÑADIR FOTO 
+
+La he obtenido a través de [esta web](https://www.researchgate.net/figure/Pinhole-Camera-Model-ideal-projection-of-a-3D-object-on-a-2D-image_fig1_326518096)
+
+Por lo tanto el sistema de coordenadas de la cámara de mi robot quedaría así: 
+
+AÑEDIR IMAGEN DEL SISTEMA DE COORDENADAS
+
 Primero de todo es importante tener en cuenta que para la conversión de 2D a 3D existen estas fórmulas: 
 
 AÑADIR FOTO DE LAS FÓRMULAS
@@ -476,8 +485,11 @@ Dentro de la fórmula, x e y son los píxeles en 2D; cx, cy, fx y fy se obtienen
 AÑADIR FOTOS DE: - LA IMAGEN 2D
 - MEDIDA DE LOS EXTREMOS INFERIORES
 - MEDIDA DE LOS EXTREMOS SUPERIORES
-Sabiendo las coordenadas de los extremos y las medidas realizadas a mano en la vida real, podemos estimar su relación usando una herramienta matemática. Esta herramienta fue complicada de encontrar ya que hay en juego 2 variables para un valor en concreto. Finalmente, tras investigar decidí usar **Interpolación bilineal**. [Este video](https://www.youtube.com/watch?v=va8vFViss90) explica más detalladamente cómo funciona
-   
+
+Sabiendo las coordenadas de los extremos y las medidas realizadas a mano en la vida real, podemos estimar su relación usando una herramienta matemática. Esta herramienta fue complicada de encontrar ya que hay en juego 2 variables para un valor en concreto. Finalmente, tras investigar decidí usar **Interpolación bilineal**. [Este video](https://www.youtube.com/watch?v=va8vFViss90) explica más detalladamente cómo funciona. En este libro también encontré información muy relevante. [Esta web](https://es.wikipedia.org/wiki/Interpolaci%C3%B3n_bilineal) también fue de gran ayuda.
+
+AÑADIR LIBRO
+
 
 
 </details>
