@@ -71,7 +71,7 @@ http://192.168.5.75/
 
 ```bash
 sudo nano /var/www/html/hola_mundo.php
-```bash
+```
 
 Agrega el siguiente código en el archivo, cierra y guárdalo:
 
@@ -91,6 +91,9 @@ Deberías ver la salida "HOLA MUNDO DESDE RASPBIAN".
 
 
 Estos pasos los he seguido gracias al [siguiente tutorial](https://www.youtube.com/watch?v=X3XhnxZ5QpI).
+
+## Creación del entorno gráfico
+
 A partir de este tutorial, lo quiero aplicar para crear la interfaz gráfica. Casualmente, la misma fuente de información que buscaba también [tiene un ejemplo parecido](https://www.youtube.com/watch?v=7tQdtkq5tEo) que yo terminaré adoptando a mi manera. 
 
 Internamente el proyecto funciona así (descripción obtenido del tutorial): 
@@ -98,4 +101,9 @@ Internamente el proyecto funciona así (descripción obtenido del tutorial):
 _Desde un dispositivo móvil por ejemplo una tablet o un celular nos conectamos al navegador web, haciendo petición al servidor web, que está instalado en la Raspberry PI, el cual nos responderá con una interfaz de control, que cuenta con 5 botones, avanza, izquierda, derecha, retrocede y detenido; entonces por ejemplo cuando damos clic en el botón adelante, este se conecta internamente con PHP a través de jQuery-Ajax, donde PHP ejecuta el script de Python llamado avanza.py, el cual envía las señales al puente H, para poner en marcha los dos motores en un mismo sentido, y este mismo proceso se repite cuando habilitamos los demás botones-estados._
 
 
+En mi caso he hecho los siguientes cambios: 
 
+Añadir cambio de las imágenes de flechas (hacerlo con Canvas)
+Añadir cambio de la interfaz de usuario (hacerla más bonita)
+Añadir en el apartado de motores la lógica final que he decidido usar: https://www.youtube.com/watch?v=xAANjT-jawo
+Explicar que es APACHE, PHP 
