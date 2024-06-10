@@ -517,6 +517,10 @@ Todo el código implementado se encuentra en [2D_to_3D_using_bp](https://github.
 
 A dia de hoy, según las pruebas obtenidas todavía no consigo dejarlo perfecto pero bueno, en la tutoría espero solventar mis dudas. 
 
+### 10 de junio
+
+Hoy me he propuesto dejar un poco de lado el modelo Pin Hole y ponerme a ser capaz de controlar el robot desde una interfaz gráfica y así facilitar la interacción humano-robot, lo más conocido como HRI. Nunca he trabajado con Raspberry pi y creando entornos web y gráficos para pdoer manipularla. Toda la información la encontraréis en el apartado HRI.
+
 </details>
 
 # EVOLUCIÓN PROYECTO
@@ -538,6 +542,7 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
       * [Pruebas](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Modelo-Pin-Hole#pruebas)
         - [Hipótesis Suelo](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Hip%C3%B3tesis-suelo)
         - [Usando profundidad](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Usando-profundidad)
+    - [HRI](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HRI)
     - [Otros desarrollos](#otros-desarrollos)
 
 3. [VNC](https://github.com/RoboticsURJC/tfg-jlopez/wiki/VNC)
