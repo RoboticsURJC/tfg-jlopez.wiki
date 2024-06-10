@@ -523,6 +523,8 @@ Hoy me he propuesto dejar un poco de lado el modelo Pin Hole y ponerme a ser cap
 
 También he añadido ottro apartado de [herramientas/datos importantes](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Datos-importantes) a saber.
 
+Tamibén he inicializado otro apartado para el [módulo GPS]()
+
 </details>
 
 # EVOLUCIÓN PROYECTO
@@ -545,6 +547,7 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
         - [Hipótesis Suelo](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Hip%C3%B3tesis-suelo)
         - [Usando profundidad](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Usando-profundidad)
     - [HRI](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HRI)
+    - [Módulo GPS]()
     - [Otros desarrollos](#otros-desarrollos)
 
 3. [VNC](https://github.com/RoboticsURJC/tfg-jlopez/wiki/VNC)
