@@ -551,7 +551,8 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
 4. [Otras opciones a futuro](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Otras-opciones-a-futuro)
 5. [Estructura de la memoria](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Estructura-de-la-memoria)
 6. [Memoria del proyecto pdf](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/memoria/memoria.pdf)
-7. [herramientas/datos importantes](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Datos-importantes)
+7. [Herramientas/datos importantes](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Datos-importantes)
+
 # FUNCIONAMIENTO DE LOS PAPERS Y REFERENCIAS 
 - Electronics -> Revista
 - MDPI -> Editorial
