@@ -103,7 +103,12 @@ _Desde un dispositivo móvil por ejemplo una tablet o un celular nos conectamos 
 
 En mi caso he hecho los siguientes cambios: 
 
+APLICARLOS !!!!
+
 Añadir cambio de las imágenes de flechas (hacerlo con Canvas)
+
 Añadir cambio de la interfaz de usuario (hacerla más bonita)
+
 Añadir en el apartado de motores la lógica final que he decidido usar: https://www.youtube.com/watch?v=xAANjT-jawo
+
 Explicar que es APACHE, PHP 
