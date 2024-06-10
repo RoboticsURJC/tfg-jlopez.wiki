@@ -535,6 +535,7 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
       * [Raspberry pi 4](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#raspberry-pi-4)
       * [Motores](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#motores)
       * [Cámara](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#cámara)
+      * [Módulo GPS](https://github.com/RoboticsURJC/tfg-jlopez/wiki/M%C3%B3dulo-GPS)
     - [Estructura](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#estructura)
       * [Impresión 3D](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#impresión-3d)
 2. Software
@@ -547,7 +548,7 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
         - [Hipótesis Suelo](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Hip%C3%B3tesis-suelo)
         - [Usando profundidad](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Usando-profundidad)
     - [HRI](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HRI)
-    - [Módulo GPS]()
+    - [Software del Módulo GPS](https://github.com/RoboticsURJC/tfg-jlopez/wiki/M%C3%B3dulo-GPS)
     - [Otros desarrollos](#otros-desarrollos)
 
 3. [VNC](https://github.com/RoboticsURJC/tfg-jlopez/wiki/VNC)
