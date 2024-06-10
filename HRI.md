@@ -1,3 +1,2 @@
-HRI
-
-https://journals.sagepub.com/doi/full/10.1177/0018720816644364
+HRI (Human-robot interaction) o también conocido en español como interacción humano-robot. Es importante definir en el proyecto el tipo de interacción y yo creo que para el objetivo final debe ser como **teleoperado**.
+Para profundizar en la explicación y lo tipos que existen, me he basado en las siguientes fuentes: [fuente 1](https://journals.sagepub.com/doi/full/10.1177/0018720816644364) y [fuente 2](https://en.wikipedia.org/wiki/Human%E2%80%93robot_interaction) 
