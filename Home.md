@@ -521,7 +521,7 @@ A dia de hoy, según las pruebas obtenidas todavía no consigo dejarlo perfecto 
 
 Hoy me he propuesto dejar un poco de lado el modelo Pin Hole y ponerme a ser capaz de controlar el robot desde una interfaz gráfica y así facilitar la interacción humano-robot, lo más conocido como HRI. Nunca he trabajado con Raspberry pi y creando entornos web y gráficos para poder manipularla. Toda la información la encontraréis en el apartado [HRI](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HRI).
 
-También he añadido ottro apartado de [herramientas/datos importantes](https://github.com/RoboticsURJC/tfg-jlopez/wiki/) a saber.
+También he añadido ottro apartado de [herramientas/datos importantes](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Datos-importantes) a saber.
 
 </details>
 
@@ -551,7 +551,7 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
 4. [Otras opciones a futuro](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Otras-opciones-a-futuro)
 5. [Estructura de la memoria](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Estructura-de-la-memoria)
 6. [Memoria del proyecto pdf](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/memoria/memoria.pdf)
-7. [herramientas/datos importantes]()
+7. [herramientas/datos importantes](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Datos-importantes)
 # FUNCIONAMIENTO DE LOS PAPERS Y REFERENCIAS 
 - Electronics -> Revista
 - MDPI -> Editorial
