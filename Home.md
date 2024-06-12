@@ -256,7 +256,7 @@ cap.set(cv2.CAP_PROP_FPS,40)
 Fijan la resolución y los FPS de la cámara. Se fija este valor porque si fueran valores mayores tardaría demasiado en procesarse las imágenes y los FPS decrecerían. Sin embargo, esto genera un compromiso: si quiero agilidad (mayor número de FPS), las dimensiones de la cámara disminuyen (no tendría toda la visibilidad completa). Sólo tenemos esta [franja](https://picamera.readthedocs.io/en/release-1.13/fov.html?highlight=calibration#sensor-modes): 
 
 <p align="center">
-<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/sensor_area_2.jpg" width="50%" height="50%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/sensor_area_2.png" width="50%" height="50%">
 <br>
   Visión vs agilidad.
 </p> 
