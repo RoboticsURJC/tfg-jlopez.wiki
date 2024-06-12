@@ -107,9 +107,34 @@ Internamente el proyecto funciona así (descripción obtenido del tutorial):
 _Desde un dispositivo móvil por ejemplo una tablet o un celular nos conectamos al navegador web, haciendo petición al servidor web, que está instalado en la Raspberry PI, el cual nos responderá con una interfaz de control, que cuenta con 5 botones, avanza, izquierda, derecha, retrocede y detenido; entonces por ejemplo cuando damos clic en el botón adelante, este se conecta internamente con PHP a través de jQuery-Ajax, donde PHP ejecuta el script de Python llamado avanza.py, el cual envía las señales al puente H, para poner en marcha los dos motores en un mismo sentido, y este mismo proceso se repite cuando habilitamos los demás botones-estados._
 
 
-En mi caso he hecho los siguientes cambios: 
+Todos los códigos para que funcionen como aplicación web tienen que estar almacenadas en **/var/www/html** ya que Apache tiene definido que se encuentren en ese path. Además, para tener los cambios localizados en el repo, he decidido incluirlo en [control](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/control).
+
+Los comandos que uso para ir probando los cambios en el servidor web son (y se puede ver este path en concreto): 
+
+```bash
+pi@raspberrypi:~/Desktop/tfg-jlopez/code/control $ sudo rm -rf /var/www/html/control/*
+pi@raspberrypi:~/Desktop/tfg-jlopez/code/control $ sudo cp  -r *  /var/www/html/control
+```
+
+En mi caso he hecho las siguientes versiones: 
 
 ### - Versión 1
 
+Como primera versión he decidido crear las diferentes imágenes para mejorar el entorno gráfico y el resultado final sería este:
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/HRI/HRI_v1.png" width="40%" height="40%">
+</p> 
+
+Además, he asignado el código de [testing_motors3.py](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/motors/testing_motors3.py) a la aplicación web como primera versión. Sin embargo, el movimiento obtenido no es el deseado: solo se mueve 1 segundo por cada vez que se pulsa y no cambia si antes de ese segundo se pulsa otra tecla. El objetivo ideal sería que el movimiento fuese continuo y se pudiese cambiar instantáneamente cuando se pulse otra tecla.
+
+**Video demostración de esta versión:**
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=Qvlo8doR_aU">
+    <img src="https://img.youtube.com/vi/Qvlo8doR_aU/mqdefault.jpg" alt="Comprehensive Markdown Crash Course">
+  </a>
+</p>
+
+### - Versión 2
 
 
