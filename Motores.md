@@ -1,5 +1,11 @@
 Los motores usados tanto para las ruedas como para la cámara son de [Parallax](https://www.parallax.com/product/parallax-standard-servo/). 
 
+El esquema que siguen es el siguiente: 
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/esquema_motores.jpg" width="40%" height="40%">
+
+</p>
 **Antes de ejecutar cualquier cosa relacionada con los motores es necesario ejecutar el siguiente comando:** 
 
 ```
