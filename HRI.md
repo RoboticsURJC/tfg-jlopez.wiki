@@ -15,6 +15,12 @@ sudo apt-get upgrade
 ```
 - Paso 2: Instalar Apache y PHP
 
+**¿Qué es Apache?**
+
+El servidor HTTP Apache es **un servidor web HTTP de código abierto**, para plataformas Unix, BSD, GNU/Linux, Microsoft Windows, Macintosh y otras, que implementa el protocolo HTTP/1.1 y la noción de sitio virtual según la normativa [RFC 2616](https://tools.ietf.org/html/rfc2616).
+
+[**¿Qué es PHP?**](https://www.php.net/manual/es/intro-whatis.php)
+
 ```bash
 sudo apt install apache2 php libapache2-mod-php
 ```
