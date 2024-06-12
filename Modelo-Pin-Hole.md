@@ -37,13 +37,14 @@ cx = 320 px y cy = 240 px
 
 Para poder obtenerlos necesitamos mirar sus páginas de [documentación](https://github.com/RoboticsURJC/tfg-jlopez/wiki/C%C3%A1mara) y calcularlo usando normalmente un patrón estilo tablero de ajedrez que está bien definido.
 Para poder conseguirlo se va a aplicar algún [algoritmo](https://www.youtube.com/watch?v=QV1a1G4lL3U) de los ya hechos.
-He creado los siguientes programas para ello:[calibration.py](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/camera/calibration/calibration.py),[process.py](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/camera/calibration/process.py) y [meanintrinsicmatrix.py](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/camera/calibration/validtests/meanintrisicmatrix.py)
+He creado los siguientes programas para ello:[calibration.py](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/camera/calibration/calibration.py) y [process.py](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/camera/calibration/process.py)
 De todas las calibraciones, finalmente nos quedamos con la media de los 10 últimos tests: 
 
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/calibration/intrinsicmedia.png" width="50%" height="50%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/calibration/distorsionmedia.png" width="50%" height="50%">
 <br>
-  Matriz media de intrínsecos.
+  Matriz media de parámetros intrínsecos y de distorsión.
 </p>
 
 Podemos ver que lo teórico difiere de la realidad ya que existen muchos factores que pueden influir y aunque el fabricante decida poner unos valores,cada cámara termina teniendo los suyos propios. 
