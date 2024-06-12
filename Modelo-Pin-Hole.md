@@ -41,8 +41,8 @@ He creado los siguientes programas para ello:[calibration.py](https://github.com
 De todas las calibraciones, finalmente nos quedamos con la media de los 10 últimos tests: 
 
 <p align="center">
-<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/calibration/intrinsicmedia.png" width="50%" height="50%">
-<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/calibration/distorsionmedia.png" width="50%" height="50%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/calibration/intrinsicmedia.png" >
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/calibration/distorsionmedia.png" >
 <br>
   Matriz media de parámetros intrínsecos y de distorsión.
 </p>
