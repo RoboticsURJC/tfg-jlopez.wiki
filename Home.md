@@ -523,8 +523,13 @@ Hoy me he propuesto dejar un poco de lado el modelo Pin Hole y ponerme a ser cap
 
 También he añadido ottro apartado de [herramientas/datos importantes](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Datos-importantes) a saber.
 
-Tamibén he inicializado otro apartado para el [módulo GPS]()
+Tamibén he inicializado otro apartado para el [módulo GPS](https://github.com/RoboticsURJC/tfg-jlopez/wiki/M%C3%B3dulo-GPS)
 
+### 11-12 de junio
+
+Estos días he conseguido que funcione la Raspberry pi como servidor web y he conseguido que se mueva el robot entero. He hecho una versión 1 que está almacenada en [control](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/control), usando el código de [testing_motors3.py](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/motors/testing_motors3.py).
+
+Todo está descrito en [HRI](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HRI)
 </details>
 
 # EVOLUCIÓN PROYECTO
