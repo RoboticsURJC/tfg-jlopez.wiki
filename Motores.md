@@ -6,6 +6,7 @@ El esquema que siguen es el siguiente:
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/esquema_motores.jpg" width="40%" height="40%">
 
 </p>
+
 **Antes de ejecutar cualquier cosa relacionada con los motores es necesario ejecutar el siguiente comando:** 
 
 ```
@@ -152,3 +153,7 @@ GPIO.cleanup()
 
 ```
 A continuación podrás ver un [video](https://www.youtube.com/shorts/s4KzOI_rSXI) que demuestra su funcionamiento 
+
+Cómo estoy  
+
+Para ello, he profundizado en conocimientos sobre el uso de PWM y dutycycle ([fuente 1](https://www.youtube.com/watch?v=CHbUgggVQpA) y [fuente 2](https://solectroshop.com/es/blog/que-es-pwm-y-como-usarlo--n38)).
