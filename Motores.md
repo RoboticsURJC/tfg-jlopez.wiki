@@ -154,6 +154,7 @@ GPIO.cleanup()
 ```
 A continuación podrás ver un [video](https://www.youtube.com/shorts/s4KzOI_rSXI) que demuestra su funcionamiento 
 
-Cómo estoy  
+La función **angle_to_percentage()** no realiza un movimento notable cuando quiere hacer giros por lo que, tuve que cambiar la lógica. Usando conceptos de PWM y dutycycle ([fuente 1](https://www.youtube.com/watch?v=CHbUgggVQpA) y [fuente 2](https://solectroshop.com/es/blog/que-es-pwm-y-como-usarlo--n38)) pude entender que estaba pasando y solucionarlo. 
+Aquí se puede ver 1 gráfica y un diagrama que demuestran la relación asignada para cada caso. Todo el código se encuentra en [py](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/control/py). IMPORTANTE: el programa stop.py está en proceso. 
 
-Para ello, he profundizado en conocimientos sobre el uso de PWM y dutycycle ([fuente 1](https://www.youtube.com/watch?v=CHbUgggVQpA) y [fuente 2](https://solectroshop.com/es/blog/que-es-pwm-y-como-usarlo--n38)).
+EL código de ahead.py es: 
