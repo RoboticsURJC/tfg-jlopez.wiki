@@ -572,9 +572,8 @@ En cada referencia que encuentre, existe un .bib y lo que te devuelve ese .bib l
 # [REGLAMENTO TFG](https://github.com/RoboticsURJC/tfg-jlopez/wiki/REGLAMENTO-TFG) 
 
 # OBJETIVOS ACTUALES
-- Volver a calibrar la cámara
 - Seguir con lo del modelo pin hole (y acabarlo también).
-- Crear el diseño en 3D y hacer sus planos en Freecad. (esperarnos ya que tiramos por usar 2 cámaras y 2 Pi y ya la estructura cambia) 
+- Crear el diseño en 3D y hacer sus planos en Freecad. (incluir módulo GPS)
 - Terminar de probar su funcionamiento completo.
 - Continuar con la investigación.
 - Acabar todo el proyecto este año.
