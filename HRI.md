@@ -136,5 +136,11 @@ Además, he asignado el código de [testing_motors3.py](https://github.com/Robot
 </p>
 
 ### - Versión 2
+En esta segunda versión he decidido mejorar el movimiento de los motores y por ello todo está documentado [allí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Motores). A nivel de la propia interfaz no he tocado nada.
 
-
+**Video demostración de esta versión:**
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=WHMJBj0a4j0">
+    <img src="https://img.youtube.com/vi/WHMJBj0a4j0/mqdefault.jpg" alt="Comprehensive Markdown Crash Course">
+  </a>
+</p>
