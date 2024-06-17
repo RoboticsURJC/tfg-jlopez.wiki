@@ -157,4 +157,46 @@ A continuación podrás ver un [video](https://www.youtube.com/shorts/s4KzOI_rSX
 La función **angle_to_percentage()** no realiza un movimento notable cuando quiere hacer giros por lo que, tuve que cambiar la lógica. Usando conceptos de PWM y dutycycle ([fuente 1](https://www.youtube.com/watch?v=CHbUgggVQpA) y [fuente 2](https://solectroshop.com/es/blog/que-es-pwm-y-como-usarlo--n38)) pude entender que estaba pasando y solucionarlo. 
 Aquí se puede ver 1 gráfica y un diagrama que demuestran la relación asignada para cada caso. Todo el código se encuentra en [py](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/control/py). IMPORTANTE: el programa stop.py está en proceso. 
 
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/PWM_diagram.png"
+ width="40%" height="40%">
+</p>
+
+
 EL código de ahead.py es: 
+
+```python
+# -*- coding: utf-8 -*-  # IMPORTANTE INCLUIRLO
+
+import RPi.GPIO as GPIO
+import time
+
+## ESQUEMA PARA LA RELACIÓN ÁNGULO/MOVIMIENTO DE LOS SERVOS:
+### ADELANTE ->      M_izq = 180º, M_Der = 0º
+### GIRO DERECHA->   M_izq = 180º, M_Der = 90º
+### GIRO IZQUIERDA-> M_izq = 90º, M_Der = 180º
+### ATRÁS->          M_izq = 0º, M_Der = 180º
+
+## 12% -> 180º
+##  2% ->   0º
+
+GPIO.setmode(GPIO.BOARD)
+GPIO.setwarnings(False) 
+
+#Usa pin 4 
+pwm_gpio_left = 7
+#Usa pin 18 
+pwm_gpio_right = 12
+frequence = 50
+
+GPIO.setup(pwm_gpio_left, GPIO.OUT)
+pwm_left = GPIO.PWM(pwm_gpio_left, frequence)
+GPIO.setup(pwm_gpio_right, GPIO.OUT)
+pwm_right = GPIO.PWM(pwm_gpio_right, frequence)
+
+#Va hacia adelante (180º, 0º)
+pwm_left.start(12)
+pwm_right.start(2)
+time.sleep(0.15)
+```
