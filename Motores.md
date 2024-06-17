@@ -164,7 +164,20 @@ Aquí se puede ver 1 gráfica y un diagrama que demuestran la relación asignada
 </p>
 
 
-EL código de ahead.py es: 
+Si nos damos cuenta existe una relación lineal entre PWM y duty cycle:  
+
+**12% -> 180º**
+
+**2%  -> 0º**
+
+Finalmente usando la ecuación de la recta podemos calcular la relación de grados -> % que estamos buscando:
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/linearequationPWM.png"
+ width="50%" height="50%">
+</p>
+
+El código de ahead.py es: 
 
 ```python
 # -*- coding: utf-8 -*-  # IMPORTANTE INCLUIRLO
