@@ -533,7 +533,7 @@ Todo está descrito en [HRI](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HRI
 
 ### 17 de Junio 
 
-Como el movimiento del robot no era claro (sobre todo en los giros hacia la derecha y la izquierda), he realizado una segunda versión también almacenada en [control](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/control) que explico detalladamente en el apartado [HRI](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HRI).
+Como el movimiento del robot no era claro (sobre todo en los giros hacia la derecha y la izquierda), he realizado una segunda versión también almacenada en [control](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/control) que explico detalladamente en el apartado [HRI](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HRI). Además como posibles modificaciones para crear el código, decidí crear [testing_motors4.py](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/motors/testing_motors4.py); pero en la interfaz gráfica no funcionaba. Finalmente, la versión 2 es la versión 1 pero con distinta lógica.  
 
 </details>
 
