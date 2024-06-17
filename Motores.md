@@ -177,7 +177,7 @@ Finalmente usando la ecuación de la recta podemos calcular la relación de grad
  width="50%" height="50%">
 </p>
 
-El código de ahead.py es: 
+El código de ahead.py (el resto de códigos son iguales) es: 
 
 ```python
 # -*- coding: utf-8 -*-  # IMPORTANTE INCLUIRLO
