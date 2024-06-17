@@ -530,6 +530,11 @@ Tamibén he inicializado otro apartado para el [módulo GPS](https://github.com/
 Estos días he conseguido que funcione la Raspberry pi como servidor web y he conseguido que se mueva el robot entero. He hecho una versión 1 que está almacenada en [control](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/control), usando el código de [testing_motors3.py](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/motors/testing_motors3.py).
 
 Todo está descrito en [HRI](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HRI)
+
+### 17 de Junio 
+
+Como el movimiento del robot no era claro (sobre todo en los giros hacia la derecha y la izquierda), he realizado una segunda versión también almacenada en [control](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/control) que explico detalladamente en el apartado [HRI](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HRI).
+
 </details>
 
 # EVOLUCIÓN PROYECTO
