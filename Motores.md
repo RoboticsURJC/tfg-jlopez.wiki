@@ -155,8 +155,7 @@ GPIO.cleanup()
 A continuación podrás ver un [video](https://www.youtube.com/shorts/s4KzOI_rSXI) que demuestra su funcionamiento 
 
 La función **angle_to_percentage()** no realiza un movimento notable cuando quiere hacer giros por lo que, tuve que cambiar la lógica. Usando conceptos de PWM y dutycycle ([fuente 1](https://www.youtube.com/watch?v=CHbUgggVQpA) y [fuente 2](https://solectroshop.com/es/blog/que-es-pwm-y-como-usarlo--n38)) pude entender que estaba pasando y solucionarlo. 
-Aquí se puede ver 1 gráfica y un diagrama que demuestran la relación asignada para cada caso. Todo el código se encuentra en [py](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/control/py). IMPORTANTE: el programa stop.py está en proceso. 
-
+Aquí se puede ver 1 gráfica y un diagrama que demuestran la relación asignada para cada caso. Todo el código se encuentra en [py](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/control/py). 
 
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/PWM_diagram.png"
@@ -180,8 +179,7 @@ Finalmente usando la ecuación de la recta podemos calcular la relación de grad
 El código de ahead.py (el resto de códigos son iguales) es: 
 
 ```python
-# -*- coding: utf-8 -*-  # IMPORTANTE INCLUIRLO
-
+# -*- coding: utf-8 -*-
 import RPi.GPIO as GPIO
 import time
 
@@ -192,10 +190,19 @@ import time
 ### ATRÁS->          M_izq = 0º, M_Der = 180º
 
 ## 12% -> 180º
-##  2% ->   0º
+##  2% ->   0º 
+
+def angle2dutycycle(angle):
+    x1 = 180
+    y1 = 12
+    x2 = 0
+    y2 = 2
+    c = y2
+    
+    dutycycle = ((y1 - y2) / (x1 - x2)) * angle + c
+    return dutycycle
 
 GPIO.setmode(GPIO.BOARD)
-GPIO.setwarnings(False) 
 
 #Usa pin 4 
 pwm_gpio_left = 7
@@ -209,7 +216,10 @@ GPIO.setup(pwm_gpio_right, GPIO.OUT)
 pwm_right = GPIO.PWM(pwm_gpio_right, frequence)
 
 #Va hacia adelante (180º, 0º)
-pwm_left.start(12)
-pwm_right.start(2)
+pwm_left.start(angle2dutycycle(180))
+pwm_right.start(angle2dutycycle(0))
 time.sleep(0.15)
+pwm_left.stop()
+pwm_right.stop()
+GPIO.cleanup()
 ```
