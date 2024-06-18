@@ -537,7 +537,8 @@ Como el movimiento del robot no era claro (sobre todo en los giros hacia la dere
 
 ### 18 de Junio 
 
-Sigo investigando acerca de HRI y de un movimiento fluido de los motores.
+Sigo investigando acerca de HRI y de un movimiento fluido de los motores. Acabo de solucionar el problema de la fluidez de los motores y del por qué no funcionaban exactamente igual si se ejecutaba directamente o a través de la interfaz web. El problema era que en [procesa.php](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/control/procesa.php) se estaba usando sudo python en vez de **sudo python3**.  También he incluido un favicon para solucionar el problema que me aparecía en la interfaz gráfica.
+
 </details>
 
 # EVOLUCIÓN PROYECTO
