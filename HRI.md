@@ -144,3 +144,8 @@ En esta segunda versión he decidido mejorar el movimiento de los motores y por 
     <img src="https://img.youtube.com/vi/WHMJBj0a4j0/mqdefault.jpg" alt="Comprehensive Markdown Crash Course">
   </a>
 </p>
+
+#### Incluir favicon
+
+He incluido un favicon al entorno gráfico para solucionar el problema de la interfaz en el entorno gráfico. 
+He usado las siguientes fuentes: [fuente 1](https://appwrk.com/resolving-favicon-ico-404-errors) y [fuente 2](https://www.youtube.com/watch?v=HXXfGD54vqY)
