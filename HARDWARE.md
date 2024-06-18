@@ -73,6 +73,14 @@ Incluir la estructura que haga con mi padre si lo consigo (aluminio...)
 [Información completa](https://github.com/RoboticsURJC/tfg-jlopez/wiki/C%C3%A1mara)
 </details>
 
+#### Módulo GPS
+<details>
+<summary>Aquí encontrarás toda la información sobre el módulo GPS</summary>
+
+<br></br>
+[Información completa](https://github.com/RoboticsURJC/tfg-jlopez/wiki/M%C3%B3dulo-GPS)
+</details>
+
 
 ### Estructura
 El robot inicialmente venía con la siguiente estructura: 
