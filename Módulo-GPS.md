@@ -89,6 +89,11 @@ sudo reboot
 
 Funcionalidad principal: Parsear (interpretar) mensajes NMEA recibidos desde dispositivos GPS para extraer información como latitud, longitud, tiempo, número de satélites, etc.
 
+Instalación: 
+```bash 
+sudo pip3 install pynmea2
+```
+
 - **serial**: El módulo serial es parte de la biblioteca pyserial, que permite la comunicación serial en Python, es decir, la comunicación con dispositivos que se conectan a través de puertos serie (como UART, RS232, etc.).
 
 Funcionalidad principal: Establecer comunicación serial con dispositivos externos, como un módulo GPS conectado a través de UART.
