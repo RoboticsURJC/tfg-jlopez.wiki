@@ -539,6 +539,14 @@ Como el movimiento del robot no era claro (sobre todo en los giros hacia la dere
 
 Sigo investigando acerca de HRI y de un movimiento fluido de los motores. Acabo de solucionar el problema de la fluidez de los motores y del por qué no funcionaban exactamente igual si se ejecutaba directamente o a través de la interfaz web. El problema era que en [procesa.php](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/control/procesa.php) se estaba usando sudo python en vez de **sudo python3**.  También he incluido un favicon para solucionar el problema que me aparecía en la interfaz gráfica.
 
+También he empezado a trabajar con el módulo GPS
+
+### 19,20 y 23 de Junio 
+
+Estos días estoy trabajando con el módulo GPS que tras varios intentos y muchos tutoriales y documentación después: por fin conseguí que funcionara y pudiese ver que los datos se reciben perfectamente. 
+
+Todo está documentado en el apartado de [GPS](https://github.com/RoboticsURJC/tfg-jlopez/wiki/M%C3%B3dulo-GPS).
+
 </details>
 
 # EVOLUCIÓN PROYECTO
@@ -585,6 +593,7 @@ En cada referencia que encuentre, existe un .bib y lo que te devuelve ese .bib l
 - Crear el diseño en 3D y hacer sus planos en Freecad. (incluir módulo GPS)
 - Terminar de probar su funcionamiento completo.
 - Continuar con la investigación.
+- Invastigar lo del módulo GPS y hacerlo funcionar
 - Acabar todo el proyecto este año.
 - Buscar algún ejemplo del estado del arte de los "potholes detection". 
 - Instalar Fritzing y hacer esquema de conexiones.
