@@ -43,7 +43,12 @@ Una vez conectado el sensor a la placa, es necesario configurar el puerto serie 
 ```bash 
 sudo raaspi-config
 ```
-Ve a interfacing Options -> Serial (deshabilitar login shell -> no y habilitar el serial interface -> yes) -> aceptar
+Ve a interfacing Options -> Serial (deshabilitar login shell -> no y habilitar el serial interface -> yes) -> Aceptar
+
+- Reinicia la pi: 
+```bash 
+sudo reboot
+```
 - Es necesario editar **/boot/config.txt**:
 ```bash 
 sudo nano /boot/config.txt
@@ -57,11 +62,74 @@ core_freq=250
 enable_uart=1
 force_turbo=1
 ```
+- Ajecuta: 
+```bash 
+ls -l /dev
+```
+y tienes que comprobar en qué orden están definido el serial0 o serial1 y a qué apunta serial 0: 
+
+Si **serial0->ttyAMA0** entonces ejecuta: 
+```bash 
+sudo systemctl stop serial-getty@ttyAMA0.service
+sudo systemctl disable serial-getty@ttyAMA0.service
+```
+Si **serial0->ttyS0** entonces ejecuta: 
+```bash
+sudo systemctl stop serial-getty@ttyS0.service
+sudo systemctl disable serial-getty@ttyS0.service
+``` 
+
 - Reinicia la pi: 
 ```bash 
 sudo reboot
 ```
+### Librerías usadas
 
+- **pynmea2**: pynmea2 es una biblioteca de Python para analizar datos en formato NMEA (National Marine Electronics Association), utilizado comúnmente en dispositivos GPS y otros dispositivos de navegación. Te permite interpretar y trabajar con datos específicos como posición GPS, velocidad, altitud, etc.
+
+Funcionalidad principal: Parsear (interpretar) mensajes NMEA recibidos desde dispositivos GPS para extraer información como latitud, longitud, tiempo, número de satélites, etc.
+
+- **serial**: El módulo serial es parte de la biblioteca pyserial, que permite la comunicación serial en Python, es decir, la comunicación con dispositivos que se conectan a través de puertos serie (como UART, RS232, etc.).
+
+Funcionalidad principal: Establecer comunicación serial con dispositivos externos, como un módulo GPS conectado a través de UART.
+
+
+### Código Desarrollado 
+
+- **1º Versión:** Parsea la información y solo imprime aquellos mensajes que son del tipo GGA.
+```python 
+import time
+import string
+import pynmea2
+import serial
+
+# $GPGGA,123519.00,4807.038,N,01131.000,E,1,08,0.9,545.4,M,-164.0,M,,,,*47 
+    # GGA         -> Global Positioning System Fix Data
+    # 123519.00   -> Hora 12:35:19 UTC
+    # 4807.038,N  -> Latitud 48 grados 07.038' N
+    # 01131.000,E -> Longitud 11 grados 31.000' E
+    # 08          -> Cantidad de satélites recibidos 
+    # 545.4,M     -> Altura en metros sobre el nivel del mar
+    # *47         -> Checksum o valor de control, siempre comienza con *
+
+while True:
+    port = "/dev/ttyS0"
+    ser = serial.Serial(port, baudrate=9600, timeout=0.5)
+    dataout = pynmea2.NMEAStreamReader()
+    newdata = ser.readline()
+    #print(newdata)
+    
+    if newdata:
+        try:
+            message = pynmea2.parse(newdata.decode('ascii', errors='replace'))
+            # imprime el mensaje del tipo $GPGGA 
+            if(isinstance(message, pynmea2.types.talker.GGA)):
+                print(message)
+        except pynmea2.ParseError as e:
+            pass
+            #print(f"Error parsing NMEA data")
+```
+Este código seha creado a partir de estas fuentes: [fuente 1](https://www.youtube.com/watch?v=3ysOqliO6F8) y [fuente 2](https://agelectronica.blog/2023/03/03/crea-tu-propio-gps-neo-6m-con-raspberry-pi/)
 
 ## Visualización en Google Maps
 
