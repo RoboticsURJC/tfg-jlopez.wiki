@@ -547,6 +547,8 @@ Estos días estoy trabajando con el módulo GPS que tras varios intentos y mucho
 
 Todo está documentado en el apartado de [GPS](https://github.com/RoboticsURJC/tfg-jlopez/wiki/M%C3%B3dulo-GPS).
 
+## 24 de Junio 
+Finalmente he conseguido que funcione el módulo y sea capaz de recibir datos y de mostrarlos correctamente. Ahora es el momento de hacer un tracking en tiempo real usando una interfaz gráfica. Estoy pensando en usar Google Maps API pero hay que pagar y Open Street Maps es otra opción pero no lo veo tan intuitivo. 
 </details>
 
 # EVOLUCIÓN PROYECTO
