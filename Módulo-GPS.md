@@ -92,7 +92,12 @@ cat /dev/ttyAMA0 # o cat /dev/ttyS0
 ```
 y aparezcan datos. 
 
-Otra opción para comprobar si funcionan los puerto series es usando la herramienta **
+Otra opción para comprobar si funcionan los puerto series es usando la herramienta **minicom**. 
+
+```bash
+ sudo minicom -b 9600 -o -D /dev/ttyAMA0
+```
+
 - Reinicia la pi: 
 ```bash 
 sudo reboot
@@ -103,9 +108,43 @@ sudo reboot
 
 Funcionalidad principal: Parsear (interpretar) mensajes NMEA recibidos desde dispositivos GPS para extraer información como latitud, longitud, tiempo, número de satélites, etc.
 
-Instalación: 
+**Instalación Raspbian buster:**
 ```bash 
 sudo pip3 install pynmea2
+```
+
+**Instalación Raspbian bookworm:**
+
+En versiones anteriores de Raspberry Pi OS, se podían instalar bibliotecas directamente en la versión del sistema de Python usando pip. Desde Raspberry Pi OS Bookworm, los usuarios no pueden instalar bibliotecas directamente en la versión del sistema de Python.
+
+En su lugar, se deben instalar las bibliotecas en un entorno virtual (venv). Para instalar una biblioteca a nivel del sistema para todos los usuarios, se debe instalar con apt.
+
+ Un entorno virtual es un contenedor donde se pueden instalar de manera segura módulos de terceros para que no interfieran con tu Python del sistema.
+
+
+ - **Crea un contenedor**: 
+
+```bash
+python --system-site-packages -m venv <env-name> # siendo <env-name> el nombre de contenedor que desees
+```
+
+- **Entra al entorno virtual:**
+
+```bash
+source <env-name>/bin/activate
+```
+
+El prefijo del comando en el prompt indica que la sesión actual del terminal está en un entorno virtual llamado <env-name>.
+
+
+- **Instala lo que necesites como hacías normalmente:**
+```bash 
+sudo pip3 install pynmea2
+```
+- **Para salir de un entorno virtual:**
+
+```bash 
+deactivate
 ```
 
 - **serial**: El módulo serial es parte de la biblioteca pyserial, que permite la comunicación serial en Python, es decir, la comunicación con dispositivos que se conectan a través de puertos serie (como UART, RS232, etc.).
