@@ -547,8 +547,15 @@ Estos días estoy trabajando con el módulo GPS que tras varios intentos y mucho
 
 Todo está documentado en el apartado de [GPS](https://github.com/RoboticsURJC/tfg-jlopez/wiki/M%C3%B3dulo-GPS).
 
-## 24 de Junio 
+## 24-26 de Junio 
 Finalmente he conseguido que funcione el módulo y sea capaz de recibir datos y de mostrarlos correctamente. Ahora es el momento de hacer un tracking en tiempo real usando una interfaz gráfica. Estoy pensando en usar Google Maps API pero hay que pagar y Open Street Maps es otra opción pero no lo veo tan intuitivo. 
+
+He estado trabajando con OpenStreetMaps, Leaflets y firebase para intentar obtener el mismo resultado que con Google Maps API pero la verdad que por intentar hacer las cosas deprisa y sin ser cuidadosa leyendo todos los pasos, he llegado a cargarme el sudo de mi placa. No podía hacer nada así que la única solución que encontré fue formatear y reinstalar de nuevo el sistema operativo. 
+
+Para mi sorpresa, fue que el sistema operativo actual ([Raspbian Bookworm 32 bits](https://www.raspberrypi.com/news/bookworm-the-new-version-of-raspberry-pi-os/)) era más nuevo que el que estaba usando antes y ya entendí que el problema de que algunas librerías que intentaba usar en la versión anterior estuviesen **deprecated (obsoletas)**. 
+
+Ahora estoy en un punto que tengo 2 versiones de los sistemas operativos: la anterior y la de ahora. Así que si alguna de las 2 me da problemas, puedo tirar por la otra. Para ver si era viable el proyecto usando la nueva versión, estuve poniendo en funcionamiento cada sensor. Dentro de cada apartado tienes una referencia sobre las cosas que han cambiado con respecto de una versión a otra.
+
 </details>
 
 # EVOLUCIÓN PROYECTO
