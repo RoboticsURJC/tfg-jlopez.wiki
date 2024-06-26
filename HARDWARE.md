@@ -18,19 +18,19 @@
 <summary>Aquí encontrarás toda la información sobre la placa</summary>
 
 <br></br>
-**Conexiones placa**
 
-Para poder comprobar todas las conexiones de la raspberry pi 4 se podrá hacer ejecutando el comando:
-```
-pinout
-```
+**Sistema Operativo**
 
-No confundir el nº de pin con el nº de GPIO.
+Cuando recibí el kit de la Raspberry pi 4 estaba instalado **raspbian Buster** y el proyecto se está realizando en ese sistema operativo hasta el día de hoy (26/06/2024). 
 
 <p align="center">
-<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/esquema_motores.jpg" width="40%" height="40%">
-<br>
-   Esquema de conexiones de la pi 4.
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/os/os_buster.png" width="30%" height="30%">
+</p>
+
+Sin embargo, cuando me he dado cuenta, he actualizado el sistema operativo a **raspbian bookworm** que es el último vigente y dentro de cada apartado estará explicado en qué versión están hechas las cosas: si buster o bookworm.
+
+<p align="center">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/os/os_bookworm.png" width="30%" height="30%">
 </p>
 
 
@@ -46,16 +46,11 @@ Resultado final:
   Empalme ya funcionando con el robot.
 </p>
 
-Finalmente, Julio me recomendó quitar el empalme debido a que los motores se pueden quedar sin amperaje.  
+Finalmente, Julio me recomendó quitar el empalme debido a que los motores se pueden quedar sin amperaje. 
 
-Para la sujección de la misma, Julio me propuso usar velcro pero debido al rodaje diario que ha recibido, no terminaba de ofrecer la estabilidad y sujección que necesitaba. 
-
-Por lo tanto, mientras que todavía no he podido desarrollar las piezas en 3D, estoy buscando otra solución. 
-
-Incluir la estructura que haga con mi padre si lo consigo (aluminio...)
+Mientras el robot no esté diseñado en 3D, se ha decidido usar una caja de plástico con velcro en la parte inferior para sujetar la placa y así el cable de la cámara no quede tirante. 
 
 </details>
-
 
 #### Motores
 <details>
@@ -87,8 +82,6 @@ El robot inicialmente venía con la siguiente estructura:
 <p align="center">
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/Original.png">
 </p>
-
-
 
 Sin embargo, para el desarrollo del proyecto necesitaba que la disposición de la cámara fuese hacia abajo para poder profundizar con el modelo pinhole y debido a problemas a lo largo del desarrollo he tenido que modificar la estructura que finalmente ha quedado así: 
 
