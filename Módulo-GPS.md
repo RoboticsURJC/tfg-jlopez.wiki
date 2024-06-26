@@ -44,7 +44,7 @@ Una vez conectado el sensor a la placa, es necesario configurar el puerto serie 
 
 - Abre raspberry config: 
 ```bash 
-sudo raaspi-config
+sudo raspi-config
 ```
 Ve a interfacing Options -> Serial (deshabilitar login shell -> no y habilitar el serial interface -> yes) -> Aceptar
 
@@ -53,10 +53,14 @@ Ve a interfacing Options -> Serial (deshabilitar login shell -> no y habilitar e
 sudo reboot
 ```
 - Es necesario editar **/boot/config.txt**:
+
+**¡¡¡ATENCIÓN!!!** para el SO más actual (raspbian bookworm) habrá que editar /boot/firmware/config.txt
+
 ```bash 
-sudo nano /boot/config.txt
+sudo nano /boot/config.txt # sudo nano /boot/firmware/config.txt
 ```
-Al final de este fichero hay ue añadir las siguientes líneas: 
+
+Al final de este fichero hay que añadir las siguientes líneas: 
 
 ```bash 
 dtparam=spi=on
@@ -81,7 +85,14 @@ Si **serial0->ttyS0** entonces ejecuta:
 sudo systemctl stop serial-getty@ttyS0.service
 sudo systemctl disable serial-getty@ttyS0.service
 ``` 
+**¡¡¡ATENCIÓN!!!** si solo aparece un serial definido cuando se miran los dispositivos en el S0 más actual (raspbian bookworm), no pasa nada siempre y cuando se haga:
 
+```bash
+cat /dev/ttyAMA0 # o cat /dev/ttyS0
+```
+y aparezcan datos. 
+
+Otra opción para comprobar si funcionan los puerto series es usando la herramienta **
 - Reinicia la pi: 
 ```bash 
 sudo reboot
@@ -121,7 +132,7 @@ import serial
     # *47         -> Checksum o valor de control, siempre comienza con *
 
 while True:
-    port = "/dev/ttyS0"
+    port = "/dev/ttyAMA0"
     ser = serial.Serial(port, baudrate=9600, timeout=0.5)
     dataout = pynmea2.NMEAStreamReader()
     newdata = ser.readline()
