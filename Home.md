@@ -570,6 +570,8 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
     - [Estructura](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#estructura)
       * [Impresión 3D](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#impresión-3d)
 2. Software
+   - [Motores](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Motores#software)
+   - [Cámara](https://github.com/RoboticsURJC/tfg-jlopez/wiki/C%C3%A1mara#software)
    - [Modelo Pin Hole](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Modelo-Pin-Hole)
       * [Parámetros intrínsecos](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Modelo-Pin-Hole#parámetros-intrínsecos)
         - [Teóricos](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Modelo-Pin-Hole#parámetros-intrínsecos-teóricos)
@@ -579,7 +581,7 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
         - [Hipótesis Suelo](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Hip%C3%B3tesis-suelo)
         - [Usando profundidad](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Usando-profundidad)
     - [HRI](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HRI)
-    - [Software del Módulo GPS](https://github.com/RoboticsURJC/tfg-jlopez/wiki/M%C3%B3dulo-GPS#c%C3%B3digo-y-librer%C3%ADas-usadas)
+    - [Módulo GPS](https://github.com/RoboticsURJC/tfg-jlopez/wiki/M%C3%B3dulo-GPS#c%C3%B3digo-y-librer%C3%ADas-usadas)
     - [Otros desarrollos](#otros-desarrollos)
 
 3. [VNC](https://github.com/RoboticsURJC/tfg-jlopez/wiki/VNC)
