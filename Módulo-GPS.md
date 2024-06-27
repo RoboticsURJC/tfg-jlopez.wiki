@@ -200,16 +200,25 @@ Este código seha creado a partir de estas fuentes: [fuente 1](https://www.youtu
 Tengo que conseguirlo y documentarlo
 
 GOOGLE MAPS API
+
 https://www.youtube.com/watch?v=l4QnAPgiD5Q 
 
 OPENSTREET MAPS, FIREBASE Y LEAFTLETS
+
 https://www.youtube.com/watch?v=9ekLa6jKuAY
+
 https://www.youtube.com/watch?v=KVjdId6NelA
+
 https://www.youtube.com/watch?v=nRpBxiZMm0g
+
 https://politicnewsbusterinsiderpostreview.blogspot.com/2021/03/vuejsrealtime-geolocation-tracking-with.html
+
 https://www.youtube.com/watch?v=lTo_QFjj3dY
+
 https://firebase.google.com/?hl=es
+
 https://www.youtube.com/watch?v=oUs0j97Jo3A
+
 https://www.youtube.com/watch?v=ILTo8IvFXJw
 
 ## Estado actual del robot 
