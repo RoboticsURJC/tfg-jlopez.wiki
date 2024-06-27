@@ -556,6 +556,16 @@ Para mi sorpresa, fue que el sistema operativo actual ([Raspbian Bookworm 32 bit
 
 Ahora estoy en un punto que tengo 2 versiones de los sistemas operativos: la anterior y la de ahora. Así que si alguna de las 2 me da problemas, puedo tirar por la otra. Para ver si era viable el proyecto usando la nueva versión, estuve poniendo en funcionamiento cada sensor. Dentro de cada apartado tienes una referencia sobre las cosas que han cambiado con respecto de una versión a otra.
 
+# 27 Junio
+
+Voy a seguir con mi proyecto con la última versión del Sistema Operativo (raspbian Bookworm) y he acabado de actualizar lo que me faltaba de la wiki.
+
+Tras la tutoría de ayer y la curiosidad que me generó el hecho de encontrar el por qué una versión de python frente a otra provocase el mal funcionamiento de los motores, ha hecho investigase al respecto pero no encontrara nada en concreto salvo lógicamente advertirme que si uso python3 es mejor ya que es la última versión. 
+
+En relación al tracking en tiempo real, voy a dejarlo por unos días porque el tiempo en mi zona no es lo más favorable y no quiero estropearlo. Además me corre más prisa dejar hecho toda la impresión 3D ya que en mi antiguo instituto me han permitido imprimirlo a lo largo del mes de julio. 
+
+Yo en mi instituto usaba Sketch up para diseñar las piezas pero en este ocasión he decidido familiarizame con [Freecad](https://www.freecad.org/index.php?lang=es_ES) ya que es una de las herramientas que he aprendido en la universidad y que gracias a mi profesor [Obijuan](https://es.wikipedia.org/wiki/Juan_Gonz%C3%A1lez_G%C3%B3mez) ha conseguido despertar mi curiosidad hacia ella.  
+
 </details>
 
 # EVOLUCIÓN PROYECTO
