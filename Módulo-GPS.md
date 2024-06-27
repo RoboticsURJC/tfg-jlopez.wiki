@@ -92,6 +92,12 @@ cat /dev/ttyAMA0 # o cat /dev/ttyS0
 ```
 y aparezcan datos. 
 
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/gps/workinggps.png" width=50% height=50%>
+</p> 
+
+
 Otra opción para comprobar si funcionan los puerto series es usando la herramienta **minicom**. 
 
 ```bash
@@ -193,3 +199,11 @@ Este código seha creado a partir de estas fuentes: [fuente 1](https://www.youtu
 
 
 https://www.youtube.com/watch?v=l4QnAPgiD5Q  (sencillo pero no quiero pagar por google maps api) 
+
+## Estado actual del robot 
+
+### 27/06/2024
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/gps/pibot-gps.jpeg" width=40% height=40%>
+</p> 
