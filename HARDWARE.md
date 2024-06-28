@@ -96,6 +96,21 @@ Sin embargo, el objetivo final de todo esto es que la estructura completa sea he
 
 
 #### Impresión 3D
-- Imprimirla en la universidad/instituto
-- Diseñar con Freecad y documentar todo el proceso
+Para poder conseguir la impresión 3D, he decidido usar [FreeCad](https://www.freecad.org/) y [Cura](https://ultimaker.com/es/software/ultimaker-cura/) 
+
+Primero de todo, es necesario medir con un calibre las dimensiones de los materiales: 
+
+<p align="center">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/calib1.jpeg" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/calib2.jpeg" width="20%" height="20%">
+</p>
+
+De la **base del robot** he podido obtener los siguientes planos en 2D: 
+
+<p align="center">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/esquemabase.jpeg" width="20%" height="20%">
+</p>
+
+
+Añadir imagen usando el software de Vidal!!!
 
