@@ -556,7 +556,7 @@ Para mi sorpresa, fue que el sistema operativo actual ([Raspbian Bookworm 32 bit
 
 Ahora estoy en un punto que tengo 2 versiones de los sistemas operativos: la anterior y la de ahora. Así que si alguna de las 2 me da problemas, puedo tirar por la otra. Para ver si era viable el proyecto usando la nueva versión, estuve poniendo en funcionamiento cada sensor. Dentro de cada apartado tienes una referencia sobre las cosas que han cambiado con respecto de una versión a otra.
 
-## 27 de Junio
+## 27-28 de Junio
 
 Voy a seguir con mi proyecto con la última versión del Sistema Operativo (raspbian Bookworm) y he acabado de actualizar lo que me faltaba de la wiki.
 
@@ -566,6 +566,7 @@ En relación al tracking en tiempo real, voy a dejarlo por unos días porque el 
 
 Yo en mi instituto usaba Sketch up para diseñar las piezas pero en este ocasión he decidido familiarizame con [Freecad](https://www.freecad.org/index.php?lang=es_ES) ya que es una de las herramientas que he aprendido en la universidad y que gracias a mi profesor [Obijuan](https://es.wikipedia.org/wiki/Juan_Gonz%C3%A1lez_G%C3%B3mez) ha conseguido despertar mi curiosidad hacia ella.  
 
+Toda la información está detallada en el apartado de [Impresión 3D](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#impresión-3d)
 </details>
 
 # EVOLUCIÓN PROYECTO
