@@ -576,6 +576,9 @@ Toda la información está detallada en el apartado de [Impresión 3D](https://g
 
 ### 1-2 Julio
 
+<summary>¡Despliégame!</summary>
+
+<br></br>
 Sigo con impresión 3D y todo está documentado en el apartado de [Impresión 3D](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#impresión-3d)
 
 
