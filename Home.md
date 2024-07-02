@@ -17,6 +17,7 @@ Dentro de cada desplegable podrás encontrar toda la información al respecto.
 5. [Marzo 2024](#marzo-2024)
 6. [Abril 2024](#abril-2024)
 7. [Junio 2024](#junio-2024)
+8. [Julio 2024](#julio-2024)
 
 ## Septiembre 2023
 
@@ -567,6 +568,17 @@ En relación al tracking en tiempo real, voy a dejarlo por unos días porque el 
 Yo en mi instituto usaba Sketch up para diseñar las piezas pero en este ocasión he decidido familiarizame con [Freecad](https://www.freecad.org/index.php?lang=es_ES) ya que es una de las herramientas que he aprendido en la universidad y que gracias a mi profesor [Obijuan](https://es.wikipedia.org/wiki/Juan_Gonz%C3%A1lez_G%C3%B3mez) ha conseguido despertar mi curiosidad hacia ella.  
 
 Toda la información está detallada en el apartado de [Impresión 3D](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#impresión-3d)
+</details>
+
+## Julio 2024
+
+<details>
+
+### 1-2 Julio
+
+Sigo con impresión 3D y todo está documentado en el apartado de [Impresión 3D](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#impresión-3d)
+
+
 </details>
 
 # EVOLUCIÓN PROYECTO
