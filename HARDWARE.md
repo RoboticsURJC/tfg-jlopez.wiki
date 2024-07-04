@@ -114,6 +114,13 @@ Del robot he podido obtener los siguientes planos en 2D:
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/planos4.jpeg" width="20%" height="20%">
 </p>
 
+
+Maquetas que he ido realizando en cartón: 
+
+<p align="center">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/boceto_carton1.jpeg" width="20%" height="20%">
+
+</p>
 Aquí iré añadiendo imágenes de las piezas obtenidas en Freecad y Cura:  
 
 <p align="center">
