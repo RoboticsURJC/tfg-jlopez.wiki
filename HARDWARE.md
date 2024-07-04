@@ -108,7 +108,10 @@ Primero de todo, es necesario medir con un calibre las dimensiones de los materi
 Del robot he podido obtener los siguientes planos en 2D: 
 
 <p align="center">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/esquemabase.jpeg" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/planos1.jpeg" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/planos2.jpeg" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/planos3.jpeg" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/planos4.jpeg" width="20%" height="20%">
 </p>
 
 Aquí iré añadiendo imágenes de las piezas obtenidas en Freecad y Cura:  
@@ -128,3 +131,10 @@ Aquí iré añadiendo imágenes de las piezas obtenidas en Freecad y Cura:
 <p align="center">
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/pieza-base.gif" width="20%" height="20%">
 </p>
+
+Tutoriales en los que me he basado:
+
+- **Aprender sobre FreeCad**: [Obijuan](https://www.youtube.com/watch?v=2_DbFzFV9D4&list=PLmnz0JqIMEzWQV-3ce9tVB_LFH9a91YHf), [FreeCad par ingenieros](https://www.youtube.com/watch?v=4zp2DrWv8Wk&list=PLEpca2UUEwQeHp33w36SCzmCz_KKzaMKr&index=10)
+
+De ambos canales todos sus videos son muy buenos
+- **Bisagras**: [bisagra fusion 360](https://www.youtube.com/watch?v=PSznLz01a3E)
