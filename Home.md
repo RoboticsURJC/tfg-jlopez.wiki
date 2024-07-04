@@ -574,12 +574,13 @@ Toda la información está detallada en el apartado de [Impresión 3D](https://g
 
 <details>
 
-### 1-2 Julio
-
 <summary>¡Despliégame!</summary>
 
 <br></br>
-Sigo con impresión 3D y todo está documentado en el apartado de [Impresión 3D](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#impresión-3d)
+### 1-4 Julio
+
+Sigo con impresión 3D: he hecho todos los planos, bocetos tanto a papel (2D), cartón (3D) y diseños en 3D. Todo está documentado en el apartado de [Impresión 3D](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#impresión-3d)
+
 
 
 </details>
