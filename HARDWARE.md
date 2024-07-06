@@ -115,6 +115,12 @@ Del robot he podido obtener los siguientes planos en 2D:
 </p>
 
 
+Boceto realizado en papel: 
+
+<p align="center">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/boceto_papel.jpeg" width="20%" height="20%">
+</p>
+
 Maqueta que he ido realizando en cartón (con todos sus detalles): 
 
 <p align="center">
