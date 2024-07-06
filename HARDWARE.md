@@ -115,10 +115,16 @@ Del robot he podido obtener los siguientes planos en 2D:
 </p>
 
 
-Maquetas que he ido realizando en cartón: 
+Maqueta que he ido realizando en cartón (con todos sus detalles): 
 
 <p align="center">
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/boceto_carton1.jpeg" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/boceto_carton2.jpeg" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/boceto_carton3.jpeg" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/boceto_carton4.jpeg" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/boceto_carton5.jpeg" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/boceto_carton6.jpeg" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/boceto_carton7.jpeg" width="20%" height="20%">
 
 </p>
 Aquí iré añadiendo imágenes de las piezas obtenidas en Freecad y Cura:  
@@ -138,6 +144,13 @@ Aquí iré añadiendo imágenes de las piezas obtenidas en Freecad y Cura:
 <p align="center">
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/pieza-base.gif" width="20%" height="20%">
 </p>
+
+Descripción de cada pieza y su funcionalidad
+
+##### Pieza 1
+
+
+##### Pieza 2
 
 Tutoriales en los que me he basado:
 
