@@ -581,7 +581,9 @@ Toda la información está detallada en el apartado de [Impresión 3D](https://g
 
 Sigo con impresión 3D: he hecho todos los planos, bocetos tanto a papel (2D), cartón (3D) y diseños en 3D. Todo está documentado en el apartado de [Impresión 3D](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#impresión-3d)
 
+### 6 Julio
 
+He acabado la maqueta de cartón, ya tengo en mente el diseño completo en 3D que voy a proceder a hacerlo. Todo está documentado en el apartado de [Impresión 3D](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#impresión-3d)
 
 </details>
 
