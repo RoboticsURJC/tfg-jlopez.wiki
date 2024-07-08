@@ -153,7 +153,9 @@ Aquí iré añadiendo imágenes de las piezas obtenidas en Freecad y Cura:
 </p>
 
 <p align="center">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/pieza-base.gif" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/pieza-base.gif" width="40%" height="40%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/pieza2.gif" width="40%" height="40%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/pieza3.gif" width="40%" height="40%">
 </p>
 
 Descripción de cada pieza y su funcionalidad
