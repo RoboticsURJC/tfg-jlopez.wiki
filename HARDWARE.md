@@ -140,11 +140,16 @@ Aquí iré añadiendo imágenes de las piezas obtenidas en Freecad y Cura:
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/base.png" width="20%" height="20%">
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/base2.png" width="20%" height="20%">
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/base_complete.png" width="20%" height="20%">
-</p>
-
-
-<p align="center">
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/base_cura.png" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d1.png" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d2.png" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d3.png" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d4.png" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d5.png" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d6.png" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d7.png" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d8.png" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d9.png" width="20%" height="20%">
 </p>
 
 <p align="center">
