@@ -585,9 +585,13 @@ Sigo con impresión 3D: he hecho todos los planos, bocetos tanto a papel (2D), c
 
 He acabado la maqueta de cartón, ya tengo en mente el diseño completo en 3D que voy a proceder a hacerlo. Todo está documentado en el apartado de [Impresión 3D](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#impresión-3d)
 
-### 7-8 Julio
+### 7-10 Julio
 
-He estado trabajando con el diseño completo y estoy realizando las primeras impresiones en el instituto. Todo está documentado en el apartado de [Impresión 3D](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#impresión-3d)
+He estado trabajando con el diseño completo y estoy realizando las primeras impresiones en el instituto. Todo está documentado en el apartado de [Impresión 3D](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#impresión-3d). 
+
+Además he estado trabajando en la [memoria](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/memoria) del proyecto. He escrito la introducción y un poco sobre la robótica, los tipos de robots y su historia. 
+
+He tenido problemas de impresión y tengo que cambiar la lógica de usar una pieza completa a varias usando tornillos. Todo está documentado en el apartado de [Impresión 3D](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#impresión-3d). 
 
 </details>
 
