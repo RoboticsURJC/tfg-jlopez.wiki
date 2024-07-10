@@ -169,6 +169,8 @@ He tenido problemas de impresión así que tengo que cambiar la lógica de dise�
 ##### Versión 2: 
 
 
+
+Uso ABS porque es mejor para el prototipado
 Descripción de cada pieza y su funcionalidad
 
 ##### Pieza 1
