@@ -133,6 +133,8 @@ Maqueta que he ido realizando en cartón (con todos sus detalles):
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/boceto_carton7.jpeg" width="20%" height="20%">
 
 </p>
+
+##### Versión 1: 
 Aquí iré añadiendo imágenes de las piezas obtenidas en Freecad y Cura:  
 
 <p align="center">
@@ -157,6 +159,15 @@ Aquí iré añadiendo imágenes de las piezas obtenidas en Freecad y Cura:
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/pieza2.gif" width="40%" height="40%">
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/pieza3.gif" width="40%" height="40%">
 </p>
+
+He tenido problemas de impresión así que tengo que cambiar la lógica de diseño.
+
+<p align="center">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/piezav1error.jpeg" width="40%" height="40%">
+</p>
+
+##### Versión 2: 
+
 
 Descripción de cada pieza y su funcionalidad
 
