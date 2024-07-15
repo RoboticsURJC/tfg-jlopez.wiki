@@ -142,7 +142,6 @@ Aquí iré añadiendo imágenes de las piezas obtenidas en Freecad y Cura:
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/base.png" width="20%" height="20%">
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/base2.png" width="20%" height="20%">
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/base_complete.png" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/base_cura.png" width="20%" height="20%">
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d1.png" width="20%" height="20%">
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d2.png" width="20%" height="20%">
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d3.png" width="20%" height="20%">
@@ -152,6 +151,9 @@ Aquí iré añadiendo imágenes de las piezas obtenidas en Freecad y Cura:
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d7.png" width="20%" height="20%">
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d8.png" width="20%" height="20%">
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d9.png" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d10.png" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d12.png" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d13.png" width="20%" height="20%">
 </p>
 
 <p align="center">
@@ -168,8 +170,21 @@ He tenido problemas de impresión así que tengo que cambiar la lógica de dise�
 
 ##### Versión 2: 
 
+<p align="center">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d11.png" width="40%" height="40%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d14.png" width="40%" height="40%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d15.png" width="40%" height="40%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d16.png" width="40%" height="40%">
+</p>
 
+Aquí se puede ver imágenes de cura y cómo se va imprimiendo: 
 
+<p align="center">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/cura2.png" width="40%" height="40%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/impresion.jpeg" width="40%" height="40%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/impresion2.jpeg" width="40%" height="40%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/impresion3.jpeg" width="40%" height="40%">
+</p>
 Uso ABS porque es mejor para el prototipado
 Descripción de cada pieza y su funcionalidad
 
