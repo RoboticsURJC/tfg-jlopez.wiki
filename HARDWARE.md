@@ -200,3 +200,4 @@ Tutoriales en los que me he basado:
 De ambos canales todos sus videos son muy buenos
 - **Bisagras**: [bisagra fusion 360](https://www.youtube.com/watch?v=PSznLz01a3E)
 - **Shape binders**: [shape binder](https://www.youtube.com/watch?v=MCY5IrWrHrU)
+- **Planos inclinados**:[plano inclinado](https://www.youtube.com/watch?v=T4hKW1mLrCw)
