@@ -593,6 +593,19 @@ Además he estado trabajando en la [memoria](https://github.com/RoboticsURJC/tfg
 
 He tenido problemas de impresión y tengo que cambiar la lógica de usar una pieza completa a varias usando tornillos. Todo está documentado en el apartado de [Impresión 3D](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#impresión-3d). 
 
+
+16-18 Julio
+
+Tras estar más de 2 semanas con el diseño 3d y conseguir sacar todas las medidas, finalmente lo he conseguido. Sin embargo, tras múltiples intentos de conseguir imprimir las piezas, no he podido hacerlo correctamente: se levantaba la pieza de la cama, se producía wrapping, cambiar muchos parámetros del mismo (altura de capa, relleno, temperatura de la cama, del extrusor, limpieza del cristal con acetona, calibración...),  muchas horas de impresión, etc. Además no disponía 24/7 del tiempo para esstar pendiente de la impresora, solo las mañanas. 
+
+Por lo tanto, ya que el instituto cierra mañana y necesito las piezas, voy a pedir a alguien que me las imprima ya que he llegado a la conclusión que es por culpa de la impresora, no de mi diseño hecho en varias piezas.
+
+Para poder seguir avanzando con el proyecto, he vuelto a montar el robot en su versión de metal. 
+
+Estoy profundizando en la redacción de la memoria y mi soltura con latex en este formato. 
+
+También, he empezado a investigar acerca de las IA aplicadas a una Raspberry-pi. 
+
 </details>
 
 # EVOLUCIÓN PROYECTO
