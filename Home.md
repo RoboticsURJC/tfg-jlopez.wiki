@@ -612,7 +612,7 @@ Hoy he avanzado más en la redacción en latex y ya he aprendido a soltarme y a 
 
 Además, un amigo mío me está imprimiendo las piezas y de momento la primera tiene muy buena pinta: 
 <p align="center">
-<img src="" width="40%" height="40%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/baseGonzalo.jpeg" width="40%" height="40%">
 </p>
 
 Por último, he empezado la investigación sobre aprendizaje automático de detección de suelo: los actuales, desarrollos, más adecuados para la Raspberry ya que su cómputo tiene que ser liviano para hacerlo en tiempo real 
