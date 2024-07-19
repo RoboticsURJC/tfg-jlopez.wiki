@@ -606,6 +606,16 @@ Estoy profundizando en la redacción de la memoria y mi soltura con latex en est
 
 También, he empezado a investigar acerca de las IA aplicadas a una Raspberry-pi. 
 
+19 Julio 
+
+Hoy he avanzado más en la redacción en latex y ya he aprendido a soltarme y a tenerlo todo mucho más claro. Voy por el apartado de Robots de Campo. 
+
+Además, un amigo mío me está imprimiendo las piezas y de momento la primera tiene muy buena pinta: 
+<p align="center">
+<img src="" width="40%" height="40%">
+</p>
+
+Por último, he empezado la investigación sobre aprendizaje automático de detección de suelo: los actuales, desarrollos, más adecuados para la Raspberry ya que su cómputo tiene que ser liviano para hacerlo en tiempo real 
 </details>
 
 # EVOLUCIÓN PROYECTO
