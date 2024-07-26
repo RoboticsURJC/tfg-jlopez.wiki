@@ -594,7 +594,7 @@ Además he estado trabajando en la [memoria](https://github.com/RoboticsURJC/tfg
 He tenido problemas de impresión y tengo que cambiar la lógica de usar una pieza completa a varias usando tornillos. Todo está documentado en el apartado de [Impresión 3D](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#impresión-3d). 
 
 
-16-18 Julio
+### 16-18 Julio
 
 Tras estar más de 2 semanas con el diseño 3d y conseguir sacar todas las medidas, finalmente lo he conseguido. Sin embargo, tras múltiples intentos de conseguir imprimir las piezas, no he podido hacerlo correctamente: se levantaba la pieza de la cama, se producía wrapping, cambiar muchos parámetros del mismo (altura de capa, relleno, temperatura de la cama, del extrusor, limpieza del cristal con acetona, calibración...),  muchas horas de impresión, etc. Además no disponía 24/7 del tiempo para esstar pendiente de la impresora, solo las mañanas. 
 
@@ -606,7 +606,7 @@ Estoy profundizando en la redacción de la memoria y mi soltura con latex en est
 
 También, he empezado a investigar acerca de las IA aplicadas a una Raspberry-pi. 
 
-19-20 Julio 
+### 19-20 Julio 
 
 Hoy he avanzado más en la redacción en latex y ya he aprendido a soltarme y a tenerlo todo mucho más claro. Voy por el apartado de Robots de Campo. 
 
@@ -617,9 +617,16 @@ Además, un amigo mío me está imprimiendo las piezas y de momento la primera t
 
 Por último, he empezado la investigación sobre aprendizaje automático de detección de suelo: los actuales, desarrollos, más adecuados para la Raspberry ya que su cómputo tiene que ser liviano para hacerlo en tiempo real 
 
-23 Julio 
+### 23 Julio 
 
 Sigo con la redacción de la memoria (acabo de terminar el apartado de robots low-cost) y a la espera de que hoy paso a recoger las piezas en 3D que ha estado imprimiendo mi compañero Gonzalo.
+
+### 24-26 Julio 
+
+Ya tengo el robot montado y probado todos sus sensores y actuadores (sólo no funciona la cámara: tengo que revisar).
+
+Estoy modificando la memoria ya que se han encontrado erratas tras la tutoría y ahora se lo mandaré a Julio para que haga una revisión más detallada.
+
 </details>
 
 # EVOLUCIÓN PROYECTO
