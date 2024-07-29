@@ -171,6 +171,8 @@ He tenido problemas de impresión así que tengo que cambiar la lógica de dise�
 
 ##### Versión 2: 
 
+Decidí partir el diseño en varias partes:
+
 <p align="center">
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/3d11.png" width="50%" height="50%">
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/3d14.png" width="50%" height="50%">
@@ -178,16 +180,37 @@ He tenido problemas de impresión así que tengo que cambiar la lógica de dise�
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/3d16.png" width="50%" height="50%">
 </p>
 
-Aquí se puede ver imágenes de cura y cómo se va imprimiendo: 
+Sin embargo, a la hora de imprimir tuve muchos problemas con la impresora que estaba usando que se trataba de una Ultimaker 2+. 
 
 <p align="center">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/cura2.png" width="40%" height="40%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/impresion.jpeg" width="40%" height="40%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/impresion2.jpeg" width="40%" height="40%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/impresion3.jpeg" width="40%" height="40%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/impresoIES/impresion.jpeg" width="40%" height="40%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/impresoIES/impresion2.jpeg" width="40%" height="40%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/impresoIES/impresion3.jpeg" width="40%" height="40%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/impresoIES/torcido.jpg" width="40%" height="40%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/impresoIES/camarav1.jpg" width="40%" height="40%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/impresoIES/camarav2.jpg" width="40%" height="40%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/impresoIES/base2.jpg" width="40%" height="40%">
 </p>
 
-### Descripción detallada
+Estos eran los valores de CURA que usé para la impresión:
+
+
+* Custom Julia ABS. Estos ajustes eran de un rollo de ABS que había en el instituto cuando llegué.
+
+INCLUIR IMÁGENES
+
+* [ABS smartfill Julia](https://www.amazon.es/SMARTFIL-Filamento-impresi%C3%B3n-Acabado-acetona/dp/B07CKYFD5Q/ref=mp_s_a_1_20_sspa?crid=2O5UCFT9F4EWQ&dib=eyJ2IjoiMSJ9.3wZ6gqF6urjAwhjHsGqun1n6fQZHiW6ZCaUT2bKzbGpoe9L7tjyjwgu6VGfqeGJqX3uRi1Us6NwocBJYdLmpTS18EuSpuy2Ek4ghy8HPW2kEmZfKJywxA7ixuL5aVo9gZCBoHPlWrVY96LexAEkJh9-e9u_oVc4KWEDz42dlsic5ryDey168PZWGSxynEWvCREjv5KAGC6mK-_Wmq2cT-w.M9THiUj60wD1KBaeGMID2GjocsE65D541t732HL32ao&dib_tag=se&keywords=filamento+3d+3mm+abs&qid=1720517370&sprefix=filamento+3d+3mm+abs%2Caps%2C134&sr=8-20-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9waG9uZV9zZWFyY2hfbXRm&psc=1). Como del rollo que había en el instituto quedaba poco, decidí comprar otro rollo. Estos son los ajustes, según las expecificaciones: 
+
+INCLUIR IMÁGENES
+
+* ABS smartfill Julia v2. Como no conseguía hacer las piezas completamente, decidí cambiar de configuración  
+INCLUIR IMÁGENES
+
+
+
+Finalmente, tras muchos intentos fallidos, opté por pedir a que alguien externo lo imprimiese y demostrarme a mí misma que yo no era el problema. Mi compañero y amigo Gonzalo Vega me lo pudo imprimir sin problemas con un acabado azul precioso.
+
+### Descripción detallada de la versión final funcional
 
 #### Pieza base
 
