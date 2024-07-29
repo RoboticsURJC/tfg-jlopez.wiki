@@ -172,10 +172,10 @@ He tenido problemas de impresión así que tengo que cambiar la lógica de dise�
 ##### Versión 2: 
 
 <p align="center">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d11.png" width="40%" height="40%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d14.png" width="40%" height="40%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d15.png" width="40%" height="40%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d16.png" width="40%" height="40%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/3d11.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/3d14.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/3d15.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/3d16.png" width="50%" height="50%">
 </p>
 
 Aquí se puede ver imágenes de cura y cómo se va imprimiendo: 
@@ -186,14 +186,22 @@ Aquí se puede ver imágenes de cura y cómo se va imprimiendo:
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/impresion2.jpeg" width="40%" height="40%">
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/impresion3.jpeg" width="40%" height="40%">
 </p>
-Uso ABS porque es mejor para el prototipado
-Descripción de cada pieza y su funcionalidad
 
-#### Pieza 1
+### Descripción detallada
+
+#### Pieza base
 
 
-#### Pieza 2
+#### Pieza batería
 
+
+#### Pieza cámara
+
+
+#### Pieza sujección trasera
+
+
+#### Imagen pieza completa
 
 #### Precio impresión 
 
@@ -224,6 +232,8 @@ Tras haber vivido que no podía trabajar con la impresora del instituto y la de 
 | 4 tornillos M2 16      | 1 tornillo M2 12  | 
 | 4 tuercas              | 1 tuerca          |
 | 8 arandelas            | 2 arandelas       |  
+
+
 
 
 #### Fuentes de información:
