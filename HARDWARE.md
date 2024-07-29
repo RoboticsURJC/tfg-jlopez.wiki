@@ -188,10 +188,43 @@ Aquí se puede ver imágenes de cura y cómo se va imprimiendo:
 Uso ABS porque es mejor para el prototipado
 Descripción de cada pieza y su funcionalidad
 
-##### Pieza 1
+#### Pieza 1
 
 
-##### Pieza 2
+#### Pieza 2
+
+
+#### Precio impresión 
+
+Tras haber vivido que no podía trabajar con la impresora del instituto y la de la universidad estaba rota, me tuve que ver en la situación de buscar ayuda externa. Me lo pudo imprimir un amigo y compañero de la carrera pero estuve consultando en distintas empresas y el precio era el siguiente: 
+
+| Empresa          | Precio Total |
+| ---------------  | ------------ | 
+| Overextrusion    | 50€          | 
+| Xometry          | 59,09€       |
+| Protolabs        | 684,66€      | 
+| Artenea          | 75€          | 
+| Acfprint3d       | 80€          |
+| 3d creaciones    | 55€          |  
+
+
+#### Tornillos usados
+
+| Motores              | Cámara (base)      | Cámara (cámara)     | Placa Raspberry PI   | Placa GPS          | Antena GPS           |
+| -------------------- | ------------------ | ------------------- | -------------------- |------------------- |--------------------- |
+| 3x4 tornillos M2 10  | 2 tornillos M2 10  | 2 tornillos M2 12   | 4 tornillos M2 12    | 4 tornillos M2 16  | 4 tornillos M2 16    | 
+| 3x4 tuercas          | 2 tuercas          | 2 tuercas           | 4 tuercas            | 4 tuercas          | 4 tuercas            |
+| 3x4x2 arandelas      | 4 arandelas        | (4x2)+4 arandelas   | 4 Hama beads blancas | 8 arandelas        | 4 Hama beads blancas |   
+
+
+| Sujección entre placas | Sujección trasera |
+| ---------------------- | ----------------- | 
+| 4 tornillos M2 16      | 1 tornillo M2 12  | 
+| 4 tuercas              | 1 tuerca          |
+| 8 arandelas            | 2 arandelas       |  
+
+
+#### Fuentes de información:
 
 Tutoriales en los que me he basado:
 
