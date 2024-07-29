@@ -227,7 +227,17 @@ Finalmente, tras muchos intentos fallidos, opté por pedir a que alguien externo
 
 ### Descripción detallada de la versión final funcional
 
+La finalidad del diseño de este robot es que cualquiera se lo pueda imprimir y poder utilizarlo. Como he hecho varias piezas porque el diseño conjunto completo se dificultaba mucho para poder imprimirlo. A continuación, explicaré cada parte que se encuentran en el partado [diseño](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/design) (lo que hay en las subcarpetas son versiones antiguas):
+
+
 #### Pieza base
+Esta parte es la que se encuentran los motores de las ruedas y de la cámara. También, he diseñado un rectángulo para poner la [rueda loca](https://www.amazon.es/dp/B0BZZCJJT8?ref=cm_sw_r_mwn_dp_N64JV6SGENWN4YPSD849&ref_=cm_sw_r_mwn_dp_N64JV6SGENWN4YPSD849&social_share=cm_sw_r_mwn_dp_N64JV6SGENWN4YPSD849&language=es-ES). 
+
+Los 4 rectángulos que hay en los lados de la parte superior, se usa para poder pasar los cables y que no quede feo estéticamente desde fuera. 
+Los 4 círculos son para poner posterirormente los tornillos y sujetar la parte superior. 
+
+
+
 
 
 #### Pieza batería
