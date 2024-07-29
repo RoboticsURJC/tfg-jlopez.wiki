@@ -108,64 +108,64 @@ Primero de todo, es necesario medir con un calibre las dimensiones de los materi
 Del robot he podido obtener los siguientes planos en 2D: 
 
 <p align="center">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/planos1.jpeg" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/planos2.jpeg" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/planos3.jpeg" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/planos4.jpeg" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/planos/planos1.jpeg" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/planos/planos2.jpeg" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/planos/planos3.jpeg" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/planos/planos4.jpeg" width="20%" height="20%">
 </p>
 
 
 Boceto realizado en papel: 
 
 <p align="center">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/boceto_papel.jpeg" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/planos/boceto_papel.jpeg" width="20%" height="20%">
 </p>
 
 Maqueta que he ido realizando en cartón (con todos sus detalles): 
 
 <p align="center">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/boceto_carton1.jpeg" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/boceto_carton2.jpeg" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/boceto_carton3.jpeg" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/boceto_carton4.jpeg" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/boceto_carton5.jpeg" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/boceto_carton6.jpeg" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/boceto_carton7.jpeg" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/carton/boceto_carton1.jpeg" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/carton/boceto_carton2.jpeg" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/carton/boceto_carton3.jpeg" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/carton/boceto_carton4.jpeg" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/carton/boceto_carton5.jpeg" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/carton/boceto_carton6.jpeg" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/carton/boceto_carton7.jpeg" width="20%" height="20%">
 
 </p>
 
 ##### Versión 1: 
-Aquí iré añadiendo imágenes de las piezas obtenidas en Freecad y Cura:  
+Estas son algunas imágenes que he ido captando según iba desarrollando el modelo completamente unido
 
 <p align="center">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/base_measures.png" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/base.png" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/base2.png" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/base_complete.png" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d1.png" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d2.png" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d3.png" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d4.png" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d5.png" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d6.png" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d7.png" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d8.png" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d9.png" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d10.png" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d12.png" width="20%" height="20%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/3d13.png" width="20%" height="20%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/diseno3D/base_measures.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/base.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/base2.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/base_complete.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/3d1.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/3d2.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/3d3.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/3d4.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/3d5.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/3d6.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/3d7.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/3d8.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/3d9.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/3d10.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/3d12.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/3d13.png" width="50%" height="50%">
 </p>
 
 <p align="center">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/pieza-base.gif" width="40%" height="40%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/pieza2.gif" width="40%" height="40%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/pieza3.gif" width="40%" height="40%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/pieza-base.gif" width="40%" height="40%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/pieza2.gif" width="40%" height="40%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/pieza3.gif" width="40%" height="40%">
 </p>
 
-He tenido problemas de impresión así que tengo que cambiar la lógica de diseño.
+He tenido problemas de impresión así que tengo que cambiar la lógica de diseño. Ahora tengo que hacer una segunda versión pero separando la pieza en varias partes.
 
 <p align="center">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/piezav1error.jpeg" width="40%" height="40%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/piezav1error.jpeg" width="40%" height="40%">
 </p>
 
 ##### Versión 2: 
