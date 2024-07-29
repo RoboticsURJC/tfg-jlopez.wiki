@@ -139,33 +139,34 @@ Estas son algunas imágenes que he ido captando según iba desarrollando el mode
 
 <p align="center">
     <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/diseno3D/base_measures.png" width="50%" height="50%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/base.png" width="50%" height="50%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/base2.png" width="50%" height="50%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/base_complete.png" width="50%" height="50%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/3d1.png" width="50%" height="50%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/3d2.png" width="50%" height="50%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/3d3.png" width="50%" height="50%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/3d4.png" width="50%" height="50%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/3d5.png" width="50%" height="50%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/3d6.png" width="50%" height="50%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/3d7.png" width="50%" height="50%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/3d8.png" width="50%" height="50%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/3d9.png" width="50%" height="50%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/3d10.png" width="50%" height="50%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/3d12.png" width="50%" height="50%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/3d13.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/diseno3D/base.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/diseno3D/base2.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/diseno3D/base_complete.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/diseno3D/3d1.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/diseno3D/3d2.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/diseno3D/3d3.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/diseno3D/3d4.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/diseno3D/3d5.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/diseno3D/3d6.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/diseno3D/3d7.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/diseno3D/3d8.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/diseno3D/3d9.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/diseno3D/3d10.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/diseno3D/3d12.png" width="50%" height="50%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/diseno3D/3d13.png" width="50%" height="50%">
 </p>
 
 <p align="center">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/pieza-base.gif" width="40%" height="40%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/pieza2.gif" width="40%" height="40%">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/pieza3.gif" width="40%" height="40%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/diseno3D/pieza-base.gif" width="40%" height="40%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/diseno3D/pieza2.gif" width="40%" height="40%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/diseno3D/pieza3.gif" width="40%" height="40%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/diseno3D/completaunida.gif" width="40%" height="40%">
 </p>
 
 He tenido problemas de impresión así que tengo que cambiar la lógica de diseño. Ahora tengo que hacer una segunda versión pero separando la pieza en varias partes.
 
 <p align="center">
-    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/piezav1error.jpeg" width="40%" height="40%">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/unido/impreso/piezav1error.jpeg" width="40%" height="40%">
 </p>
 
 ##### Versión 2: 
