@@ -210,11 +210,12 @@ Tras haber vivido que no podía trabajar con la impresora del instituto y la de 
 
 #### Tornillos usados
 
-| Motores              | Cámara (base)      | Cámara (cámara)     | Placa Raspberry PI   | Placa GPS          | Antena GPS           |
-| -------------------- | ------------------ | ------------------- | -------------------- |------------------- |--------------------- |
-| 3x4 tornillos M2 10  | 2 tornillos M2 10  | 2 tornillos M2 12   | 4 tornillos M2 12    | 4 tornillos M2 16  | 4 tornillos M2 16    | 
-| 3x4 tuercas          | 2 tuercas          | 2 tuercas           | 4 tuercas            | 4 tuercas          | 4 tuercas            |
-| 3x4x2 arandelas      | 4 arandelas        | (4x2)+4 arandelas   | 4 Hama beads blancas | 8 arandelas        | 4 Hama beads blancas |   
+| Motores              | Cámara (base)      | Cámara (cámara)     | Placa Raspberry PI   | Placa GPS            | Antena GPS           |
+| -------------------- | ------------------ | ------------------- | -------------------- |--------------------- |--------------------- |
+| 3x4 tornillos M2 10  | 2 tornillos M2 10  | 2 tornillos M2 12   | 4 tornillos M2 12    | 4 tornillos M2 16    | 4 tornillos M2 16    | 
+| 3x4 tuercas          | 2 tuercas          | 2 tuercas           | 4 tuercas            | 4 tuercas            | 4 tuercas            |
+| 3x4x2 arandelas      | 4 arandelas        | (4x2)+4 arandelas   | 4 Hama beads blancas | 8 arandelas          | 4 Hama beads blancas |
+|                      |                    |                     |                      | 4 Hama beads blancas |                      |
 
 
 | Sujección entre placas | Sujección trasera |
