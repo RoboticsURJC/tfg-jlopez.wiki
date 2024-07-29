@@ -194,17 +194,32 @@ Sin embargo, a la hora de imprimir tuve muchos problemas con la impresora que es
 
 Estos eran los valores de CURA que usé para la impresión:
 
-
+<p align="center">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/cura/ajustes1.png" width="40%" height="40%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/cura/ajustes2.png" width="40%" height="40%">
+</p>
 * Custom Julia ABS. Estos ajustes eran de un rollo de ABS que había en el instituto cuando llegué.
 
-INCLUIR IMÁGENES
+<p align="center">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/cura/absjulia.png" width="40%" height="40%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/cura/absjulia2.png" width="40%" height="40%">
+</p>
+
 
 * [ABS smartfill Julia](https://www.amazon.es/SMARTFIL-Filamento-impresi%C3%B3n-Acabado-acetona/dp/B07CKYFD5Q/ref=mp_s_a_1_20_sspa?crid=2O5UCFT9F4EWQ&dib=eyJ2IjoiMSJ9.3wZ6gqF6urjAwhjHsGqun1n6fQZHiW6ZCaUT2bKzbGpoe9L7tjyjwgu6VGfqeGJqX3uRi1Us6NwocBJYdLmpTS18EuSpuy2Ek4ghy8HPW2kEmZfKJywxA7ixuL5aVo9gZCBoHPlWrVY96LexAEkJh9-e9u_oVc4KWEDz42dlsic5ryDey168PZWGSxynEWvCREjv5KAGC6mK-_Wmq2cT-w.M9THiUj60wD1KBaeGMID2GjocsE65D541t732HL32ao&dib_tag=se&keywords=filamento+3d+3mm+abs&qid=1720517370&sprefix=filamento+3d+3mm+abs%2Caps%2C134&sr=8-20-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9waG9uZV9zZWFyY2hfbXRm&psc=1). Como del rollo que había en el instituto quedaba poco, decidí comprar otro rollo. Estos son los ajustes, según las expecificaciones: 
 
-INCLUIR IMÁGENES
+
+<p align="center">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/cura/smartfillv1julia.png" width="40%" height="40%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/cura/smartfillv1julia2.png" width="40%" height="40%">
+</p>
 
 * ABS smartfill Julia v2. Como no conseguía hacer las piezas completamente, decidí cambiar de configuración  
-INCLUIR IMÁGENES
+
+<p align="center">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/cura/smartfillv2julia.png" width="40%" height="40%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/cura/smartfillv2julia2.png" width="40%" height="40%">
+</p>
 
 
 
