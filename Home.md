@@ -661,13 +661,24 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
 6. [Memoria del proyecto pdf](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/memoria/memoria.pdf)
 7. [Herramientas/datos importantes](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Datos-importantes)
 
-# FUNCIONAMIENTO DE LOS PAPERS Y REFERENCIAS 
+# FUNCIONAMIENTO DE LA MEMORIA (ESTILO/REFERENCIAS...) 
 - Electronics -> Revista
 - MDPI -> Editorial
 - Cite: Bibtex -> nombrar referencias
 - referencia -> abstract (lo elimino)
 
-En cada referencia que encuentre, existe un .bib y lo que te devuelve ese .bib lo tengo que incluir en el bib de la estructura de mi memoria LATEX.
+Siempre hay que dirigirse en la redacción del TFG usando la **primera/tercera persona del plural** o la forma impersonal.
+  
+En cada referencia que encuentre, existe un .bib y lo que te devuelve ese .bib lo tengo que incluir en la bibliografía del apartado [memoria](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/memoria)
+
+Ejemplo para usar las referencias bibliográficas: "Pepito (meter ahí la referencia bibliográfica) nos habla sobre ..."
+
+Si se trata de una página web se usa generalmente @misc e incluir el campo **last access**. Pero es mejor usar **footnote** para compañías y demás (KUKA,ABB ...) 
+
+Para nombrar a una sección o una figura siempre tomarlo como **NOMBRE PROPIO** es decir, la PRIMERA siempre en Mayúsculas.  
+
+Las imágenes tienen que poder verse bien en tamaño DIN A4.
+
 # [REGLAMENTO TFG](https://github.com/RoboticsURJC/tfg-jlopez/wiki/REGLAMENTO-TFG) 
 
 # OBJETIVOS ACTUALES
