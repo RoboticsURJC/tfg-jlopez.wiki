@@ -332,7 +332,8 @@ Para el módulo GPS ha sido necesario soldar los pines a la placa y para la ante
  <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/impresoGonzalo/soldar2.jpeg" width="40%" height="40%">
 </p>
 
-Finalmente, el robot ensamblado ha quedado así en Freecad: 
+Finalmente, el robot ensamblado ha quedado así en Freecad. Algunos componentes de la imagen (aparte de las 4 piezas principales: soporte cámara, base, soporte batería y sujección trasera) los he tenido que diseñar yo (ruedas, rueda loca, bateria, hama, tuerca y antena GPS) pero otros componentes (tornillos M2 10,12 y 16, Raspberry pi, cámara, motores y arandelas) los he sacado de [Freecad library](https://github.com/FreeCAD/FreeCAD-library/tree/master). El módulo GPS lo he sacado de [Thinkercad](https://www.tinkercad.com/things/6etb23HSw0w-gy-neo6mv2-neo-6m) que he importado su stl en Freecad y lo he podido editar. El robot completo se puede encontrar [aquí](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/design/robotcompleto.FCStd)
+ 
 <p align="center">
  <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/completo1.png" width="50%" height="50%">
  <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/completo2.png" width="50%" height="50%">
