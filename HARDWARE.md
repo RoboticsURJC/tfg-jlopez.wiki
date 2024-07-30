@@ -225,31 +225,134 @@ Estos eran los valores de CURA que usé para la impresión:
 
 Finalmente, tras muchos intentos fallidos, opté por pedir a que alguien externo lo imprimiese y demostrarme a mí misma que yo no era el problema. Mi compañero y amigo Gonzalo Vega me lo pudo imprimir sin problemas con un acabado azul precioso.
 
+<p align="center">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/impresoGonzalo/setcompleto.jpeg" width="40%" height="40%">
+</p>
+
 ### Descripción detallada de la versión final funcional
 
 La finalidad del diseño de este robot es que cualquiera se lo pueda imprimir y poder utilizarlo. Como he hecho varias piezas porque el diseño conjunto completo se dificultaba mucho para poder imprimirlo. A continuación, explicaré cada parte que se encuentran en el partado [diseño](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/design) (lo que hay en las subcarpetas son versiones antiguas):
 
 
 #### Pieza base
-Esta parte es la que se encuentran los motores de las ruedas y de la cámara. También, he diseñado un rectángulo para poner la [rueda loca](https://www.amazon.es/dp/B0BZZCJJT8?ref=cm_sw_r_mwn_dp_N64JV6SGENWN4YPSD849&ref_=cm_sw_r_mwn_dp_N64JV6SGENWN4YPSD849&social_share=cm_sw_r_mwn_dp_N64JV6SGENWN4YPSD849&language=es-ES). 
+Esta parte es la que se encuentran los motores de las ruedas y de la cámara. También, he diseñado un rectángulo para poner la [rueda loca](https://www.amazon.es/dp/B0BZZCJJT8?ref=cm_sw_r_mwn_dp_N64JV6SGENWN4YPSD849&ref_=cm_sw_r_mwn_dp_N64JV6SGENWN4YPSD849&social_share=cm_sw_r_mwn_dp_N64JV6SGENWN4YPSD849&language=es-ES) que va pegada.
 
 Los 4 rectángulos que hay en los lados de la parte superior, se usa para poder pasar los cables y que no quede feo estéticamente desde fuera. 
-Los 4 círculos son para poner posterirormente los tornillos y sujetar la parte superior. 
+Los 4 círculos son para poner posteriormente los tornillos y sujetar la parte superior. 
 
+<p align="center">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/base/basetraserasin.png" width="50%" height="50%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/base/basevistainferiorsin.png" width="50%" height="50%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/base/basevistaladosin.png" width="50%" height="50%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/base/basevistalateralsin.png" width="50%" height="50%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/base/basevistasuperiorsin.png" width="50%" height="50%">
+</p>
+<p align="center">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/base/basevistalateralcon.png" width="50%" height="50%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/base/basevistainferiorcon.png" width="50%" height="50%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/base/basedetallestornillos.png" width="50%" height="50%">
+</p>
 
+<p align="center">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/base/base.gif">
+</p>
 
-
-
-#### Pieza batería
-
+Tras usar la impresora, la pieza ha quedado así: 
+<p align="center">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/impresoGonzalo/piezabolaloca.jpeg" width="40%" height="40%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/impresoGonzalo/motor.jpeg" width="40%" height="40%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/impresoGonzalo/motor2.jpeg" width="40%" height="40%">
+</p>
 
 #### Pieza cámara
+La cámara va sujeta de forma diagonal, ya que no hace falta poner los 4 tornillos. Esto ocure tanto en la parte de la cámara como en la base del servo que usa. 
 
+<p align="center">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/camara/camera1sin.png" width="50%" height="50%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/camara/camera2sin.png" width="50%" height="50%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/camara/camera3sin.png" width="50%" height="50%">
+</p>
+
+<p align="center">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/camara/camera1con.png" width="50%" height="50%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/camara/camera2con.png" width="50%" height="50%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/camara/camera3con.png" width="50%" height="50%">
+</p>
+
+<p align="center">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/camara/camara.gif">
+</p>
+Tras imprimir, la pieza ha quedado así: 
+
+<p align="center">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/impresoGonzalo/camara.jpeg" width="40%" height="40%">
+</p>
 
 #### Pieza sujección trasera
+He creado esta prolongación que va fija con un tornillo para evitar que la batería se salga si el terreno no es regular. 
+Tras imprimir y ensamblar la pieza, ha quedado así: 
 
+<p align="center">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/impresoGonzalo/partetrasera.jpeg" width="40%" height="40%">
+</p>
+
+#### Pieza batería
+Esta pieza está diseñada para alojar en su interior una [powerbank](https://buy.mi.com/es/item/3202200053) y he cread unas aberturas para poder sacar la powerbank cuando sea necesaria. 
+
+Los huecos laterale son para almacenar los cables y poder unir esta pieza con la base. 
+
+En su parte superior, hay 12 agujeros para poder ensamblar con tornillos: raspberry pi, módulo GPS y la antena. 
+
+
+<p align="center">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/bateria/bateria1.png" width="50%" height="50%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/bateria/bateria2.png" width="50%" height="50%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/bateria/bateria3.png" width="50%" height="50%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/bateria/bateria4.png" width="50%" height="50%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/bateria/bateria5.png" width="50%" height="50%">
+</p>
+
+Tras imprimir, la pieza ha quedado así en su conjunto: 
+
+<p align="center">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/impresoGonzalo/sacarbateria.jpeg" width="40%" height="40%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/impresoGonzalo/bateria3.jpeg" width="40%" height="40%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/impresoGonzalo/hueco.jpeg" width="40%" height="40%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/impresoGonzalo/bateria2.jpeg" width="40%" height="40%">
+</p>
 
 #### Imagen pieza completa
+
+Tras haber explicado cada pieza, es momento de unir todas las partes tanto en el mundo real como en 3d (Freecad).  
+
+Para el módulo GPS ha sido necesario soldar los pines a la placa y para la antena, se ha tenido que aumentar el radio de la pieza a 1 mm.
+
+<p align="center">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/impresoGonzalo/soldar.jpeg" width="40%" height="40%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/impresoGonzalo/soldar2.jpeg" width="40%" height="40%">
+</p>
+
+Finalmente, el robot ensamblado ha quedado así en Freecad: 
+<p align="center">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/completo1.png" width="50%" height="50%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/completo2.png" width="50%" height="50%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/completo3.png" width="50%" height="50%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/completo4.png" width="50%" height="50%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/completo5.png" width="50%" height="50%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/completo6.png" width="50%" height="50%">
+</p>
+
+
+<p align="center">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/diseno3D/completo.gif">
+</p>
+
+Tras ensamblarlo completamente, el robot ha quedado así: 
+
+<p align="center">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/impresoGonzalo/lateral.jpeg" width="40%" height="40%">
+ <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/design/3d/separado/impresoGonzalo/robotmontadocompleto.jpeg" width="40%" height="40%">
+</p>
 
 #### Precio impresión 
 
