@@ -66,7 +66,7 @@ https://cordis.europa.eu/project/id/955356/es
 
 ## [EyesNroad](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/XXPremio-eyesNroad.pdf)
 
-Ganador del premio acex en la categoría general en los XX premios de [conservación de carreteras](https://www.tecnocarreteras.es/2024/06/14/proyectos-finalistas-de-los-xx-premios-acex-a-la-seguridad-en-la-conservacion-de-carreteras/#more-13385)
+Ganador del premio acex en la categoría general en los XX premios de [conservación de carreteras](https://www.tecnocarreteras.es/2024/06/14/proyectos-finalistas-de-los-xx-premios-acex-a-la-seguridad-en-la-conservacion-de-carreteras/#more-13385) (año 2024)
 
 EyesNroad es una plataforma web utiliza Inteligencia Artificial y Machine Learning para identificar señalización vertical y horizontal, pórticos, baches y deterioro en carreteras, e incluso la retroreflectancia de las señales, a través de vídeos capturados con cualquier dispositivo con cámara y georreferenciación, ubicado en el salpicadero de un vehículo. Con esta tecnología, eyesNroad genera inventarios de señalización y reportes detallados del estado de las carreteras, posibilitando un mejor control y mantenimiento, ofreciendo soluciones precisas para optimizar la seguridad vial.
 
@@ -87,7 +87,7 @@ https://eyesnroad.com/
 ## [OMICRON: Robotización y automatización de la operativa del sellado de grietas superficiales](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/XXPremio-ACEX-OMICRON.pdf)
 
 
-Ganador del premio acex en la categoría asociados en los XX premios de [conservación de carreteras](https://www.tecnocarreteras.es/2024/06/14/proyectos-finalistas-de-los-xx-premios-acex-a-la-seguridad-en-la-conservacion-de-carreteras/#more-13385)
+Ganador del premio acex en la categoría asociados en los XX premios de [conservación de carreteras](https://www.tecnocarreteras.es/2024/06/14/proyectos-finalistas-de-los-xx-premios-acex-a-la-seguridad-en-la-conservacion-de-carreteras/#more-13385) (año 2024)
 
 
 **Objetivo del Proyecto**
