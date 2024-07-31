@@ -630,13 +630,18 @@ Estoy modificando la memoria ya que se han encontrado erratas tras la tutoría y
 ### 29-30 Julio
 Finalmente, se conseguido construir el robot completo (con todos sus tornillos, arandelas y tuercas) en Freecad. Además, lo he documentado todo y he conseguido sacar imágenes y gifs al respecto que enriquecerán mi memoria y la presentación. Todo está documentado en el apartado de [impresión 3D](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#impresi%C3%B3n-3d) y puedes ver el robot completo montado [aquí](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/design/robotcompleto.FCStd) 
 
+### 31 Julio 
 
+Tras bastante tiempo investigando el estado del arte de mi proyecto, he decidido decantarme por algunas de las [aplicaciones](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Estado-del-Arte). 
+
+También he estado informándome acerca del contexto del mantenimiento de las carreteras, de los organismos que se encargan de ello, etc. Lo puedes ver anotado [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Datos-importantes#dato-3)
 </details>
 
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
 
-1. [Hardware](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE)
+1. [Estado del arte](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Estado-del-Arte)
+2. [Hardware](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE)
     - [Materiales](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#materiales)
       * [Raspberry pi 4](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#raspberry-pi-4)
       * [Motores](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#motores)
@@ -644,7 +649,7 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
       * [Módulo GPS](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#m%C3%B3dulo-gps)
     - [Estructura](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#estructura)
       * [Impresión 3D](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#impresión-3d)
-2. Software
+3. Software
    - [Motores](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Motores#software)
    - [Cámara](https://github.com/RoboticsURJC/tfg-jlopez/wiki/C%C3%A1mara#software)
    - [Modelo Pin Hole](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Modelo-Pin-Hole)
@@ -659,11 +664,11 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
     - [Módulo GPS](https://github.com/RoboticsURJC/tfg-jlopez/wiki/M%C3%B3dulo-GPS#c%C3%B3digo-y-librer%C3%ADas-usadas)
     - [Otros desarrollos](#otros-desarrollos)
 
-3. [VNC](https://github.com/RoboticsURJC/tfg-jlopez/wiki/VNC)
-4. [Otras opciones a futuro](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Otras-opciones-a-futuro)
-5. [Estructura de la memoria](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Estructura-de-la-memoria)
-6. [Memoria del proyecto pdf](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/memoria/memoria.pdf)
-7. [Herramientas/datos importantes](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Datos-importantes)
+4. [VNC](https://github.com/RoboticsURJC/tfg-jlopez/wiki/VNC)
+5. [Otras opciones a futuro](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Otras-opciones-a-futuro)
+6. [Estructura de la memoria](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Estructura-de-la-memoria)
+7. [Memoria del proyecto pdf](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/memoria/memoria.pdf)
+8. [Herramientas/datos importantes](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Datos-importantes)
 
 # FUNCIONAMIENTO DE LA MEMORIA (ESTILO/REFERENCIAS...) 
 - Electronics -> Revista
