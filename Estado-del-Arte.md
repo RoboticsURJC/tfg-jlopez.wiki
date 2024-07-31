@@ -83,3 +83,55 @@ Actualmente solo funciona para Portugal
 https://ecapturedtech.com/productos
 
 https://eyesnroad.com/
+
+## [OMICRON: Robotización y automatización de la operativa del sellado de grietas superficiales](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/XXPremio-ACEX-OMICRON.pdf)
+
+
+Ganador del premio acex en la categoría asociados en los XX premios de [conservación de carreteras](https://www.tecnocarreteras.es/2024/06/14/proyectos-finalistas-de-los-xx-premios-acex-a-la-seguridad-en-la-conservacion-de-carreteras/#more-13385)
+
+
+**Objetivo del Proyecto**
+
+El principal objetivo del proyecto OMICRON es mejorar la seguridad de los operarios encargados de la conservación de carreteras, específicamente en el sellado de grietas, eliminando la exposición de estos trabajadores al tráfico y a condiciones peligrosas. Se buscan los siguientes objetivos parciales:
+
+- Reducir la siniestralidad a cero.
+- Minimizar el tiempo de exposición durante la preparación de la maquinaria.
+- Disminuir la accidentalidad de los usuarios de la vía durante las labores de conservación.
+
+**Solución Propuesta**
+
+La solución consiste en la automatización y robotización del proceso de sellado de grietas en el pavimento. Esto incluye:
+
+- Desarrollo de una herramienta de sellado que integre todas las fases del proceso.
+- Automatización de la máquina selladora.
+- Software para la detección de grietas, que utiliza inteligencia artificial.
+- Generación y ejecución de trayectorias mediante un brazo robótico.
+- Interfaz de usuario con soporte de Realidad Virtual y Aumentada.
+
+**Descripción del Proceso de Sellado**
+
+El proceso de sellado incluye varias fases que anteriormente involucraban un riesgo significativo para los operarios. Las fases son:
+
+- Limpieza de la grieta con aire a presión.
+- Calentamiento de las paredes de la grieta.
+- Dispensado del mástico mediante una manguera calefactada.
+- Aplicación de árido sobre el mástico para mejorar la seguridad.
+
+**Innovaciones y Mejoras**
+
+El proyecto está en una fase temprana de implementación, pero ya se han desarrollado ciertas innovaciones:
+
+- Prototipo que realiza la operativa sin exponer a trabajadores al tráfico.
+- Plataforma robótica móvil diseñada para distintas operaciones de mantenimiento.
+- Herramienta secuencial para el sellado que optimiza cada fase del proceso.
+- Mejora del mástico para su manipulación a temperaturas más bajas, reduciendo tiempos de intervención.
+- Futuras mejoras para incrementar la productividad, como un brazo robótico de mayor alcance.
+
+**Consideraciones de Seguridad**
+
+La implementación de la tecnología busca reducir significativamente los riesgos asociados al trabajo en carreteras, donde los operarios se enfrentan a peligros como atropellos y quemaduras por el uso de materiales a altas temperaturas 
+
+https://www.pavasal.com/proyectos/proyecto-omicron/
+
+
+## []()
