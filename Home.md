@@ -628,7 +628,7 @@ Ya tengo el robot montado y probado todos sus sensores y actuadores (sólo no fu
 Estoy modificando la memoria ya que se han encontrado erratas tras la tutoría y ahora se lo mandaré a Julio para que haga una revisión más detallada. Está en proceso de que la revise.
 
 ### 29-30 Julio
-Finalmente, se conseguido construir el robot completo (con todos sus tornillos, arandelas y tuercas) en Freecad. Además, lo he documentado todo y he conseguido sacar imágenes y gifs al respecto que enriquecerán mi memoria y la presentación. Todo está documentado en el apartado de [impresión 3D](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#impresi%C3%B3n-3d) y puedes ver el robot completo montado [aquí](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/design/robotcompleto.FCStd) 
+Finalmente, se conseguido construir el robot completo (con todos sus tornillos, arandelas y tuercas) en Freecad. Además, lo he documentado todo y he conseguido sacar imágenes y gifs al respecto que enriquecerán mi memoria y la presentación. Todo está documentado en el apartado de [impresión 3D](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#impresi%C3%B3n-3d) y puedes ver el robot completo montado [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#impresi%C3%B3n-3d) 
 
 ### 31 Julio 
 
