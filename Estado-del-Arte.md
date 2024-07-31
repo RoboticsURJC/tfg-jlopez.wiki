@@ -34,23 +34,23 @@ El Proyecto HERON se centra en el mantenimiento robótico de infraestructuras vi
 
 Objetivos Científicos
 
-Desarrollo de Vehículos Autónomos: Diseño de un vehículo robótico terrestre que trabaja junto a drones autónomos para la coordinación de las tareas de mantenimiento 71.
+Desarrollo de Vehículos Autónomos: Diseño de un vehículo robótico terrestre que trabaja junto a drones autónomos para la coordinación de las tareas de mantenimiento.
 
-Integración de Sensores: Utilización de sensores y escáneres para la creación de mapas 3D, lo que mejora la monitorización de las condiciones de las infraestructuras viales 1.
+Integración de Sensores: Utilización de sensores y escáneres para la creación de mapas 3D, lo que mejora la monitorización de las condiciones de las infraestructuras viales.
 
-Arquitectura de Comunicación: Implementación de una arquitectura de comunicación que garantice una interacción fluida entre todos los actores involucrados en el mantenimiento 7.
+Arquitectura de Comunicación: Implementación de una arquitectura de comunicación que garantice una interacción fluida entre todos los actores involucrados en el mantenimiento.
 
-Herramientas de Inteligencia Artificial: Desarrollo de herramientas de IA para optimizar la coordinación de los flujos de trabajo de mantenimiento y procesar datos de forma inteligente 6.
+Herramientas de Inteligencia Artificial: Desarrollo de herramientas de IA para optimizar la coordinación de los flujos de trabajo de mantenimiento y procesar datos de forma inteligente.
 
-Análisis de Imágenes: Uso de módulos de análisis de imágenes para la detección de defectos y para garantizar un flujo de tráfico sin interrupciones durante el mantenimiento 6.
+Análisis de Imágenes: Uso de módulos de análisis de imágenes para la detección de defectos y para garantizar un flujo de tráfico sin interrupciones durante el mantenimiento.
 
 Beneficios del Proyecto
 
-Reducción de Accidentes: Mejora de la seguridad del usuario mediante un sistema automatizado que minimiza los riesgos asociados al mantenimiento de carreteras 11.
+Reducción de Accidentes: Mejora de la seguridad del usuario mediante un sistema automatizado que minimiza los riesgos asociados al mantenimiento de carreteras.
 
-Costos de Mantenimiento: Disminución de los costos de mantenimiento gracias a la automatización y la eficiencia de los robots 11.
+Costos de Mantenimiento: Disminución de los costos de mantenimiento gracias a la automatización y la eficiencia de los robots.
 
-Aumento de la Capacidad de la Red Vial: Optimización de la capacidad y eficiencia de las redes viales mediante el uso de tecnología avanzada 1.
+Aumento de la Capacidad de la Red Vial: Optimización de la capacidad y eficiencia de las redes viales mediante el uso de tecnología avanzada.
 
 Intercambio de Datos: Establecimiento de un sistema de intercambio de datos en tiempo real para mejorar la toma de decisiones y la planificación de mantenimiento.
 
@@ -81,4 +81,5 @@ Coste: 2,1€/km (impuestos no incluidos)
 Actualmente solo funciona para Portugal
 
 https://ecapturedtech.com/productos
+
 https://eyesnroad.com/
