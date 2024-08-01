@@ -654,6 +654,8 @@ Nuevo mes, nuevo comienzo. Ya solo me queda la parte software para mi proyecto y
 
 
 </details>
+
+
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
 
