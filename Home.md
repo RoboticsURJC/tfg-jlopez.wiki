@@ -18,6 +18,7 @@ Dentro de cada desplegable podrás encontrar toda la información al respecto.
 6. [Abril 2024](#abril-2024)
 7. [Junio 2024](#junio-2024)
 8. [Julio 2024](#julio-2024)
+8. [Agosto 2024](#agosto-2024)
 
 ## Septiembre 2023
 
@@ -637,6 +638,22 @@ Tras bastante tiempo investigando el estado del arte de mi proyecto, he decidido
 También he estado informándome acerca del contexto del mantenimiento de las carreteras, de los organismos que se encargan de ello, etc. Lo puedes ver anotado [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Datos-importantes#dato-3)
 </details>
 
+
+## Agosto 2024
+
+<details>
+
+<summary>¡Despliégame!</summary>
+
+<br></br>
+
+### 1 de Agosto
+
+Nuevo mes, nuevo comienzo. Ya solo me queda la parte software para mi proyecto y Agosto va a ser la oportunidad para poder hacerlo; así como, la redacción de la memoria.
+
+
+
+</details>
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
 
