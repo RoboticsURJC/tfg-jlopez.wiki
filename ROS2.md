@@ -8,3 +8,12 @@ He decidido usar ROS (explicar de qué se trata y el por qué....)
 </p> 
 
 IMPORTANTE!!!: Cada vez que abra la terminal tengo que hacer source del directorio donde tengo el paquete.
+
+
+
+
+
+
+
+https://www.youtube.com/watch?v=MvXZLoQRL9E
+https://www.youtube.com/watch?v=IX_b-e52dGg
