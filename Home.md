@@ -647,13 +647,17 @@ También he estado informándome acerca del contexto del mantenimiento de las ca
 
 <br></br>
 
-### 1-3 de Agosto
+### 1-2 de Agosto
 
 Nuevo mes, nuevo comienzo. Ya solo me queda la parte software para mi proyecto y Agosto va a ser la oportunidad para poder hacerlo; así como, la redacción de la memoria.
 
 Aparte de la parte software, estoy añadiendo otro dato importante que es, identificar [los tipos de irregularidades](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Datos-importantes#dato-4-tipos-de-irregularidades) que existen y [cómo arreglar los baches](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Datos-importantes#dato-5-c%C3%B3mo-arreglar-los-baches) que es la irregularidad que he decidido hacer
 
+### 3 de Agosto
 
+He empezado refrescando conocimientos de ROS y viendo si lo que aspiro en conseguir se puede hacer con ROS2. 
+
+He creado el paquete. Puedes ver el resultado [aquí]()
 </details>
 
 
@@ -682,6 +686,7 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
         - [Usando profundidad](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Usando-profundidad)
     - [HRI](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HRI)
     - [Módulo GPS](https://github.com/RoboticsURJC/tfg-jlopez/wiki/M%C3%B3dulo-GPS#c%C3%B3digo-y-librer%C3%ADas-usadas)
+    - [ROS2](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
     - [Otros desarrollos](#otros-desarrollos)
 
 4. [VNC](https://github.com/RoboticsURJC/tfg-jlopez/wiki/VNC)
