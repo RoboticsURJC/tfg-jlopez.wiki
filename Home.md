@@ -647,10 +647,11 @@ También he estado informándome acerca del contexto del mantenimiento de las ca
 
 <br></br>
 
-### 1 de Agosto
+### 1-3 de Agosto
 
 Nuevo mes, nuevo comienzo. Ya solo me queda la parte software para mi proyecto y Agosto va a ser la oportunidad para poder hacerlo; así como, la redacción de la memoria.
 
+Aparte de la parte software, estoy añadiendo otro dato importante que es, identificar [los tipos de irregularidades](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Datos-importantes#dato-4-tipos-de-irregularidades) que existen y [cómo arreglar los baches](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Datos-importantes#dato-5-c%C3%B3mo-arreglar-los-baches) que es la irregularidad que he decidido hacer
 
 
 </details>
