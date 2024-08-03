@@ -687,7 +687,6 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
     - [HRI](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HRI)
     - [Módulo GPS](https://github.com/RoboticsURJC/tfg-jlopez/wiki/M%C3%B3dulo-GPS#c%C3%B3digo-y-librer%C3%ADas-usadas)
     - [ROS2](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
-    - [Otros desarrollos](#otros-desarrollos)
 
 4. [VNC](https://github.com/RoboticsURJC/tfg-jlopez/wiki/VNC)
 5. [Otras opciones a futuro](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Otras-opciones-a-futuro)
@@ -715,12 +714,13 @@ Las imágenes tienen que poder verse bien en tamaño DIN A4.
 
 # [REGLAMENTO TFG](https://github.com/RoboticsURJC/tfg-jlopez/wiki/REGLAMENTO-TFG) 
 
-# OBJETIVOS ACTUALES
-- Seguir con lo del modelo pin hole (y acabarlo también).
-- Crear el diseño en 3D y hacer sus planos en Freecad. (incluir módulo GPS)
-- Terminar de probar su funcionamiento completo.
-- Continuar con la investigación.
-- Invastigar lo del módulo GPS y hacerlo funcionar
-- Acabar todo el proyecto este año.
-- Buscar algún ejemplo del estado del arte de los "potholes detection". 
-- Instalar Fritzing y hacer esquema de conexiones.
+# TAREAS POR HACER
+- Empezar a hacerlo en ROS2 
+- Probar que funcione en Gazebo (no se si en el ordenador o en la Raspberry)
+- Conseguir tracking con Google Maps API
+- Probar Wii-mode
+- Dejar más bonita la interfaz web
+- HACER IA
+- Acabar Pin-Hole: "Recorrer píxeles de derecha a izquierda y de arriba a abajo de 3 en 3 para agilizar cómputo y sacar interpolación"
+- Hacer experimentos/pruebas 
+- Escribir memoria (probar el snippet de Julio para las imágenes)
