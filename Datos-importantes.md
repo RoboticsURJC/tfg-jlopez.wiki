@@ -51,13 +51,27 @@ Organizan premios anualmente desde hace 20 años y algunas de sus propuestas pre
 
 ## Dato 4: Tipos de irregularidades
 
+Existen muchos tipos de irregularidades en el pavimento y gracias a [este artículo](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/tipos_irreegularidades.pdf) se resume muy bien todos los tipos y formas de arreglarlo.
 
+``` 
+@article{llopis2020deterioros,
+  title={Deterioros en pavimentos urbanos},
+  author={Llopis Castell{\'o}, David and P{\'e}rez Zuriaga, Ana Mar{\'\i}a},
+  year={2020},
+  publisher={Universitat Polit{\`e}cnica de Val{\`e}ncia}
+}
+```
 
+Después de analiza cada uno, finalmente me he decantado por trabajar únicamente con **baches**.
 
 ## Dato 5: ¿Cómo arreglar los baches?
 
+La reparación de baches en los pavimentos de asfalto es un proceso importante para mantener las carreteras en buen estado. Un bache es una depresión en la superficie de la carretera que puede ser causada por una variedad de factores, como el tráfico pesado, el clima extremo y el envejecimiento del pavimento. Si se dejan sin reparar, los baches pueden causar daños a los vehículos y crear un peligro para los conductores.
 
+El proceso de reparación de baches comienza con la eliminación del material dañado. Esto se hace mediante el corte del área afectada con una sierra de asfalto o una fresadora. Una vez que se ha eliminado el material dañado, se limpia la superficie y se aplica una capa de asfalto fresco. El asfalto se compacta y se alisa para que se ajuste perfectamente al pavimento existente. El resultado final es una superficie de carretera lisa y sin baches.
 
+https://www.youtube.com/watch?v=YPx1bIywgzo
+https://www.youtube.com/watch?v=kovqrrLhDxA
 
 Por eso mi proyecto, detecta y posteriormente arregla un operario el bache ya que es un proceso complejo, como se ha podido demostrar previamente. 
 
