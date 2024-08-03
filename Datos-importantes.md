@@ -49,4 +49,17 @@ Organizan premios anualmente desde hace 20 años y algunas de sus propuestas pre
 
 - **[Carreteras provinciales de Toledo](http://eiel.diputoledo.es/visor/index.php):**. Estas carreteras tienen importancia a nivel provincial y su principal objetivo es conectar los municipios dentro de una misma provincia. En mi caso quiero hablar de Toledo. 
 
+## Dato 4: Tipos de irregularidades
+
+
+
+
+## Dato 5: ¿Cómo arreglar los baches?
+
+
+
+
+Por eso mi proyecto, detecta y posteriormente arregla un operario el bache ya que es un proceso complejo, como se ha podido demostrar previamente. 
+
+
 
