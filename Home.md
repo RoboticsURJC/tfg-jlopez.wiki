@@ -657,7 +657,15 @@ Aparte de la parte software, estoy añadiendo otro dato importante que es, ident
 
 He empezado refrescando conocimientos de ROS y viendo si lo que aspiro en conseguir se puede hacer con ROS2. 
 
-He creado el paquete. Puedes ver el resultado [aquí]()
+He empezado a intentar crear mi primer paquete y que cualquier modelo se pudiese visualizar en rviz, he tenido problemas. 
+
+### 4 de Agosto 
+
+He conseguido sollucionar el problema del modelo visualizado en rviz. Mira los avance [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+
+
+
+
 </details>
 
 
