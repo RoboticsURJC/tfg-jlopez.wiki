@@ -11,7 +11,8 @@ IMPORTANTE!!!: Cada vez que abra la terminal tengo que hacer source del director
 
 
 
-
+# Tutoriales: posibles aplicaciones
 
 https://www.youtube.com/watch?v=MvXZLoQRL9E
+
 https://www.youtube.com/watch?v=IX_b-e52dGg
