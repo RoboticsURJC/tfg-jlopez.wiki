@@ -8,6 +8,14 @@ Estoy usando ROS Humble en Ubuntu 22.04 LTS
 
 Siguiendo los pasos del [tutorial de youtube](https://www.youtube.com/watch?v=ViyseWFVn6M) **he podido crear mi primer paquete y poder visualizar la figura en RVIZ** 
 
+Debido a los comentarios que he añadido al urdf, me daba error al cargarlo en rviz. Gracias a [XML online editor](https://www.xmlvalidation.com/index.php?id=1&L=0#xml-9-6--1732781305) he podido carme cuenta que las dos primeras lineas del código SIEMPRE TIENEN QUE ESTAR AHÍ. 
+
+Finalmente, esto es lo que he conseguido del tutorial: 
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/prueba_rviz.gif">
+</p>
+
 Antes de ejecutar es importante repetir los siguientes pasos: 
 
 
@@ -26,17 +34,16 @@ Para **crear un paquete**:
 ros2 pkg create --build-type ament_cmake <nombre-paquete>
 ``` 
 
-
-https://docs.ros.org/en/foxy/Tutorials/Beginner-Client-Libraries/Creating-Your-First-ROS2-Package.html
-
-
 IMPORTANTE!!!: Cada vez que abra la terminal tengo que hacer source del directorio donde tengo el paquete.
 
+# Adaptación de mi Freecad a URDF 
 
 
 
+# Tutoriales
 
-# Tutoriales: posibles aplicaciones
+
+- posibles aplicaciones
 
 https://www.youtube.com/watch?v=MvXZLoQRL9E
 
