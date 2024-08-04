@@ -1,5 +1,10 @@
 He decidido usar ROS (explicar de qué se trata y el por qué....) 
 
+# Distribución 
+
+ROS Humble en Ubuntu 22.04 LTS 
+
+
 # Creación del paquete
 
 https://docs.ros.org/en/foxy/Tutorials/Beginner-Client-Libraries/Creating-Your-First-ROS2-Package.html
