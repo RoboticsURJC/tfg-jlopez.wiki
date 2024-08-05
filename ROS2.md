@@ -38,6 +38,15 @@ IMPORTANTE!!!: Cada vez que abra la terminal tengo que hacer source del director
 
 # Adaptación de mi Freecad a URDF 
 
+```
+colcon build
+source ./install/setup.bash
+ros2 launch pibotj_description one_robot_gz_launch.py 
+
+```
+ 
+
+[Repo importante del que he sacado información](https://github.com/cmauricioae8/basic_diffbot) 
 
 
 # Tutoriales
