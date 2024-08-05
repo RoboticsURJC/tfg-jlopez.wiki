@@ -41,10 +41,16 @@ IMPORTANTE!!!: Cada vez que abra la terminal tengo que hacer source del director
 ```
 colcon build
 source ./install/setup.bash
-ros2 launch pibotj_description one_robot_gz_launch.py 
+ros2 launch pibotj one_robot_gz_launch.py 
 
 ```
  
+El commit del 5/08:  working base version 
+
+
+AÑADIR VIDEO 
+
+
 
 [Repo importante del que he sacado información](https://github.com/cmauricioae8/basic_diffbot) 
 
