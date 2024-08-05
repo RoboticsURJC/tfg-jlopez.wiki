@@ -66,7 +66,7 @@ En el **día 5/08** he podido hacer los siguientes avances:
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/pibotj2.png" width="60%" height="60%">
 </p>
 
-He podido ver que se han cargado bien los topics: 
+- He podido ver que se han cargado bien los topics: 
 
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/topics.png">
