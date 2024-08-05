@@ -56,18 +56,21 @@ En el **día 5/08** he podido hacer los siguientes avances:
 - Hacer funcionar el ejemplo del repo tras muchas peleas con las dependencias de bashrc: 
 
 <p align="center">
-<img src="" width="" height="">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/simulation_default.gif">
 </p>
 
 - Tras entender cómo funcionan los URDF/XACRO, he conseguido modificar parte del robot a mi gusto: 
  
 <p align="center">
-<img src="" width="" height="">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/pibotj1.png" width="60%" height="60%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/pibotj2.png" width="60%" height="60%">
 </p>
 
+He podido ver que se han cargado bien los topics: 
 
-
-
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/topics.png">
+</p>
 
 
 
