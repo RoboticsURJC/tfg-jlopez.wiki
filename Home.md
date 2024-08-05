@@ -661,9 +661,14 @@ He empezado a intentar crear mi primer paquete y que cualquier modelo se pudiese
 
 ### 4 de Agosto 
 
-He conseguido sollucionar el problema del modelo visualizado en rviz. Mira los avance [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+He conseguido solucionar el problema del modelo visualizado en rviz. Mira los avance [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+
+Me puse a probar si se veía en gazebo pero me daban muchos errores
 
 
+### 5 de Agosto 
+
+Tras mucha investigación e intentos. he conseguido mostrar un robot de un tutorial en Gazebo. Espero conseguirlo muy pronto para el mio. Este es el [repo](https://github.com/cmauricioae8/basic_diffbot) que me ha inspirado.
 
 
 </details>
