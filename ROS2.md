@@ -72,9 +72,10 @@ En el **día 5/08** he podido hacer los siguientes avances:
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/topics.png">
 </p>
 
+En el **día 6/08** he podido hacer los siguientes avances: 
 
-
-
+https://answers.gazebosim.org//question/25166/problem-changing-joint-from-fixed-to-revolute/
+https://en.wikipedia.org/wiki/List_of_moments_of_inertia
 # Aplicaciones Low-Cost + ROS2 
 
 - posibles aplicaciones
