@@ -674,12 +674,15 @@ Conseguí mostrar parte del mio pero con errores.
 
 ### 6 de agosto
  
-He conseguido mostrar mi robot, a excepción de colocar la cámara correctamente y el gps. Los motores se mueven perfectamente usando cmd_vel/ pero no consigo mover el motor de la cámara. Parece ser que cómo lo estaba haciendo no se puede.  Mira los avance [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+He conseguido mostrar mi robot, a excepción de colocar la cámara correctamente y el gps. Los motores se mueven perfectamente usando cmd_vel/ pero no consigo mover el motor de la cámara. Parece ser que cómo lo estaba haciendo no se puede.  Mira los avances [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
 
 ### 7 de agosto
 
 Tras ver que no se puede mover el motor de la cámara cómo lo estaba haciendo, he decidido empezar a investigar e implementar **ros2_control**. 
- Mira los avance [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+ Mira los avances [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+
+Finalmente, tras estar muchas horas, lo he conseguido. Mira los avances [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+Ahora tengo que juntar lo que tenía con esto último nuevo.
 
 </details>
 
