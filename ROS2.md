@@ -1,6 +1,6 @@
 He decidido usar ROS2 (explicar de qué se trata y el por qué....) 
 
-Explicar URDF, RVIZ, GAZEBO
+Explicar URDF, RVIZ, GAZEBO, ROS2_CONTROL, DETALLADAMENTE DE QUE SE COMPONE EL PAQUETE QUE ESTOY HACIENDO, LOS TOPICS... !!!
 
 # Distribución 
 
@@ -86,6 +86,7 @@ Ya me conseguido simular bien el robot en rviz y en gazebo sin errores. A falta 
 </p>
 
 
+Gracias a estos enlaces, he conseguido solucionar que se pudiera ver todas las partes tanto en Gazebo como en RVIZ 
 
 https://answers.gazebosim.org//question/25166/problem-changing-joint-from-fixed-to-revolute/
 https://en.wikipedia.org/wiki/List_of_moments_of_inertia
@@ -94,10 +95,23 @@ Todo está almacenado en [pibotj](https://github.com/RoboticsURJC/tfg-jlopez/tre
 
 En el **día 7/08** he podido hacer los siguientes avances: 
 
-Para poder investigar con ros2_control he creado otro repo aparte que se llama [pibotj_r2c]() y donde iré poniendo todos los avances.
+
+He conseguido gracias a [este canal y la serie de tutoriales que ha creado](https://www.youtube.com/watch?v=4VVrTCnxvSw) y con los conocimientos que tenía previamente, he conseguido con ros2 control controlar por posición la cámara. En el [paquete](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/ros2/src/articubot_one) puedes ver de lo que te hablo. 
+
+En el video a continuación puedes ver lo explicado anteriormente: 
+
+<a href="https://www.youtube.com/watch?v=iRvDe2w1LBU">
+    <img src="https://img.youtube.com/vi/iRvDe2w1LBU/mqdefault.jpg" alt="Comprehensive Markdown Crash Course">
+</a>
 
 
+Gracias a la [documentación oficial](https://control.ros.org/humble/doc/getting_started/getting_started.html) y [sus demos](https://control.ros.org/rolling/doc/ros2_control_demos/example_1/doc/userdoc.html) también lo he podido entender.
  
+
+
+# GPS  topics 
+https://oa.upm.es/76046/1/TFM_CARLOS_FERREIRA_GONZALEZ.pdf
+
 # Aplicaciones Low-Cost + ROS2 
 
 - posibles aplicaciones
