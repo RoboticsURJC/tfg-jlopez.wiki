@@ -98,6 +98,11 @@ En el **día 7/08** he podido hacer los siguientes avances:
 
 He conseguido gracias a [este canal y la serie de tutoriales que ha creado](https://www.youtube.com/watch?v=4VVrTCnxvSw) y con los conocimientos que tenía previamente, he conseguido con ros2 control controlar por posición la cámara.
 
+``` bash
+ros2 topic pub /pos_cont/commands std_msgs/Float64MultiArray "data: [1.0]"
+
+```
+
 En el video a continuación puedes ver lo explicado anteriormente: 
 
 <a href="https://www.youtube.com/watch?v=iRvDe2w1LBU">
