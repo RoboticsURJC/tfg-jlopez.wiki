@@ -94,7 +94,7 @@ Todo está almacenado en [pibotj](https://github.com/RoboticsURJC/tfg-jlopez/tre
 
 En el **día 7/08** he podido hacer los siguientes avances: 
 
-Para poder investigar con ros2_control he credo otro repo aparte que se llama [pibotj_r2c]() y donde iré poniendo todos los avances.
+Para poder investigar con ros2_control he creado otro repo aparte que se llama [pibotj_r2c]() y donde iré poniendo todos los avances.
 
 
  
