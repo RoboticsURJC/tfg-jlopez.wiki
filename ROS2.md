@@ -1,4 +1,6 @@
-He decidido usar ROS (explicar de qué se trata y el por qué....) 
+He decidido usar ROS2 (explicar de qué se trata y el por qué....) 
+
+Explicar URDF, RVIZ, GAZEBO
 
 # Distribución 
 
@@ -74,8 +76,28 @@ En el **día 5/08** he podido hacer los siguientes avances:
 
 En el **día 6/08** he podido hacer los siguientes avances: 
 
+Ya me conseguido simular bien el robot en rviz y en gazebo sin errores. A falta de colocar bien la posición de la cámara y de situar el módulo GPS. 
+
+ 
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/pibotjv1_gz.png" width="60%" height="60%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/pibotjv1_rviz.png" width="60%" height="60%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/pibotj_cmdvel.gif">
+</p>
+
+
+
 https://answers.gazebosim.org//question/25166/problem-changing-joint-from-fixed-to-revolute/
 https://en.wikipedia.org/wiki/List_of_moments_of_inertia
+
+Todo está almacenado en [pibotj](). Sin embargo, no he podido conseguir mover el motor de la cámara y voy a usar **ros2_control** para intentar conseguirlo.
+
+En el **día 7/08** he podido hacer los siguientes avances: 
+
+Para poder investigar con ros2_control he credo otro repo aparte que se llama [pibotj_r2c]() y donde iré poniendo todos los avances.
+
+
+ 
 # Aplicaciones Low-Cost + ROS2 
 
 - posibles aplicaciones
