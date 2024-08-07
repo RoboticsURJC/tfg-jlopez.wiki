@@ -112,7 +112,12 @@ En el video a continuación puedes ver lo explicado anteriormente:
 
 Gracias a la [documentación oficial](https://control.ros.org/humble/doc/getting_started/getting_started.html) y [sus demos](https://control.ros.org/rolling/doc/ros2_control_demos/example_1/doc/userdoc.html) también lo he podido entender.
  
+Finalmente, juntando todo, este es el resultado: 
 
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/pibotjv2_cmdvel.gif"
+</p>
 
 # GPS  topics 
 https://oa.upm.es/76046/1/TFM_CARLOS_FERREIRA_GONZALEZ.pdf
