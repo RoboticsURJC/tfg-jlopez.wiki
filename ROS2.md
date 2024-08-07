@@ -96,12 +96,12 @@ Todo está almacenado en [pibotj](https://github.com/RoboticsURJC/tfg-jlopez/tre
 En el **día 7/08** he podido hacer los siguientes avances: 
 
 
-He conseguido gracias a [este canal y la serie de tutoriales que ha creado](https://www.youtube.com/watch?v=4VVrTCnxvSw) y con los conocimientos que tenía previamente, he conseguido con ros2 control controlar por posición la cámara. En el [paquete](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/ros2/src/articubot_one) puedes ver de lo que te hablo. 
+He conseguido gracias a [este canal y la serie de tutoriales que ha creado](https://www.youtube.com/watch?v=4VVrTCnxvSw) y con los conocimientos que tenía previamente, he conseguido con ros2 control controlar por posición la cámara.
 
 En el video a continuación puedes ver lo explicado anteriormente: 
 
 <a href="https://www.youtube.com/watch?v=iRvDe2w1LBU">
-    <img src="https://img.youtube.com/vi/iRvDe2w1LBU/mqdefault.jpg" alt="Comprehensive Markdown Crash Course">
+    <img src="https://img.youtube.com/vi/iRvDe2w1LBU/mqdefault.jpg" alt="">
 </a>
 
 
