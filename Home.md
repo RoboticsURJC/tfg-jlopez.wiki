@@ -668,8 +668,18 @@ Me puse a probar si se veía en gazebo pero me daban muchos errores
 
 ### 5 de Agosto 
 
-Tras mucha investigación e intentos. he conseguido mostrar un robot de un tutorial en Gazebo. Espero conseguirlo muy pronto para el mio. Este es el [repo](https://github.com/cmauricioae8/basic_diffbot) que me ha inspirado.
+Tras mucha investigación e intentos. he conseguido mostrar un robot de un tutorial en Gazebo. Espero conseguirlo muy pronto para el mio. Este es el [repo](https://github.com/cmauricioae8/basic_diffbot) que me ha inspirado. Mira los avance [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
 
+Conseguí mostrar parte del mio pero con errores. 
+
+### 6 de agosto
+ 
+He conseguido mostrar mi robot, a excepción de colocar la cámara correctamente y el gps. Los motores se mueven perfectamente usando cmd_vel/ pero no consigo mover el motor de la cámara. Parece ser que cómo lo estaba haciendo no se puede.  Mira los avance [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+
+### 7 de agosto
+
+Tras ver que no se puede mover el motor de la cámara cómo lo estaba haciendo, he decidido empezar a investigar e implementar **ros2_control**. 
+ Mira los avance [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
 
 </details>
 
