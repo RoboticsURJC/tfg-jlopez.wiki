@@ -684,6 +684,10 @@ Tras ver que no se puede mover el motor de la cámara cómo lo estaba haciendo, 
 Finalmente, tras estar muchas horas, lo he conseguido. Mira los avances [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
 Ahora tengo que juntar lo que tenía con esto último nuevo.
 
+### 8 de agosto 
+
+A falta del GPS y definir límites a la cámara, lo demás está todo hecho. Mira los avances [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+
 </details>
 
 
