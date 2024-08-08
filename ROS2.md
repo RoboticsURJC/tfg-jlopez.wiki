@@ -119,6 +119,15 @@ Finalmente, juntando todo, este es el resultado:
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/pibotjv2_cmdvel.gif"
 </p>
 
+En el **día 8/08** he podido hacer los siguientes avances: 
+
+Ya he podido torcer la cámara en su lugar correcto, cambiar las inercias y masas y definir un cubo que representa la cámara: 
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/pibotjv3_gz.png" width="60%" height="60%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/pibotjv3_rviz.png" width="60%" height="60%">
+</p>
+
 # GPS  topics 
 https://oa.upm.es/76046/1/TFM_CARLOS_FERREIRA_GONZALEZ.pdf
 
