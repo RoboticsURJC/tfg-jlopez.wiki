@@ -1,6 +1,24 @@
 He decidido usar ROS2 (explicar de qué se trata y el por qué....) 
 
-Explicar URDF, RVIZ, GAZEBO, ROS2_CONTROL, DETALLADAMENTE DE QUE SE COMPONE EL PAQUETE QUE ESTOY HACIENDO, LOS TOPICS... !!!
+Explicar URDF, RVIZ, GAZEBO, ROS2_CONTROL, DETALLADAMENTE DE QUE SE COMPONE EL PAQUETE QUE ESTOY HACIENDO, LOS TOPICS, el paquete cómo lo he distribuido... !!!
+
+Movimiento de cada eje en gazebo: 
+
+<p align="center">
+<img src="">
+</p>
+
+En relación a ROS2_CONTROL: 
+
+- **Hardware interface:** Representa nuestro hardware
+- **Command interfaces:** Lo que podemos controlar 
+- **State interfaces:** Lo que podemos monitorear
+
+A ros2_control le da igual si se trata de un coche diferencia, un brazo o cualquier cosa. Todo se puede definir. 
+
+- URDF se refiere más a la parte **hardware**
+- .yaml se usa para el **controller**
+
 
 # Distribución 
 
@@ -128,8 +146,35 @@ Ya he podido torcer la cámara en su lugar correcto, cambiar las inercias y masa
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/pibotjv3_rviz.png" width="60%" height="60%">
 </p>
 
-# GPS  topics 
-https://oa.upm.es/76046/1/TFM_CARLOS_FERREIRA_GONZALEZ.pdf
+En el **día 9/08** he podido hacer los siguientes avances: 
+
+Ya he conseguido arreglar la rotación de la cámara cuando hay movimiento y que rote sobre su propio eje. Estaba mal definido en el urdf/xacro la posición del joint y también he tenido que cambiar los valores de los límites de la rotación que va desde -pi/2 a pi/2. La imagen a continuación define esto. 
+
+
+<p align="center">
+<img src="">
+</p>
+
+
+
+En relación al GPS, gracias a las siguientes fuentes he podido conseguir que aparezcan los campos de latitude y longitud en el robot e nsimulación: 
+
+- https://github.com/utiasASRL/cpo?tab=readme-ov-file
+- https://github.com/NovaRoverTeam/gps   (GPS desde Rapsberry usando ROS)
+- http://docs.ros.org/en/api/sensor_msgs/html/msg/NavSatFix.html (topic usado)
+- https://docs.ros2.org/latest/api/sensor_msgs/msg/NavSatFix.html (mensaje usado)
+- https://docs.ros.org/en/rolling/p/gazebo_plugins/generated/classgazebo__plugins_1_1GazeboRosGpsSensor.html  (snippet de código usado para definir gps)
+- https://oa.upm.es/76046/1/TFM_CARLOS_FERREIRA_GONZALEZ.pdf (documentaci
+
+El video de acontinuación, muestra el lanzamiento correcto y los topics bien definidos: 
+
+
+<a href="">
+    <img src="https://img.youtube.com/vi//mqdefault.jpg" alt="">
+</a>
+
+
+
 
 # Aplicaciones Low-Cost + ROS2 
 
