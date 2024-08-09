@@ -172,7 +172,7 @@ El video de acontinuación, muestra el lanzamiento correcto y los topics bien de
 
 
 <a href="https://www.youtube.com/watch?v=A0yi7YlLpq0">
-    <img src="https://img.youtube.com/vi/A0yi7YlLpq0/mqdefault.jpg" alt="Pibotj simulation">
+    <img src="https://img.youtube.com/vi/A0yi7YlLpq0/mqdefault.jpg" alt="">
 </a>
 
 
