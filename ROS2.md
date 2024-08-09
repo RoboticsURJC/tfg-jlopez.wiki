@@ -8,6 +8,10 @@ Movimiento de cada eje en gazebo:
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/gazebo_axis.jpg" width="50%" height="50%">
 </p>
 
+Gazebo ignora articulaciones que no tienen propiedades inerciales y de colisión cuando son son fijas. 
+
+
+
 Imagen creada con Explain Everything
 
 En relación a ROS2_CONTROL: 
