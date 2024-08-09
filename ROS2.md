@@ -5,7 +5,7 @@ Explicar URDF, RVIZ, GAZEBO, ROS2_CONTROL, DETALLADAMENTE DE QUE SE COMPONE EL P
 Movimiento de cada eje en gazebo: 
 
 <p align="center">
-<img src="">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/gazebo_axis.jpg" width="50%" height="50%">
 </p>
 
 En relación a ROS2_CONTROL: 
@@ -152,7 +152,7 @@ Ya he conseguido arreglar la rotación de la cámara cuando hay movimiento y que
 
 
 <p align="center">
-<img src="">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/camera_axis.jpg" width="50%" height="50%">
 </p>
 
 
