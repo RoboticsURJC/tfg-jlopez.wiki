@@ -176,8 +176,7 @@ El video de acontinuación, muestra el lanzamiento correcto y los topics bien de
 </a>
 
 
-
-
+ 
 # Aplicaciones Low-Cost + ROS2 
 
 - posibles aplicaciones
