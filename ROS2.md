@@ -166,7 +166,7 @@ En relación al GPS, gracias a las siguientes fuentes he podido conseguir que ap
 - http://docs.ros.org/en/api/sensor_msgs/html/msg/NavSatFix.html (topic usado)
 - https://docs.ros2.org/latest/api/sensor_msgs/msg/NavSatFix.html (mensaje usado)
 - https://docs.ros.org/en/rolling/p/gazebo_plugins/generated/classgazebo__plugins_1_1GazeboRosGpsSensor.html  (snippet de código usado para definir gps)
-- https://oa.upm.es/76046/1/TFM_CARLOS_FERREIRA_GONZALEZ.pdf (documentaci
+- https://oa.upm.es/76046/1/TFM_CARLOS_FERREIRA_GONZALEZ.pdf (documentación importante para futuras consultas)
 
 El video de acontinuación, muestra el lanzamiento correcto y los topics bien definidos: 
 
