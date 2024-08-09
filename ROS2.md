@@ -8,6 +8,8 @@ Movimiento de cada eje en gazebo:
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/gazebo_axis.jpg" width="50%" height="50%">
 </p>
 
+Imagen creada con Explain Everything
+
 En relación a ROS2_CONTROL: 
 
 - **Hardware interface:** Representa nuestro hardware
@@ -155,7 +157,7 @@ Ya he conseguido arreglar la rotación de la cámara cuando hay movimiento y que
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/camera_axis.jpg" width="50%" height="50%">
 </p>
 
-
+Imagen creada con Explain Everything
 
 En relación al GPS, gracias a las siguientes fuentes he podido conseguir que aparezcan los campos de latitude y longitud en el robot e nsimulación: 
 
