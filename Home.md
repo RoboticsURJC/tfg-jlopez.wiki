@@ -688,6 +688,13 @@ Ahora tengo que juntar lo que tenía con esto último nuevo.
 
 A falta del GPS y definir límites a la cámara, lo demás está todo hecho. Mira los avances [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
 
+### 9 de agosto 
+
+Ya tengo el robot completamente funcionando en Gazebo y con todos los topics creados para poder usarlos. Mira todos los avances [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2).
+
+Estoy empezando a ponerlo en el robot real y a avanzar en la redacción de la memoria. 
+ 
+
 </details>
 
 
