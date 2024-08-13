@@ -720,6 +720,8 @@ La solución ha sido así:
 Además, si en cualquier enlace o momento hay que incluir **%**, hay que escaparlo con **\**. Se puede ver en la url del snippet anterior. 
 
 La memoria la puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/memoria/memoria.pdf)
+
+He incluido en el capítulo 1 una gráfica que la he podido conseguir gracias [este tutorial](https://es.wikibooks.org/wiki/Manual_de_LaTeX/Inclusi%C3%B3n_de_gr%C3%A1ficos/Gr%C3%A1ficos_con_TikZ) 
 </details>
 
 
