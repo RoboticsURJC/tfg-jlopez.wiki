@@ -693,8 +693,33 @@ A falta del GPS y definir límites a la cámara, lo demás está todo hecho. Mir
 Ya tengo el robot completamente funcionando en Gazebo y con todos los topics creados para poder usarlos. Mira todos los avances [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2).
 
 Estoy empezando a ponerlo en el robot real y a avanzar en la redacción de la memoria. 
- 
 
+## 12 y 13 de agosto 
+
+He estado terminando la redacción del capítulo 1 y solucionando la referencia de las imágenes. 
+
+La solución ha sido así: 
+
+```latex 
+
+\begin{figure}[ht!]
+	\centering
+	\begin{minipage}{0.4\linewidth}
+		\centering
+		\includegraphics[width=\linewidth]{figs/memnon.jpeg}
+		\caption*{\centering Estatuas de Memnon $^{\ref{note:enlace1}}$} %\cite{memnon_image}
+	\end{minipage}
+	\caption{Ingenios de la antigüedad con fines religiosos}
+	\label{fig:ancientrel}
+\end{figure}
+
+% Definir la primera nota al pie con el número 1
+\setcounter{footnote}{1} % Reiniciar la numeración de notas al pie
+\footnotetext[\value{footnote}]{\url{https://es.wikipedia.org/wiki/Colosos_de_Memn\%C3\%B3n}\label{note:enlace1}}
+```
+Además, si en cualquier enlace o momento hay que incluir **%**, hay que escaparlo con **\**. Se puede ver en la url del snippet anterior. 
+
+La memoria la puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/memoria/memoria.pdf)
 </details>
 
 
