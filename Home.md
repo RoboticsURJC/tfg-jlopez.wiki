@@ -722,6 +722,9 @@ Además, si en cualquier enlace o momento hay que incluir **%**, hay que escapar
 La memoria la puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/memoria/memoria.pdf)
 
 He incluido en el capítulo 1 una gráfica que la he podido conseguir gracias [este tutorial](https://es.wikibooks.org/wiki/Manual_de_LaTeX/Inclusi%C3%B3n_de_gr%C3%A1ficos/Gr%C3%A1ficos_con_TikZ) 
+
+También he terminado de redactar la versión 1 del capítulo 2: Estado del arte. La memoria la puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/memoria/memoria.pdf)
+
 </details>
 
 
