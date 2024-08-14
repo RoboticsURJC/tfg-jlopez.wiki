@@ -83,8 +83,13 @@ Si ejecuto por la pantalla el siguiente comando, **me dice todas las caracterís
 ```bash 
 sudo lshw | less
 ```
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/caracteristicas_ordenador.png" width="50%" height="50%">
+</p>
 
-
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/caracter%C3%ADsticas_ordenador2.png" width="50%" height="50%">
+</p>
 
 
 
