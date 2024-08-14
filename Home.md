@@ -725,6 +725,11 @@ He incluido en el capítulo 1 una gráfica que la he podido conseguir gracias [e
 
 También he terminado de redactar la versión 1 del capítulo 2: Estado del arte. La memoria la puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/memoria/memoria.pdf)
 
+### 14 de agosto 
+
+Voy a terminar de probar en el robot real que funcione ros2 y de configurar ssh y todos los sensores. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+
+
 </details>
 
 
