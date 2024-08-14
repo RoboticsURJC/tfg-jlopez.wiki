@@ -179,6 +179,11 @@ El video de acontinuación, muestra el lanzamiento correcto y los topics bien de
     <img src="https://img.youtube.com/vi/A0yi7YlLpq0/mqdefault.jpg" alt="">
 </a>
 
+# Robot real
+
+Instalación de Ubuntu Desktop 22.04 y ROS2 Humble gracias a [este tutorial](https://roboticsbackend.com/install-ros2-on-raspberry-pi/)
+
+He conseguido conectar por ssh el robot real (servidor) con el ordenador que estoy usando (cliente) gracias a [este tutorial](https://www.youtube.com/watch?v=QDq1diLoPYs)
 
  
 # Aplicaciones Low-Cost + ROS2 
