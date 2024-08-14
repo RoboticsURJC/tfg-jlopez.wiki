@@ -76,4 +76,15 @@ https://www.youtube.com/watch?v=kovqrrLhDxA
 Por eso mi proyecto, detecta y posteriormente arregla un operario el bache ya que es un proceso complejo, como se ha podido demostrar previamente. 
 
 
+## Dato 6: Ordenador que estoy usando
+
+Si ejecuto por la pantalla el siguiente comando, **me dice todas las características de mi ordenador**:
+
+```bash 
+sudo lshw | less
+```
+
+
+
+
 
