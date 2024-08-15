@@ -727,7 +727,8 @@ También he terminado de redactar la versión 1 del capítulo 2: Estado del arte
 
 ### 14 de agosto 
 
-Voy a terminar de probar en el robot real que funcione ros2 y de configurar ssh y todos los sensores. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+Voy a terminar de probar en el robot real que funcione ros2, de configurar ssh y todos los sensores.
+He conseguido configurar la cámara en ubuntu y ya aparecen sus topics. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
 
 
 </details>
