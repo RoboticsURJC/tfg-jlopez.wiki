@@ -183,9 +183,14 @@ El video de acontinuación, muestra el lanzamiento correcto y los topics bien de
 
 Instalación de Ubuntu Desktop 22.04 y ROS2 Humble gracias a [este tutorial](https://roboticsbackend.com/install-ros2-on-raspberry-pi/)
 
+
+En el **día 14/08** he podido hacer los siguientes avances:  
 He conseguido conectar por ssh el robot real (servidor) con el ordenador que estoy usando (cliente) gracias a [este tutorial](https://www.youtube.com/watch?v=QDq1diLoPYs)
 
- 
+Además, he podido comprobar que la cámara física está bien conectada y detectada por la placa. Para ello, he tenido que descargar una serie de librerías y habilitar legacy camera en **raspy-config**. Lo he conseguido gracias a [este tutorial](https://www.youtube.com/watch?app=desktop&v=va7o7wzhEE4). No he podido ver la imagen por que estoy conectada por ssh pero al hacer echo de \image_raw y muevo la mano delante de ella, cambian los valores.
+
+En el **día 15/08** he podido hacer los siguientes avances:  
+
 # Aplicaciones Low-Cost + ROS2 
 
 - posibles aplicaciones
