@@ -185,11 +185,37 @@ Instalación de Ubuntu Desktop 22.04 y ROS2 Humble gracias a [este tutorial](htt
 
 
 En el **día 14/08** he podido hacer los siguientes avances:  
+
+## Cámara
 He conseguido conectar por ssh el robot real (servidor) con el ordenador que estoy usando (cliente) gracias a [este tutorial](https://www.youtube.com/watch?v=QDq1diLoPYs)
 
 Además, he podido comprobar que la cámara física está bien conectada y detectada por la placa. Para ello, he tenido que descargar una serie de librerías y habilitar legacy camera en **raspy-config**. Lo he conseguido gracias a [este tutorial](https://www.youtube.com/watch?app=desktop&v=va7o7wzhEE4). No he podido ver la imagen por que estoy conectada por ssh pero al hacer echo de \image_raw y muevo la mano delante de ella, cambian los valores.
 
-En el **día 15/08** he podido hacer los siguientes avances:  
+Como estoy usando ROS2 los nodos dentro de una misma red están visisbles desde cualquier dispositivo, así que lanzando el nodo de la cámara desde el robot, he podido lanzar **\rqt_image_view** desde el ordenador y ver que la cámara funciona perfectamente. 
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/working_camera.png" width="50%" height="50%">
+</p>
+
+## Servo motores
+
+Entre el **día 15/08 y el 18/08** he podido hacer los siguientes avances:  
+He estado intentando desarollar una **hardware interface** personalizada para poder controlar mi robot ya diseñado virtualmente usando ros2 control pero ahora físicamente. Sin embargo, todos los documentos al respecto usan los motores a través de una arduino y usando el puerto serie, cosa que no me puedo plantear en mi proyecto. Partiendo de [este repo](https://github.com/joshnewans/diffdrive_arduino/tree/humble), de los videos del canal de [Articulated Robotics](https://www.youtube.com/watch?v=4VVrTCnxvSw&t=373s) y de muchos tutoriales y foros he intentado fusionar los pines GPIO con la **hardware interface** pero no he sido de forma satisfactoria. He subido al repo el paquete con la **hardware interface** que estaba intentando personalizar: incluye un COLCON_IGNORE para que a la hora de compilar no de problemas, lo he llamado [ros2controlnw]() que significa **ros2controlnotworking**. Otra fuente de información que he usado para intentar conseguir esta parte es [esta](https://control.ros.org/master/doc/ros2_control_demos/example_10/doc/userdoc.html).
+
+
+Por otro lado, he creado otro paquete [stepper_motors]() que inicializa un nodo controlador inicializando los pines de los motores y permitiendo que se muevan en el robot real. En el gif de más abajo, se puede ver que funciona el motor izquierdo y dependiendo del valor entre 0 y 180, se mueve hacia adelante o hacia atrás. Mi paquete parte del [siguiente repo](https://github.com/doeswork/stepper_motor/tree/master)
+  
+También, tras insistir mucho en intentar que funcionase, la única solución que encontré fue añadir **dialout** a **groups**
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/motorsroatatingv1.gif" width="50%" height="50%">
+</p>
+
+¡¡¡Importantísimo!!! que antes de ejecutar el código hay que inicializar el demonio: 
+
+```bash
+sudo pigpiod
+```
 
 # Aplicaciones Low-Cost + ROS2 
 
