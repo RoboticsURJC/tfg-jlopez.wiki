@@ -730,7 +730,19 @@ También he terminado de redactar la versión 1 del capítulo 2: Estado del arte
 Voy a terminar de probar en el robot real que funcione ros2, de configurar ssh y todos los sensores.
 He conseguido configurar la cámara en ubuntu y ya aparecen sus topics. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
 
+### 15-18 de agosto
+He estado intentando hacer un **hardware interface** para poder controlar el robot real de la misma forma que el simulado pero al usar pines GPIO, no es tan fácil poder conseguirlo. Tras mucha investigación e intentos, he decidido finalmente cmabiar mi forma de hacerlo. En este caso serán nodos publicadores y suscriptores de las distintas operaciones. 
 
+Ya funciona el nodo de la cámara, los motores y he inicializado el puerto serie. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+
+### 19 de agosto
+
+He conseguido crear un topic para el módulo gps y poder obtener la latitud y la longitud y he podido comprobar que dichos valores son correctos. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+
+También he decidido que los paquetes de trabajo son: 
+
+- **pibotj_r2c**: para trabajar con el robot en modo **simulación**. 
+- **pibotj_rr**: para trabajar con el robot en el **mundo real**. 
 </details>
 
 
