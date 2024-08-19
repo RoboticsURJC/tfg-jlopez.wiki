@@ -266,3 +266,8 @@ Los valores de latitud y longitud son correctos
 https://www.youtube.com/watch?v=MvXZLoQRL9E
 
 https://www.youtube.com/watch?v=IX_b-e52dGg
+
+# Forma de trabajar entre las 2 máquinas
+
+- **ssh usuario@ip_maquina**
+- Para copiar los paquetes e ir actualizando este repo: **scp -r <origen> <destino>**
