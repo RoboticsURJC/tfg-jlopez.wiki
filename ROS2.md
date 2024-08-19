@@ -200,12 +200,12 @@ Como estoy usando ROS2 los nodos dentro de una misma red están visisbles desde 
 ## Servo motores
 
 Entre el **día 15/08 y el 18/08** he podido hacer los siguientes avances:  
-He estado intentando desarollar una **hardware interface** personalizada para poder controlar mi robot ya diseñado virtualmente usando ros2 control pero ahora físicamente. Sin embargo, todos los documentos al respecto usan los motores a través de una arduino y usando el puerto serie, cosa que no me puedo plantear en mi proyecto. Partiendo de [este repo](https://github.com/joshnewans/diffdrive_arduino/tree/humble), de los videos del canal de [Articulated Robotics](https://www.youtube.com/watch?v=4VVrTCnxvSw&t=373s) y de muchos tutoriales y foros he intentado fusionar los pines GPIO con la **hardware interface** pero no he sido de forma satisfactoria. He subido al repo el paquete con la **hardware interface** que estaba intentando personalizar: incluye un COLCON_IGNORE para que a la hora de compilar no de problemas, lo he llamado [ros2controlnw](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/ros2/src/ros2controlnw) que significa **ros2controlnotworking**. Otra fuente de información que he usado para intentar conseguir esta parte es [esta](https://control.ros.org/master/doc/ros2_control_demos/example_10/doc/userdoc.html).
+He estado intentando desarollar una **hardware interface** personalizada para poder controlar mi robot ya diseñado virtualmente usando ros2 control pero ahora físicamente. Sin embargo, todos los documentos al respecto usan los motores a través de una arduino y usando el puerto serie, cosa que no me puedo plantear en mi proyecto. Partiendo de [este repo](https://github.com/joshnewans/diffdrive_arduino/tree/humble), de los videos del canal de [Articulated Robotics](https://www.youtube.com/watch?v=4VVrTCnxvSw&t=373s) y de muchos tutoriales y foros he intentado fusionar los pines GPIO con la **hardware interface** pero no ha sido de forma satisfactoria. He subido al repo el paquete con la **hardware interface** que estaba intentando personalizar: incluye un COLCON_IGNORE para que a la hora de compilar no de problemas, lo he llamado [ros2controlnw](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/ros2/src/ros2controlnw) que significa **ros2controlnotworking**. Otra fuente de información que he usado para intentar conseguir esta parte es [esta](https://control.ros.org/master/doc/ros2_control_demos/example_10/doc/userdoc.html).
 
 
-Por otro lado, he creado otro paquete [servomotors]() que inicializa un nodo controlador inicializando los pines de los motores y permitiendo que se muevan en el robot real. En el gif de más abajo, se puede ver que funciona el motor izquierdo y dependiendo del valor entre 0 y 180, se mueve hacia adelante o hacia atrás. Mi paquete parte del [siguiente repo](https://github.com/doeswork/stepper_motor/tree/master)
+Por otro lado, he creado otro paquete [pibotj_rr](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/ros2/src/pibotj_rr) que ocntiene un nodo controlador inicializando los pines de los motores y permitiendo que se muevan en el robot real. En el gif de más abajo, se puede ver que funciona el motor izquierdo y dependiendo del valor entre 0 y 180, se mueve hacia adelante o hacia atrás. Mi paquete parte del [siguiente repo](https://github.com/doeswork/stepper_motor/tree/master)
   
-También, tras insistir mucho en intentar que funcionase, la única solución que encontré fue añadir **dialout** a **groups**
+También, tras insistir mucho en intentar que detectase los pines GPIO, la única solución que encontré fue añadir **dialout** a **groups**
 
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/motorsroatatingv1.gif" width="50%" height="50%">
@@ -216,6 +216,39 @@ También, tras insistir mucho en intentar que funcionase, la única solución qu
 ```bash
 sudo pigpiod
 ```
+En el **día 19/08** he podido hacer los siguientes avances:  
+
+He conseguido configurar el puerto serie y he creado dentro del paquete [pibotj_rr](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/ros2/src/pibotj_rr) un **gps_node** que me permite obtener los datos del puerto serie y parsear los datos hasta obtener la latitud y longitud. ¡¡¡Importante recordar!!! El gps no está funcionando hasta que la luz azul no parpadea. 
+
+si haces un: 
+
+```bash
+ros2 topic echo \gps_node
+```
+
+podrás ver los valores de latitud y longitud. Aquí puedes ver la demostración:
+
+
+Si ves como paquete "servomotors" es un antiguo nombre que tenía de prueba, ahora es **pibotj_rr**
+
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/gps_node.png" width="50%" height="50%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/echo_gps_controller.png" width="50%" height="50%">
+</p>
+
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/coords_converter.png" width="50%" height="50%">
+</p>
+
+Los valores de latitud y longitud son correctos
+
+# Paquetes que estoy usando para el proyecto: 
+
+- **pibotj_r2c** para el **robot simulado**
+
+- **pibotj_rr** para el **robot real**
 
 # Aplicaciones Low-Cost + ROS2 
 
