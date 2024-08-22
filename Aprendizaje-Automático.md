@@ -53,6 +53,21 @@ En la carpeta de [IA](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/
 </p>
  
 
+### Videos de demostración 
+
+Vista desde el ordenador 
+
+<a href="https://www.youtube.com/watch?v=iz7mDIIMgBg">
+    <img src="https://img.youtube.com/vi/iz7mDIIMgBg/mqdefault.jpg" alt="">
+</a>
+
+Vista desde el mundo real
+
+<a href="https://www.youtube.com/watch?v=a-8DWxQUMc8">
+    <img src="https://img.youtube.com/vi/a-8DWxQUMc8/mqdefault.jpg" alt="">
+</a> 
+
+Se puede ver que va muy lento y necesito mejorar esa reactividad.
 
 
 
