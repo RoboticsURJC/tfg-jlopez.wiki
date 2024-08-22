@@ -197,6 +197,13 @@ Como estoy usando ROS2 los nodos dentro de una misma red están visisbles desde 
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/working_camera.png" width="50%" height="50%">
 </p>
 
+Entre los **días 20/08-22/08** he podido hacer los siguientes avances: 
+He creado un topic llamado **topic_image_raw** que publica mensajes de tipo cámara y puedo ver la cámara del robot. Todos los avances están en [pibotj_rr en publisher node](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/ros2/src/pibotj_rr)
+
+Además, he estado trabajando en el aprendizaje automático. Todos los avances lo puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Aprendizaje-Autom%C3%A1tico)
+
+Ahora estoy intentando juntar el topic creado de la cámara y la IA para que la cámara detecte los baches. 
+
 ## Servo motores
 
 Entre el **día 15/08 y el 18/08** he podido hacer los siguientes avances:  
