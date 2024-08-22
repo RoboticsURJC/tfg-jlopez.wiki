@@ -748,6 +748,15 @@ También he decidido que los paquetes de trabajo son:
 
 Estos días estoy con la inteligencia artificial, entrenando modelos, creando topics para la cámara e intentando probarlo y que funcione todo junto. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
 
+Para agilizar los cómputos, he eliminado libreoffice de la Raspberry: 
+
+```bash
+dpkg --list | grep libreoffice
+sudo apt-get remove --purge libreoffice*
+sudo apt-get autoremove
+sudo apt-get clean
+```
+
 </details>
 
 
