@@ -757,6 +757,11 @@ sudo apt-get autoremove
 sudo apt-get clean
 ```
 
+Ya he conseguido que funcione la primera versión del nodo de la cámara con el modelo de tensor flow lite creado. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2) en el apartado de cámaras. 
+
+También he conseguido que el topic del gps se conecte a la interfaz web y muestre en tiempo real donde se encuentra. En un futuro me gustaría fijar a cada punto que muestra, una breve descripción del tamaño del bache y su localización.  Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2) en el apartado de gps. 
+
+  
 </details>
 
 
