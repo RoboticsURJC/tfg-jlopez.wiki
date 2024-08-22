@@ -202,7 +202,28 @@ He creado un topic llamado **topic_image_raw** que publica mensajes de tipo cám
 
 Además, he estado trabajando en el aprendizaje automático. Todos los avances lo puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Aprendizaje-Autom%C3%A1tico)
 
-Ahora estoy intentando juntar el topic creado de la cámara y la IA para que la cámara detecte los baches. 
+He conseguido juntar el topic de la cámara con el modelo entrenado versión 1. El nodo resultante se puede ejecutar: 
+
+```bash
+ros2 run pibotj_rr pothole_detection_node
+```
+
+Como demostración de lo anterior, te adjunto los siguientes videos: 
+
+Vista desde el ordenador 
+
+<a href="https://www.youtube.com/watch?v=iz7mDIIMgBg">
+    <img src="https://img.youtube.com/vi/iz7mDIIMgBg/mqdefault.jpg" alt="">
+</a>
+
+Vista desde el mundo real
+
+<a href="https://www.youtube.com/watch?v=a-8DWxQUMc8">
+    <img src="https://img.youtube.com/vi/a-8DWxQUMc8/mqdefault.jpg" alt="">
+</a> 
+
+Se puede ver que va muy lento y necesito mejorar esa reactividad.
+
 
 ## Servo motores
 
