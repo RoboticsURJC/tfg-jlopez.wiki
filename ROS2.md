@@ -253,6 +253,8 @@ pip install setuptools==58.2.0
 
 Lo he conseguido solventar gracias al [siguiente tutorial](https://stackoverflow.com/questions/73257839/setup-py-install-is-deprecated-warning-shows-up-every-time-i-open-a-terminal-i)
 
+## Módulo GPS
+
 En el **día 19/08** he podido hacer los siguientes avances:  
 
 He conseguido configurar el puerto serie y he creado dentro del paquete [pibotj_rr](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/ros2/src/pibotj_rr) un **gps_node** que me permite obtener los datos del puerto serie y parsear los datos hasta obtener la latitud y longitud. ¡¡¡Importante recordar!!! El gps no está funcionando hasta que la luz azul no parpadea. 
@@ -280,6 +282,7 @@ Si ves como paquete "servomotors" es un antiguo nombre que tenía de prueba, aho
 </p>
 
 Los valores de latitud y longitud son correctos
+
 
 # Paquetes que estoy usando para el proyecto: 
 
