@@ -311,6 +311,8 @@ ros2 run pibotj_rr gps_node
 ```bash
 python3 -m http.server 8000
 ```
+En una nueva ventana del navegador insertar lo mismo que la imagen de abajo, cambiando la ip de tu raspberry.
+
 Resultado final: 
 
 <p align="center">
