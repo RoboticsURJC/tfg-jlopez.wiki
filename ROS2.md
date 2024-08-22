@@ -311,7 +311,11 @@ ros2 run pibotj_rr gps_node
 ```bash
 python3 -m http.server 8000
 ```
+Resultado final: 
 
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/gps/gpswi.png" width="50%" height="50%">
+</p>
 
 # Paquetes que estoy usando para el proyecto: 
 
