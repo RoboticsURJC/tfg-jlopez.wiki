@@ -198,7 +198,7 @@ Como estoy usando ROS2 los nodos dentro de una misma red están visisbles desde 
 </p>
 
 Entre los **días 20/08-22/08** he podido hacer los siguientes avances: 
-He creado un topic llamado **topic_image_raw** que publica mensajes de tipo cámara y puedo ver la cámara del robot. Todos los avances están en [pibotj_rr en publisher node](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/ros2/src/pibotj_rr)
+He creado un topic llamado **topic_image_raw** que publica mensajes de tipo cámara y puedo ver la cámara del robot. Todos los avances están en [pibotj_rr en publisher node](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/ros2/src/pibotj_rr). Lo he podido crear usando el publisher node de [este tutorial](https://www.youtube.com/watch?v=6e94ZnYnO_U). La **cámara de mi Raspberry es la 0**. 
 
 Además, he estado trabajando en el aprendizaje automático. Todos los avances lo puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Aprendizaje-Autom%C3%A1tico)
 
