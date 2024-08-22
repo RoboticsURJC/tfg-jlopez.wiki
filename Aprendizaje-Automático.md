@@ -43,6 +43,20 @@ He aprendido a etiquetar imágenes con LabelImg (lo he hecho en mi ordenador loc
 
 Guardé los datos como phdetect2.zip en **Google Drive** (que no acepta directamente subir un .zip y tuve que usar algún truquito)  y gracias a seguir los pasos del tutorial2 en la parte de entrenarlo pude crear mi primera versión.
 
+## TensorFlow Lite Inference
+
+Sigue los siguientes pasos: 
+
+1. **Cargar el .tflite** modelo en memoria que contiene el grafo de ejecución del modelo
+
+2. **Transformar datos de la imagen** para que sea compatible con el modelo .tflite
+
+3. **Hacer la inferencia.** Este proceso sigue varios pasos como puede ser: crear un intérprete y fijar los tensores
+
+4. **Interpretar la salida** según al gusto del desarrollador
+
+[Documentación](https://ai.google.dev/edge/lite)
+
 ## V1 de la IA 
 
 En la carpeta de [IA](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/ia) puedes ver que hay un [custom_model_litev1.zip](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/ia/custom_model_litev1.zip) que es el **.zip resultante después del entrenamiento** y testing y un [jupiternotebookv1](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/ia/TrainModel1.ipynb) que contiene toda la información que he necesitado para entrenar la primera versión de mi IA realizada a través de [google collab](https://colab.research.google.com/) usando mi cuenta de **jlopezaugusto**. Tiene pocos datos, en torno a 73 imágenes y tardó en torno menos de una hora en entrenarse. 
@@ -56,7 +70,7 @@ En la carpeta de [IA](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/
 
 ### Videos de demostración 
 
-[He usado tensorflow lite y su documentación para poder sacarlo](https://ai.google.dev/edge/lite)
+
 Vista desde el ordenador 
 
 <a href="https://www.youtube.com/watch?v=iz7mDIIMgBg">
