@@ -47,6 +47,7 @@ Guardé los datos como phdetect2.zip en **Google Drive** (que no acepta directam
 
 En la carpeta de [IA](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/ia) puedes ver que hay un [custom_model_litev1.zip](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/ia/custom_model_litev1.zip) que es el **.zip resultante después del entrenamiento** y testing y un [jupiternotebookv1](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/ia/TrainModel1.ipynb) que contiene toda la información que he necesitado para entrenar la primera versión de mi IA realizada a través de [google collab](https://colab.research.google.com/) usando mi cuenta de **jlopezaugusto**. Tiene pocos datos, en torno a 73 imágenes y tardó en torno menos de una hora en entrenarse. 
 
+
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ia/iav1results.png">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ia/iav2results.png">
@@ -55,6 +56,7 @@ En la carpeta de [IA](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/
 
 ### Videos de demostración 
 
+[He usado tensorflow lite y su documentación para poder sacarlo](https://ai.google.dev/edge/lite)
 Vista desde el ordenador 
 
 <a href="https://www.youtube.com/watch?v=iz7mDIIMgBg">
