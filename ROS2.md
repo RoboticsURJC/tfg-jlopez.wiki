@@ -283,6 +283,35 @@ Si ves como paquete "servomotors" es un antiguo nombre que tenía de prueba, aho
 
 Los valores de latitud y longitud son correctos
 
+En el día 22/08 he podido hacer los siguientes avances: 
+
+He conseguido finalmente crear una interfaz web donde poder ver la posición del robot en un mapa. Para ello, he tenido que seguir los siguientes pasos:
+
+He descubierto que en ros existe **[rosbridge_server](http://wiki.ros.org/rosbridge_server)**  y trata de dar comunicación bidireccional entre clientes (buscadores web) y servidores usando una conexión Websocket. Para poder usarlo, primero hay que **instalarlo y ejecutarlo en mi Raspberry**: 
+
+```bash
+sudo apt-get install ros-humble-rosbridge-suite
+ros2 launch rosbridge_server rosbridge_websocket_launch.xml
+```
+
+Para comprobar que escucha bien en el puerto 9090 rosbridge: 
+
+```bash
+sudo lsof -i TCP:9090 | grep LISTEN
+```
+
+**En otra terminal de la Raspberry** , abre la ejecución del publicador del nodo gps: 
+
+```bash
+source ./install/setup.bash
+ros2 run pibotj_rr gps_node
+```
+**En otra terminal de la Raspberry** , [crea un fichero .xml como este](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/index.html) y ejecútalo en el directorio donde se encuentre (evita que sea dentro de ./src!!) de la siguiente forma:
+
+```bash
+python3 -m http.server 8000
+```
+
 
 # Paquetes que estoy usando para el proyecto: 
 
