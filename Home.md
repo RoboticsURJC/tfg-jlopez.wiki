@@ -777,6 +777,7 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
     - [HRI](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HRI)
     - [Módulo GPS](https://github.com/RoboticsURJC/tfg-jlopez/wiki/M%C3%B3dulo-GPS#c%C3%B3digo-y-librer%C3%ADas-usadas)
     - [ROS2](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+    - [Aprendizaje automático](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Aprendizaje-Autom%C3%A1tico)
 
 4. [VNC](https://github.com/RoboticsURJC/tfg-jlopez/wiki/VNC)
 5. [Otras opciones a futuro](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Otras-opciones-a-futuro)
