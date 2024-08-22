@@ -743,6 +743,11 @@ También he decidido que los paquetes de trabajo son:
 
 - **pibotj_r2c**: para trabajar con el robot en modo **simulación**. 
 - **pibotj_rr**: para trabajar con el robot en el **mundo real**. 
+
+### 20-22 de agosto
+
+Estos días estoy con la inteligencia artificial, entrenando modelos, creando topics para la cámara e intentando probarlo y que funcione todo junto. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+
 </details>
 
 
