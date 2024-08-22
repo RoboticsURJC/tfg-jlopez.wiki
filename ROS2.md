@@ -314,7 +314,7 @@ python3 -m http.server 8000
 Resultado final: 
 
 <p align="center">
-<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/gps/gpswi.png" width="50%" height="50%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/gps/gpswi.png">
 </p>
 
 # Paquetes que estoy usando para el proyecto: 
