@@ -38,7 +38,7 @@ Siguiendo estos tutoriales: [tutorial1: video de los baches](https://www.youtube
 He aprendido a etiquetar imágenes con LabelImg (lo he hecho en mi ordenador local) y tenía problemas para poder usar la aplicación ya que cuando pinchaba en "crear rectángulo" se cerraba la aplicación y gracias a [este tutorial](https://www.youtube.com/watch?v=5jHPuwo8z1o&t=502s) lo he podido solucionar: Ha sido añadir al código fuente unos casting de ints.
 
 <p align="center">
-<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ia/labelimage.png" width="40%" height="40%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ia/labelimage.png">
 </p>
 
 Guardé los datos como phdetect2.zip en **Google Drive** (que no acepta directamente subir un .zip y tuve que usar algún truquito)  y gracias a seguir los pasos del tutorial2 en la parte de entrenarlo pude crear mi primera versión.
@@ -48,8 +48,8 @@ Guardé los datos como phdetect2.zip en **Google Drive** (que no acepta directam
 En la carpeta de [IA](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/ia) puedes ver que hay un [custom_model_litev1.zip](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/ia/custom_model_litev1.zip) que es el **.zip resultante después del entrenamiento** y testing y un [jupiternotebookv1](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/ia/TrainModel1.ipynb) que contiene toda la información que he necesitado para entrenar la primera versión de mi IA realizada a través de [google collab](https://colab.research.google.com/) usando mi cuenta de **jlopezaugusto**. Tiene pocos datos, en torno a 73 imágenes y tardó en torno menos de una hora en entrenarse. 
 
 <p align="center">
-<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ia/iav1results.png" width="40%" height="40%">
-<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ia/iav2results.png" width="40%" height="40%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ia/iav1results.png">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ia/iav2results.png">
 </p>
  
 
