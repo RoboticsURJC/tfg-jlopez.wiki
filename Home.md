@@ -761,6 +761,18 @@ Ya he conseguido que funcione la primera versión del nodo de la cámara con el 
 
 También he conseguido que el topic del gps se conecte a la interfaz web y muestre en tiempo real donde se encuentra. En un futuro me gustaría fijar a cada punto que muestra, una breve descripción del tamaño del bache y su localización.  Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2) en el apartado de gps. 
 
+## 23 de Agosto 
+
+He conseguido sincronizar los motores y la cámara creando un topic que publica una string con yes o no desde el nodo cámara y los motores se suscriben a ese string para ver su estado y se mueven en linea reacta si no hay bache y si lo detecta paran de moverse. 
+
+También he estado investigando y la única solución que he encontrado para que no haya tanta latencia entre que pongo el bache y hasta que lo detecta, es usar [Google Coral AI Accelerator](https://coral.ai/products/accelerator/), que es usado para este tipo de problemas. Lo voy a pedir para que me llegue lo más pronto posible; el coste es de 75€ con gastos de envio incluido.
+
+He estado investigando y estoy poniendo en práctica un filtro de imagen, usando técnicas de OPencv y refrescando conocimientos de la carrera, cuando se detecta el bache y se devuelvan los puntos para poder calcular su posterior área.
+
+DOCUMENTAR TODO ESTO EN EL APARTADO DE EVOLUCIÓN DEL PROYECTO E INCLUIR VIDEO DE LA SINCRONIZACIÓN E IMÁGENES 
+
+
+DOCUMENTAR TODO ESTO EN EVOLUCIÓN DEL PROYECTO 
   
 </details>
 
