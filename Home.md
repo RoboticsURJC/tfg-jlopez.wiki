@@ -769,6 +769,8 @@ También he estado investigando y la única solución que he encontrado para que
 
 He estado investigando y estoy poniendo en práctica un filtro de imagen, usando técnicas de OPencv y refrescando conocimientos de la carrera, cuando se detecta el bache y se devuelvan los puntos para poder calcular su posterior área.
 
+https://www.youtube.com/watch?v=Fchzk1lDt7Q
+
 DOCUMENTAR TODO ESTO EN EL APARTADO DE EVOLUCIÓN DEL PROYECTO E INCLUIR VIDEO DE LA SINCRONIZACIÓN E IMÁGENES 
 
   
