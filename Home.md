@@ -832,12 +832,27 @@ Las imágenes tienen que poder verse bien en tamaño DIN A4.
 # [REGLAMENTO TFG](https://github.com/RoboticsURJC/tfg-jlopez/wiki/REGLAMENTO-TFG) 
 
 # TAREAS POR HACER
-- Empezar a hacerlo en ROS2 
-- Probar que funcione en Gazebo (no se si en el ordenador o en la Raspberry)
-- Conseguir tracking con Google Maps API
-- Probar Wii-mode
-- Dejar más bonita la interfaz web
-- HACER IA
-- Acabar Pin-Hole: "Recorrer píxeles de derecha a izquierda y de arriba a abajo de 3 en 3 para agilizar cómputo y sacar interpolación"
-- Hacer experimentos/pruebas 
-- Escribir memoria (probar el snippet de Julio para las imágenes)
+- Filtro de color para detectar bache 
+- Integrar modelo pin hole para calcular área/volumen
+- Aprender a incluir en la interfaz web un símbolo por cada bache calculado
+- Incluir en cada símbolo el área dle bache
+- Incluir en cada símbolo una foto del bache
+- Ampliar el dataset de baches 
+- Reentrenar el modelo en otra cuenta de Google 
+- Aprender a usar Google Coral
+- Integrar Google Coral con el nuevo modelo y que funcione fluido
+- Explorar foxglove como solución a la interfaz web para hacerla más intuitiva
+
+NAVEGACIÓN
+-> Teleoperado
+- Crear botonera web o usar un dispositivo hardware para ello (joystick)
+
+-> Autónomo
+- Crear un entorno ficticio simulando la carretera en la vida real (con cartulinas---)
+- Usando la visión crear un software que le permita localizarse
+
+- FInalmente probar todo junto y que funcione correctamente 
+- Ir redactando la memoria a entregar
+
+SIMULACIÓN 
+- Paralelamente, integrar algún programa en simulación
