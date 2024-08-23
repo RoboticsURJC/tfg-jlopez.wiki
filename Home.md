@@ -844,6 +844,7 @@ Las imágenes tienen que poder verse bien en tamaño DIN A4.
 - Explorar foxglove como solución a la interfaz web para hacerla más intuitiva
 
 NAVEGACIÓN
+
 -> Teleoperado
 - Crear botonera web o usar un dispositivo hardware para ello (joystick)
 
