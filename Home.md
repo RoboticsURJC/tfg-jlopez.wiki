@@ -851,7 +851,7 @@ NAVEGACIÓN
 - Crear un entorno ficticio simulando la carretera en la vida real (con cartulinas---)
 - Usando la visión crear un software que le permita localizarse
 
-- FInalmente probar todo junto y que funcione correctamente 
+- Finalmente probar todo junto y que funcione correctamente 
 - Ir redactando la memoria a entregar
 
 SIMULACIÓN 
