@@ -771,8 +771,6 @@ He estado investigando y estoy poniendo en práctica un filtro de imagen, usando
 
 DOCUMENTAR TODO ESTO EN EL APARTADO DE EVOLUCIÓN DEL PROYECTO E INCLUIR VIDEO DE LA SINCRONIZACIÓN E IMÁGENES 
 
-
-DOCUMENTAR TODO ESTO EN EVOLUCIÓN DEL PROYECTO 
   
 </details>
 
