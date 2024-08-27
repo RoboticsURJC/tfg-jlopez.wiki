@@ -235,11 +235,106 @@ A continuación puedes ver un video en funcionamiento:
     <img src="https://img.youtube.com/vi/VR0U9-bKbSM/mqdefault.jpg" alt="">
 </a> 
 
-También he estado investigando y la única solución que he encontrado para que no haya tanta latencia entre que pongo el bache y hasta que lo detecta, es usar [Google Coral AI Accelerator](https://coral.ai/products/accelerator/), que es usado para este tipo de problemas. Lo voy a pedir para que me llegue lo más pronto posible; el coste es de 75€ con gastos de envio incluido.
+Mientras espero mi Google AI Accelerator, estoy haciendo las primeras versiones del filtro de imagen para poder obtener los puntos de las coordenadas del bache. Estoy siguiendo [este tutorial](https://www.youtube.com/watch?v=Fchzk1lDt7Q) para conseguir el filtro correcto y se aplica solo si se detecta bache. Los pasos que estoy siguiendo son los siguientes:
 
-He estado investigando y estoy poniendo en práctica un filtro de imagen, usando técnicas de OpenCV y refrescando conocimientos de la carrera, cuando se detecta el bache y se devuelvan los puntos para poder calcular su posterior área.
+### v1 del filtro de imagen
 
-Estoy siguiendo [este tutorial](https://www.youtube.com/watch?v=Fchzk1lDt7Q) para conseguir el filtro correcto.
+1º: Suavizar la imagen y reducir el ruido antes de procesarla
+
+```python
+ img_blur = cv2.GaussianBlur(image,(7,7),1)
+```
+2º: Convertir la imagen a escala de grises para poder facilitar la obtención de bordes y contornos.
+
+```python
+img_gray = cv2.cvtColor(img_blur, cv2.COLOR_BGR2GRAY)
+```
+ 
+3º: Obtener las dimensiones de la imagen en escala de grises
+
+```python
+height, width = img_gray.shape
+```
+
+4º: Para poder evitar procesamientos innecesarios, he decidido excluir de la detección los 100 píxeles de la parte superior y los 100 píxeles de la parte inferior debido a las condiciones físicas de la cámara (está torcida mirando hacia el suelo con un ángulo en específico). Para poder conseguirlo he creado una máscara de valores blancos (255):
+
+```python
+min_distance_from_top_bottom = 100 
+mask = np.zeros_like(img_gray)
+mask[min_distance_from_top_bottom:height - min_distance_from_top_bottom, 0:width] = 255
+```
+
+5º: Hay que aplicar el filtro Canny
+ Es importante recordar que estoy trabajando por ssh y que los deslizadores no funcionan por lo que los valores del filtro Canny, han tenido que ser escogidos a mano y siendo muy dificultoso este proceso. 
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/canny1.png">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/canny2.png">
+</p>
+
+Tras varias horas intentando fijarlo, he elegido los siguientes valores: 
+
+```python
+img_canny = cv2.Canny(img_gray, 80, 180)
+```
+
+6º: Se aplica una máscara and  y poder asegurar que solo los bordes dentro de la zona de interés (definida por la máscara) se mantengan.
+
+```python
+img_canny_masked = cv2.bitwise_and(img_canny, mask)
+```
+
+7º: Se aplica una dilatación para expandir los bordes, lo que puede ayudar a cerrar pequeñas brechas en los bordes detectados.
+
+```python
+kernel = np.ones((5,5))
+img_dilated = cv2.dilate(img_canny_masked, kernel, iterations=1)
+```
+
+8º: Detectar y dibujar los contornos encontrados en la imagen dilatada.
+
+```python
+def get_contours(self, img, img_contour):
+
+    # Esta función devuelve una lista de contornos y una jerarquía que describe las relaciones entre ellos.
+    contours, hierarchy = cv2.findContours(img, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+
+
+    # Itera sobre cada contorno encontrado.
+    for cnt in contours:
+
+        # Calcula el área del contorno actual.
+        area = cv2.contourArea(cnt)
+
+        
+        # Si el área del contorno es mayor a 1500 píxeles, entonces procede a procesarlo.
+        if area > 1500:  # Ignorar pequeños contornos para reducir ruido
+
+
+            # Dibuja todos los contornos
+            cv2.drawContours(img_contour, cnt, -1, (255,0,255), 5)
+
+            # Calcula la longitud del perímetro del contorno cerrado
+            peri = cv2.arcLength(cnt, True)
+
+            # Este método intenta simplificar el contorno manteniendo su forma general.
+            approx = cv2.approxPolyDP(cnt, 0.02 * peri, True)
+
+            # Imprime el número de vértices de la forma aproximada.
+            print(len(approx))
+
+            # Imprime las coordenadas de los vértices de la forma aproximada.
+            print(approx)
+```
+
+9º Finalmente se devuelve la imagen que contiene los contornos dibujados para poder comprobar donde caen dichos puntos.
+
+
+TIP: Si para depurar se quiere mostrar una imagen con el filtro Canny o Dilatada, será necesaria convertirla a BGR antes de mostrala para no tener problema de los **canales**
+
+```python
+newframe = cv2.cvtColor(newframe, cv2.COLOR_GRAY2BGR)
+```
 
 ## 26 de Agosto 
 
@@ -339,11 +434,21 @@ Resultado final:
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/gps/gpswi.png">
 </p>
 
-# Paquetes que estoy usando para el proyecto: 
+# Paquetes que estoy usando para el proyecto y nodos creados: 
 
 - **pibotj_r2c** para el **robot simulado**
 
 - **pibotj_rr** para el **robot real**
+
+En **pibotj_rr** he ido creando una serie de nodos con sus respectivos publicadores y suscriptores: 
+
+- **\pothole_detection_node** -> contiene información de la cámara y de la IA entrenada
+
+  * topic_cameratf_image: publica mensajes de tipo Image para poder visualizar la cámara con la IA entrenada y el filtro de imagen. **Usar: rqt_image_view para verlo**
+
+  * topic_tf_detected: publica mensajes de tipo String que muestran si se ha detectado los baches o no usando un mensaje de "Yes" o "No"
+
+- **\motors_controller_node** -> contiene el funcionamiento de los motores. **Se suscribe al topic \topic_tf_detected y mueve los motores en función si detecta bache o no**
 
 # Aplicaciones Low-Cost + ROS2 
 
