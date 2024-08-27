@@ -268,7 +268,7 @@ mask[min_distance_from_top_bottom:height - min_distance_from_top_bottom, 0:width
  Es importante recordar que estoy trabajando por ssh y que los deslizadores no funcionan por lo que los valores del filtro Canny, han tenido que ser escogidos a mano y siendo muy dificultoso este proceso. 
 
 <p align="center">
-<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/canny1.png">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/canny1_1.png">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/canny2.png">
 </p>
 
