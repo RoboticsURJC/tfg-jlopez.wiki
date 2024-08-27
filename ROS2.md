@@ -336,6 +336,14 @@ TIP: Si para depurar se quiere mostrar una imagen con el filtro Canny o Dilatada
 newframe = cv2.cvtColor(newframe, cv2.COLOR_GRAY2BGR)
 ```
 
+Resultados de la primera versión: 
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/imgv1coords.png">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/imgv1coords2.png">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2/imgv1coords3.png">
+</p>
+
 ## 26 de Agosto 
 
 He estado todo el día con el filtro de imagen para conseguir las coordenadas de la imagen y ya que estoy conectada por ssh no puedo usar los **deslizadores** para poder probar todos los posibles valores de umbrales para **Canny**, lo he estado haciendo a ojo. Conectando un monitor tampoco me funcionaba, así que tuve que seguir con la táctica de probar a ojo. 
