@@ -224,6 +224,26 @@ Vista desde el mundo real
 
 Se puede ver que va muy lento y necesito mejorar esa reactividad.
 
+Entre los días 23/08-26/08 he podido hacer los siguientes avances: 
+
+He conseguido sincronizar los motores y la cámara creando un topic que publica una string con **yes** o **no** desde el nodo cámara y los motores se suscriben a ese string para ver su estado y se mueven en linea reacta si no hay bache y si lo detecta paran de moverse. 
+
+A continuación puedes ver un video en funcionamiento: 
+
+
+<a href="https://www.youtube.com/watch?v=VR0U9-bKbSM">
+    <img src="https://img.youtube.com/vi/VR0U9-bKbSM/mqdefault.jpg" alt="">
+</a> 
+
+También he estado investigando y la única solución que he encontrado para que no haya tanta latencia entre que pongo el bache y hasta que lo detecta, es usar [Google Coral AI Accelerator](https://coral.ai/products/accelerator/), que es usado para este tipo de problemas. Lo voy a pedir para que me llegue lo más pronto posible; el coste es de 75€ con gastos de envio incluido.
+
+He estado investigando y estoy poniendo en práctica un filtro de imagen, usando técnicas de OpenCV y refrescando conocimientos de la carrera, cuando se detecta el bache y se devuelvan los puntos para poder calcular su posterior área.
+
+Estoy siguiendo [este tutorial](https://www.youtube.com/watch?v=Fchzk1lDt7Q) para conseguir el filtro correcto.
+
+## 26 de Agosto 
+
+He estado todo el día con el filtro de imagen para conseguir las coordenadas de la imagen y ya que estoy conectada por ssh no puedo usar los **deslizadores** para poder probar todos los posibles valores de umbrales para **Canny**, lo he estado haciendo a ojo. Conectando un monitor tampoco me funcionaba, así que tuve que seguir con la táctica de probar a ojo. 
 
 ## Servo motores
 
