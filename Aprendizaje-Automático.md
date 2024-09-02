@@ -88,5 +88,12 @@ Se puede ver que va muy lento y necesito mejorar esa reactividad.
 ## V2 de la IA: Google Coral USB Accelerator
 
 
+Convierte un modelo tflite en edgetpu: https://colab.research.google.com/github/google-coral/tutorials/blob/master/compile_for_edgetpu.ipynb#scrollTo=joxrIB0I3cdi (incluir foto)
+
+Encuentra como convertir de yolov8 a edgetpu: https://github.com/tensorflow/tensorflow/issues/62371 (incluir snippets de código)
+
+Aconseja reducir el tamaño de las imágenes para que pueda rabajar el usb y hacer inferencias: https://github.com/google-coral/edgetpu/issues/70
+
+
 Video de la prueba del yolov8 best.pb y su nivel de funcionalidad
 https://www.youtube.com/watch?v=LnLY3oLBhOE
