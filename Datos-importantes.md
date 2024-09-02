@@ -91,5 +91,15 @@ sudo lshw | less
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/caracter%C3%ADsticas_ordenador2.png" width="50%" height="50%">
 </p>
 
+## Dato 7: Error al loguearse en ssh
 
+Si no carga ssh, es necessario eliminar la llave: 
 
+Ejecuta: 
+
+```bash
+
+ssh-keygen -f "/home/<your-username>/.ssh/Known_hosts" -R <IP>
+
+```
+Debería después de esto, dejarte loguear
