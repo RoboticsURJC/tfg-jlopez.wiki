@@ -807,7 +807,7 @@ Otro problema que tuve es que al intentar habilitar la cámara modificando
 
 ```bash
 /boot/firmware/config.txt
-``
+```
 
 a mano (desde mi ordenador en local) pues se quedó corrupto el sistema de ficheros y me tocó reinstalar de nuevo el sistema operativo. 
 
@@ -817,8 +817,9 @@ Otro de los problemas que ocurría era que aparecía el siguiente error:
 <img src="" width="40%" height="60%">
 </p>
 
+La única forma que conseguí solucionarlo fue cambiar la ssd a otra placa y volver a ponerlo a la anterior. Posteriormente me di cuenta que era por culpa de tener conectado el gps en el puerto serie. (este error lo resolveré más adelante)
 
-La única forma que conseguí solucionarlo fue cambiar la ssd a otra placa y volver a ponerlo a la anterior. Posteriormente me di cuenta que era por culpa de tener conectado el gps en el puerto serie.
+Todo está documentado [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-FOXY)
 
 </details>
 
@@ -829,6 +830,9 @@ La única forma que conseguí solucionarlo fue cambiar la ssd a otra placa y vol
 
 <summary>¡Despliégame!</summary>
 
+## 1-2 de Septiembre
+
+He terminado de solucionar el problema de la cámara que se encuentra perfectamente funcionando usando un modelo más complejo de yolov8 que detecta baches que ha sido adaptado para que funcione para usar edge_tpu con el USB Google Coral Accelerator. Todo está documentado [aquí]()
 
 <br></br>
 
