@@ -776,10 +776,33 @@ Estoy siguiendo [este tutorial](https://www.youtube.com/watch?v=Fchzk1lDt7Q) par
 
 He estado todo el día con el filtro de imagen para conseguir las coordenadas de la imagen y ya que estoy conectada por ssh no puedo usar los **deslizadores** para poder probar todos los posibles valores de umbrales para **Canny**, lo he estado haciendo a ojo. Conectando un monitor tampoco me funcionaba, así que tuve que seguir con la táctica de probar a ojo. 
 
-## 27 de Agosto  
+## 27-31 de Agosto  
 
 Finalmente he podido descubrir un método que permite a partir de coordenadas, poder calcular el área que conlleva: Es el "shoelace method". 
 Puedes encontrar más información [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Calcular-%C3%A1rea). 
+
+También recibí el Google USB Coral Accelerator, que para mi sorpresa (justo eso no lo miré) solo trabaja con Python entre las versiones 3.6 y 3.9, siendo el python instalado en mi Raspberry pi con Ubuntu 22.04 de 3.10. [Aquí](https://coral.ai/docs/accelerator/get-started/#2-install-the-pycoral-library) podrás ver de lo que te hablo. 
+
+He intentado usar entornos virtuales con pyenv pero me fue imposible conseguir que funcionara. También intentar desinstalar python 3.10 para usar 3.9, la terminé liando con los enlaces simbólicos y con otras dependencias de otros paquetes: python3-apt, pkg_apt not found.... Tras darle muchas vueltas e investigar mucho también, finalmente gracias a [esta respuesta de un foro](https://robotics.stackexchange.com/questions/104413/can-an-ros2-node-run-in-a-venv-and-use-a-different-python-than-that-used-by-the) en concreto la última respuesta, me animó a intentar parsarme a Ubuntu 20.04 para probar si Google Coral merecia la pena ya que en mi caso la raspberry está destinada exclusivamente a esta aplicación. También ayudó que fuese compatible ros2 en ese dispositivo (aunque tendría que usar foxy en vez de humble). 
+
+Tras instalar Ubuntu 20.04 Server en mi Raspberry pi, tuve bastantes problemas sobre todo para la conexión por internet, no conseguía conectarlo por ssh. Finalmente para ver los posibles errores que podrían ocurrir, enchufé un HDMI y a través de una terminal me dejó loguearme. 
+
+
+
+Gracias al fichero: 
+
+```bash
+cat /ect/netplan/50-cloud-init.yaml
+```
+Pude modificarlo y poder introducir la contraseña correcta. A partir de ahí pude conectarme correctamente. 
+
+Puedes ver a continuación una imagen que lo demuestra: 
+<p align="center">
+<img src="" width="40%" height="60%">
+</p>
+
+
+
 
 </details>
 
@@ -822,8 +845,7 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
         - [Calcular área a partir de coordenadas](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Calcular-%C3%A1rea)
     - [HRI](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HRI)
     - [Módulo GPS](https://github.com/RoboticsURJC/tfg-jlopez/wiki/M%C3%B3dulo-GPS#c%C3%B3digo-y-librer%C3%ADas-usadas)
-    - [ROS2 HUMBLE](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-HUMBLE)
-    - [ROS2 FOXY](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-FOXY)
+    - [ROS2](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
     - [Aprendizaje automático](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Aprendizaje-Autom%C3%A1tico)
 
 4. [VNC](https://github.com/RoboticsURJC/tfg-jlopez/wiki/VNC)
