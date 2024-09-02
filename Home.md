@@ -778,15 +778,18 @@ He estado todo el día con el filtro de imagen para conseguir las coordenadas de
 
 ## 27 de Agosto  
 
+Finalmente he podido descubrir un método que permite a partir de coordenadas, poder calcular el área que conlleva: Es el "shoelace method". 
+Puedes encontrar más información [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Calcular-%C3%A1rea). 
 
 </details>
 
 
-## Julio 2024
+## Septiembre 2024
 
 <details>
 
 <summary>¡Despliégame!</summary>
+
 
 <br></br>
 
@@ -816,6 +819,7 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
       * [Pruebas](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Modelo-Pin-Hole#pruebas)
         - [Hipótesis Suelo](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Hip%C3%B3tesis-suelo)
         - [Usando profundidad](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Usando-profundidad)
+        - [Calcular área a partir de coordenadas](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Calcular-%C3%A1rea)
     - [HRI](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HRI)
     - [Módulo GPS](https://github.com/RoboticsURJC/tfg-jlopez/wiki/M%C3%B3dulo-GPS#c%C3%B3digo-y-librer%C3%ADas-usadas)
     - [ROS2](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
