@@ -803,6 +803,22 @@ Puedes ver a continuación una imagen que lo demuestra:
 
 
 
+Otro problema que tuve es que al intentar habilitar la cámara modificando
+
+```bash
+/boot/firmware/config.txt
+``
+
+a mano (desde mi ordenador en local) pues se quedó corrupto el sistema de ficheros y me tocó reinstalar de nuevo el sistema operativo. 
+
+Otro de los problemas que ocurría era que aparecía el siguiente error: 
+
+<p align="center">
+<img src="" width="40%" height="60%">
+</p>
+
+
+La única forma que conseguí solucionarlo fue cambiar la ssd a otra placa y volver a ponerlo a la anterior. Posteriormente me di cuenta que era por culpa de tener conectado el gps en el puerto serie.
 
 </details>
 
