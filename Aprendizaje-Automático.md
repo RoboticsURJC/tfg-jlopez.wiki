@@ -92,8 +92,9 @@ Convierte un modelo tflite en edgetpu: https://colab.research.google.com/github/
 
 Encuentra como convertir de yolov8 a edgetpu: https://github.com/tensorflow/tensorflow/issues/62371 (incluir snippets de código)
 
-Aconseja reducir el tamaño de las imágenes para que pueda rabajar el usb y hacer inferencias: https://github.com/google-coral/edgetpu/issues/70
+Aconseja reducir el tamaño de las imágenes para que pueda trabajar el usb y hacer inferencias: https://github.com/google-coral/edgetpu/issues/70
 
+codigo para reducir elel tamaño de las imagenes del modelo (bestv2) y exportarlo como edgetpu (vesión que FUNCIONA): https://colab.research.google.com/drive/1XU2ONX5Mq2zNWlZu3hmNIylqbto5hGfm?authuser=3#scrollTo=kTv6s55PMaGZ (incluir imagen del código). Snippet de código que ayudó a reducir el tamaño: https://github.com/google-coral/edgetpu/issues/773
 
 Video de la prueba del yolov8 best.pb y su nivel de funcionalidad
 https://www.youtube.com/watch?v=LnLY3oLBhOE
