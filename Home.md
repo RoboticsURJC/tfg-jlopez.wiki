@@ -832,7 +832,7 @@ Todo está documentado [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/R
 
 ## 1-2 de Septiembre
 
-He terminado de solucionar el problema de la cámara que se encuentra perfectamente funcionando usando un modelo más complejo de yolov8 que detecta baches que ha sido adaptado para que funcione para usar edge_tpu con el USB Google Coral Accelerator. Todo está documentado [aquí]()
+He terminado de solucionar el problema de la cámara que se encuentra perfectamente funcionando usando un modelo más complejo de yolov8 que detecta baches que ha sido adaptado para que funcione para usar edge_tpu con el USB Google Coral Accelerator. Todo está documentado [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Aprendizaje-Autom%C3%A1tico#v2-de-la-ia-google-coral-usb-accelerator)
 
 <br></br>
 
