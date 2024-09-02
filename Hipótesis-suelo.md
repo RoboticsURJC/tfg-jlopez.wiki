@@ -13,3 +13,12 @@ Debido a esto, podremos obtener la distancia a la que nos encontramos de la cám
 
 Imagen realizada usando [Canva](https://www.canva.com/) e información obtenida del [paper](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/2019-electronics-PiBotVision.pdf).
 
+
+
+Tengo que documentar la info que me falta por añadir: 
+
+algunas fuentes que quiero revisar:  
+
+https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2024
+
+https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2024
