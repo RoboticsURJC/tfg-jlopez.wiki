@@ -88,3 +88,5 @@ Se puede ver que va muy lento y necesito mejorar esa reactividad.
 ## V2 de la IA: Google Coral USB Accelerator
 
 
+Video de la prueba del yolov8 best.pb y su nivel de funcionalidad
+https://www.youtube.com/watch?v=LnLY3oLBhOE
