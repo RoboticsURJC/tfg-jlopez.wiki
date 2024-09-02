@@ -85,6 +85,6 @@ Vista desde el mundo real
 
 Se puede ver que va muy lento y necesito mejorar esa reactividad.
 
-
+## V2 de la IA: Google Coral USB Accelerator
 
 
