@@ -92,6 +92,10 @@ Google coral documentación: https://coral.ai/docs/accelerator/get-started
 
 Video que he seguido para entrenar mi modelo yolov8 :https://www.youtube.com/watch?v=bAlObHUIErM
 
+Google colab que he usado para entrenar el modelo yolov8: https://colab.research.google.com/drive/1B6qZUSVeM3DIoUfziC3Ql-rpoSzo5VbK?authuser=3#scrollTo=dClDXNUlHDxV (incluir imágenes  o snippets de código)
+
+De cara a fututro añadir latencias y demás
+
 Convierte un modelo tflite en edgetpu: https://colab.research.google.com/github/google-coral/tutorials/blob/master/compile_for_edgetpu.ipynb#scrollTo=joxrIB0I3cdi (incluir foto)
 
 Encuentra como convertir de yolov8 a edgetpu: https://github.com/tensorflow/tensorflow/issues/62371 (incluir snippets de código)
@@ -99,6 +103,9 @@ Encuentra como convertir de yolov8 a edgetpu: https://github.com/tensorflow/tens
 Aconseja reducir el tamaño de las imágenes para que pueda trabajar el usb y hacer inferencias: https://github.com/google-coral/edgetpu/issues/70
 
 codigo para reducir elel tamaño de las imagenes del modelo (bestv2) y exportarlo como edgetpu (vesión que FUNCIONA): https://colab.research.google.com/drive/1XU2ONX5Mq2zNWlZu3hmNIylqbto5hGfm?authuser=3#scrollTo=kTv6s55PMaGZ (incluir imagen del código). Snippet de código que ayudó a reducir el tamaño: https://github.com/google-coral/edgetpu/issues/773
+
+
+COntar el cambio de versión que tuve que hacer tflite-runtime (desistalar tensorflow,mirarlo con pip show). 
 
 Video de la prueba del yolov8 best.pb y su nivel de funcionalidad
 https://www.youtube.com/watch?v=LnLY3oLBhOE
