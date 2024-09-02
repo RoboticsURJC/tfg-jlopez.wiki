@@ -18,7 +18,8 @@ Dentro de cada desplegable podrás encontrar toda la información al respecto.
 6. [Abril 2024](#abril-2024)
 7. [Junio 2024](#junio-2024)
 8. [Julio 2024](#julio-2024)
-8. [Agosto 2024](#agosto-2024)
+9. [Agosto 2024](#agosto-2024)
+9. [Septiembre 2024](#septiembre-2024)
 
 ## Septiembre 2023
 
@@ -780,6 +781,17 @@ He estado todo el día con el filtro de imagen para conseguir las coordenadas de
 
 </details>
 
+
+## Julio 2024
+
+<details>
+
+<summary>¡Despliégame!</summary>
+
+<br></br>
+
+
+</details>
 
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
