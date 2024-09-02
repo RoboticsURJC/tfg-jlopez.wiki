@@ -15,7 +15,10 @@ Fixing boot error: https://wiki.ubuntu.com/EoanErmine/ReleaseNotes#Raspberry_Pi
 sudo apt-get update
 sudo apt-get install rpi.gpio-common python3-pigpio python3-gpiozero python3-rpi.gpio
 
+Fuente de información: https://cms.gutow.uwosh.edu/Gutow/useful-chemistry-links/software-tools-and-coding/computer-and-coding-how-tos/allowing-access-to-gpio-i2c-and-spi-on-pi-under-ubuntu-20.04
+
 Añadir video del funcionamiento
+
 
 ## Camara
 
