@@ -14,8 +14,74 @@ En este caso **no existe** **raspi-config**
 
 ## Camara
 
-Tuve varios problemas para poder hacer funcionar la cámara, entre ellos tuve que descargar los siguientes paquetes: 
+Tuve varios problemas para poder hacer funcionar la cámara, a destacar el siguiente :
 
+```bash
+(python3:1885): GStreamer-CRITICAL **: 13:41:06.296: 
+Trying to dispose element pipeline0, but it is in PAUSED instead of the NULL state.
+You need to explicitly set elements to the NULL state before
+dropping the final reference, to allow them to clean up.
+This problem may also be caused by a refcounting bug in the
+application or some element.
+
+[ WARN:0] global ../modules/videoio/src/cap_gstreamer.cpp (888) open OpenCV | GStreamer warning: unable to start pipeline
+
+(python3:1885): GStreamer-CRITICAL **: 13:41:06.297: 
+Trying to dispose element videoconvert0, but it is in PLAYING instead of the NULL state.
+You need to explicitly set elements to the NULL state before
+dropping the final reference, to allow them to clean up.
+This problem may also be caused by a refcounting bug in the
+application or some element.
+
+[ WARN:0] global ../modules/videoio/src/cap_gstreamer.cpp (480) isPipelinePlaying OpenCV | GStreamer warning: GStreamer: pipeline have not been created
+
+(python3:1885): GStreamer-CRITICAL **: 13:41:06.298: 
+Trying to dispose element appsink0, but it is in READY instead of the NULL state.
+You need to explicitly set elements to the NULL state before
+dropping the final reference, to allow them to clean up.
+This problem may also be caused by a refcounting bug in the
+application or some element.
+
+[ WARN:0] global ../modules/videoio/src/cap_v4l.cpp (887) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+
+(python3:1885): GStreamer-CRITICAL **: 13:41:06.312: gst_element_post_message: assertion 'GST_IS_ELEMENT (element)' failed
+[ERROR] [1725104466.393802219] [publisher_node]: Failed to open camera device 0
+Traceback (most recent call last):
+  File "/home/juloau/robot_ws/install/pibotj_rr/lib/pibotj_rr/publisher_node", line 11, in <module>
+    load_entry_point('pibotj-rr==0.0.0', 'console_scripts', 'publisher_node')()
+  File "/home/juloau/robot_ws/install/pibotj_rr/lib/python3.8/site-packages/pibotj_rr/cameraPublisher.py", line 46, in main
+    rclpy.spin(publisherObject)
+  File "/opt/ros/foxy/lib/python3.8/site-packages/rclpy/__init__.py", line 187, in spin
+    executor = get_global_executor() if executor is None else executor
+  File "/opt/ros/foxy/lib/python3.8/site-packages/rclpy/__init__.py", line 84, in get_global_executor
+    __executor = SingleThreadedExecutor()
+  File "/opt/ros/foxy/lib/python3.8/site-packages/rclpy/executors.py", line 707, in __init__
+    super().__init__(context=context)
+  File "/opt/ros/foxy/lib/python3.8/site-packages/rclpy/executors.py", line 168, in __init__
+    self._guard = GuardCondition(
+  File "/opt/ros/foxy/lib/python3.8/site-packages/rclpy/guard_condition.py", line 25, in __init__
+    self.__handle = Handle(_rclpy.rclpy_create_guard_condition(capsule))
+_rclpy.RCLError: Failed to create guard_condition: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at /tmp/binarydeb/ros-foxy-rcl-1.1.14/src/rcl/guard_condition.c:67
+Exception ignored in: <function Executor.__del__ at 0xffff87b201f0>
+Traceback (most recent call last):
+  File "/opt/ros/foxy/lib/python3.8/site-packages/rclpy/executors.py", line 239, in __del__
+    if self._sigint_gc is not None:
+AttributeError: 'SingleThreadedExecutor' object has no attribute '_sigint_gc'
+
+```
+
+La solución es descargar los siguientes paquetes: 
+
+```bash
+sudo apt-get install gstreamer1.0-tools gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-plugins-ugly
+
+```
+
+También, para habilitar la cámara, es necesario incluir en **/boot/firmware/config.txt** la siguiente línea: 
+
+```bash
+start_x=1
+``` 
 
 De nuevo, para demostrar que la cámara funciona tienes que usar el comando: 
 
