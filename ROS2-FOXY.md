@@ -46,10 +46,6 @@ NECESITO GRABAR EL VIDEO/GIF E INCLUIRLO
 
 Para saber cómo se ha llevado a cabo el conseguir la versión v2 de la IA, [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Aprendizaje-Autom%C3%A1tico#v2-de-la-ia-google-coral-usb-accelerator) puedes encontrar toda la información.
 
-## GPS
-GPS config: https://www.raspberrypi.com/documentation/computers/configuration.html
-
-Fixing boot error: https://wiki.ubuntu.com/EoanErmine/ReleaseNotes#Raspberry_Pi
 
 ## Pines GPIO (motores)
 
@@ -58,10 +54,12 @@ sudo apt-get install rpi.gpio-common python3-pigpio python3-gpiozero python3-rpi
 
 Fuente de información: https://cms.gutow.uwosh.edu/Gutow/useful-chemistry-links/software-tools-and-coding/computer-and-coding-how-tos/allowing-access-to-gpio-i2c-and-spi-on-pi-under-ubuntu-20.04
 
-Añadir video del funcionamiento
+## GPS
+GPS config: https://www.raspberrypi.com/documentation/computers/configuration.html
+
+Fixing boot error: https://wiki.ubuntu.com/EoanErmine/ReleaseNotes#Raspberry_Pi
 
 
-## Camara
+TODAVÍA EN PROCESO DE CONFIGURACIÓN
 
-Añadir los ejemplos del funcionamiento y referenciar correctamente al apartado de APRENDIZAJE AUTOMÁTICO
 
