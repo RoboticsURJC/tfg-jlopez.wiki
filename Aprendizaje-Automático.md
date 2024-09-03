@@ -97,7 +97,7 @@ Gracias a Ubuntu 20.04 pude instalar de fuente pycoral:
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/pycoralinstalled.png">
 </p>
 
-Tras intentar ver que mi modelo que tenía entrenado (v1) no era compatible con EdgeTPU y todas las operacioens se harían en CPU, tuve que encontrar otra solución. 
+Tras intentar ver que mi modelo que tenía entrenado (v1: best_full_edgetpu_quant_edge.tflite) no era compatible con EdgeTPU y todas las operacioens se harían en CPU, tuve que encontrar otra solución. 
 
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/detect_nw_edgetpu.png">
@@ -133,9 +133,11 @@ Para poder convertirlo, tuve que convertirlo a edgeTPU.
 Cuando lo intentaba probar sobre el nodo que tenía hecho, tuve que hacer a nivel de código unas ligeras modificaciones: 
 
 
+
 Cuando lo ejecutaba se moría el programa. 
 
 Leyendo en varios foros, me di cuenta que pycoral y tflite-runtime según las versiones que tenían instaladas no eran compatibles, por lo que tuve que cambiar las versiones, sobre todo la de tflite-runtime. 
+
 
 Incluir snippett de pip show 
 
@@ -155,11 +157,11 @@ yolo export model=yolov8n.pt format=edgetpu imgsz=192,192
 
 [Aquí](https://colab.research.google.com/drive/1XU2ONX5Mq2zNWlZu3hmNIylqbto5hGfm?authuser=3#scrollTo=kTv6s55PMaGZ) está el Jupyter Notebook que he usado para car la converión.
 
-Finalmente, lo volví a probar y ahora funciona perfectamente y se reduce considerablemente la latencia de detectar el bache. 
+Finalmente, lo volví a probar y ahora funciona perfectamente y se reduce considerablemente la latencia de detectar el bache. **Se llama v1: bestv2_full_edgetpu_quant_edge.tflite**
 
 A continuación, puedes ver una imagen que demuestra que funciona.
 
-https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/bestv2_working.png
+
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/bestv2_working.png">
 </p>
