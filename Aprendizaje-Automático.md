@@ -136,11 +136,11 @@ Cuando lo intentaba probar sobre el nodo que tenía hecho, tuve que hacer a nive
 
 Cuando lo ejecutaba se moría el programa. 
 
-Leyendo en varios foros, me di cuenta que pycoral y tflite-runtime según las versiones que tenían instaladas no eran compatibles, por lo que tuve que cambiar las versiones, sobre todo la de tflite-runtime. 
+Leyendo en varios foros, me di cuenta que pycoral y tflite-runtime según las versiones que tenían instaladas no eran compatibles, por lo que tuve que cambiar la version de tflite-runtime. 
 
-
-Incluir snippett de pip show 
-
+```bash
+pip3 install ftlite-runtime==2.5.0post1
+```
 
 Ahora sí que cargaba el intérpreter y demás pero aparecía el siguiente error por pantalla y moría el código. 
 
