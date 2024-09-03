@@ -819,7 +819,7 @@ Otro de los problemas que ocurría era que aparecía el siguiente error:
 
 La única forma que conseguí solucionarlo fue cambiar la ssd a otra placa y volver a ponerlo a la anterior. Posteriormente me di cuenta que era por culpa de tener conectado el gps en el puerto serie. (este error lo resolveré más adelante)
 
-Todo está documentado [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-FOXY)
+Toda la documneetacion en relación a ubuntu 20.04 está documentado [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-FOXY)
 
 </details>
 
