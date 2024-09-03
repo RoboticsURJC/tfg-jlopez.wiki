@@ -798,7 +798,7 @@ Pude modificarlo y poder introducir la contraseña correcta. A partir de ahí pu
 
 Puedes ver a continuación una imagen que lo demuestra: 
 <p align="center">
-<img src="" width="40%" height="60%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/changinginternet.jpeg" width="40%" height="40%">
 </p>
 
 
@@ -814,7 +814,7 @@ a mano (desde mi ordenador en local) pues se quedó corrupto el sistema de fiche
 Otro de los problemas que ocurría era que aparecía el siguiente error: 
 
 <p align="center">
-<img src="" width="40%" height="60%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/serialerror.jpeg" width="40%" height="40%">
 </p>
 
 La única forma que conseguí solucionarlo fue cambiar la ssd a otra placa y volver a ponerlo a la anterior. Posteriormente me di cuenta que era por culpa de tener conectado el gps en el puerto serie. (este error lo resolveré más adelante)
