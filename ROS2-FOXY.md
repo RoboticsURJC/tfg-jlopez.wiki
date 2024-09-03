@@ -32,7 +32,7 @@ Demostración de la cámara en funcionamiento:
 
 tuve problemas con los nodos existentesy tuve que crear otros (absolutamente con el mismo código), sin entneder muy bien los errores que salían. Por eso  **pothole_detection_node no existe** y ahora existen **camera_test_node** y **cameratflite_test_node** que son las que tienen las versiones 1(CPU) y 2(EdgeTPU) respectivamente de las IA entrenadas.
 
-Demostración de la v1 en funcionamiento: 
+Demostración de la v1+motores en funcionamiento: 
 
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/foxytflitev1noedgetpu%20.gif"
