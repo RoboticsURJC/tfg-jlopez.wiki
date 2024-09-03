@@ -132,6 +132,17 @@ Para poder convertirlo, tuve que convertirlo a edgeTPU.
 
 Cuando lo intentaba probar sobre el nodo que tenía hecho, tuve que hacer a nivel de código unas ligeras modificaciones: 
 
+```python3
+
+# dentro del def __init__(self):
+
+        self.interpreter = tflite.Interpreter(model_path=self.model_path, experimental_delegates=[tflite.load_delegate('/usr/lib/aarch64-linux-gnu/libedgetpu.so.1')])
+
+# dentro del def timer_callbackFunction(self):
+# convertir la imagen a int8
+        scale, zero_point = self.input_details[0]['quantization']
+        input_data = (input_data / scale + zero_point).astype(np.int8)
+```
 
 
 Cuando lo ejecutaba se moría el programa. 
