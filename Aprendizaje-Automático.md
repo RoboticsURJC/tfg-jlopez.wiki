@@ -87,27 +87,85 @@ Se puede ver que va muy lento y necesito mejorar esa reactividad.
 
 ## V2 de la IA: Google Coral USB Accelerator
 
+Tras mucho investigar y ver que el modelo entrenado era muy lento, decidí familiarizarme con [Google Coral USB Accelerator](https://es.rs-online.com/web/p/accesorios-para-kits-de-desarrollo/2017821?gb=s) (tiene un precio de 75€ pero en muchos casos supera los 120€).
 
-Google coral documentación: https://coral.ai/docs/accelerator/get-started
+[Documentación oficial](https://coral.ai/docs/accelerator/get-started)
 
-Video que he seguido para entrenar mi modelo yolov8 :https://www.youtube.com/watch?v=bAlObHUIErM
+Gracias a Ubuntu 20.04 pude instalar de fuente pycoral: 
 
-Google colab que he usado para entrenar el modelo yolov8: https://colab.research.google.com/drive/1B6qZUSVeM3DIoUfziC3Ql-rpoSzo5VbK?authuser=3#scrollTo=dClDXNUlHDxV (incluir imágenes  o snippets de código)
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/pycoralinstalled.png">
+</p>
 
-De cara a fututro añadir latencias y demás
+Tras intentar ver que mi modelo que tenía entrenado (v1) no era compatible con EdgeTPU y todas las operacioens se harían en CPU, tuve que encontrar otra solución. 
 
-Convierte un modelo tflite en edgetpu: https://colab.research.google.com/github/google-coral/tutorials/blob/master/compile_for_edgetpu.ipynb#scrollTo=joxrIB0I3cdi (incluir foto)
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/detect_nw_edgetpu.png">
+</p>
 
-Encuentra como convertir de yolov8 a edgetpu: https://github.com/tensorflow/tensorflow/issues/62371 (incluir snippets de código)
+Decidí buscar tutoriales/fuente de información que me pudiese dar más consistencia y encontré que YOLOV8 era muy buena opción. Gracias a [este tutorial](https://www.youtube.com/watch?v=bAlObHUIErM) pude crar un modelo mucho más rico en datos.
 
-Aconseja reducir el tamaño de las imágenes para que pueda trabajar el usb y hacer inferencias: https://github.com/google-coral/edgetpu/issues/70
+Este es el Jupyter Notebook donde he entrenado el modelo: https://colab.research.google.com/drive/1CzBDGUCgVxTUVDRKZx5exwDQ3mealTJS?authuser=3#scrollTo=JGR8tiSjIT93
 
-codigo para reducir elel tamaño de las imagenes del modelo (bestv2) y exportarlo como edgetpu (vesión que FUNCIONA): https://colab.research.google.com/drive/1XU2ONX5Mq2zNWlZu3hmNIylqbto5hGfm?authuser=3#scrollTo=kTv6s55PMaGZ (incluir imagen del código). Snippet de código que ayudó a reducir el tamaño: https://github.com/google-coral/edgetpu/issues/773
+DE CARA A UN FUTURO PARA LA MEMORIA, EXPLICAR PASO A PASO LO QUE HACE EL ENTRENAMIENTO
+
+A continuación puedes ver unos ejemplos que demuestran la validación del modelo entrenado: 
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/v2edgetpuvideotest.gif">
+</p>
 
 
-COntar el cambio de versión que tuve que hacer tflite-runtime (desistalar tensorflow,mirarlo con pip show). 
+<a href="https://www.youtube.com/watch?v=LnLY3oLBhOE">
+    <img src="https://img.youtube.com/vi/LnLY3oLBhOE/mqdefault.jpg" alt="">
+</a> 
 
-Video de la prueba del yolov8 best.pb y su nivel de funcionalidad
-https://www.youtube.com/watch?v=LnLY3oLBhOE
+ 
+Sin embargo, este modelo entrenado tiene formato **.pb** (en mi caso se llama best.pb). 
+
+Para poder convertirlo, tuve que convertirlo a edgeTPU. 
+
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/best2besttflite.png">
+</p>
+
+Cuando lo intentaba probar sobre el nodo que tenía hecho, tuve que hacer a nivel de código unas ligeras modificaciones: 
+
+
+Cuando lo ejecutaba se moría el programa. 
+
+Leyendo en varios foros, me di cuenta que pycoral y tflite-runtime según las versiones que tenían instaladas no eran compatibles, por lo que tuve que cambiar las versiones, sobre todo la de tflite-runtime. 
+
+Incluir snippett de pip show 
+
+
+Ahora sí que cargaba el intérpreter y demás pero aparecía el siguiente error por pantalla y moría el código. 
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/usbtferror.png">
+</p>
+
+
+Gracias a esta respuesta de [este foro](https://github.com/google-coral/edgetpu/issues/70), pude darme cuenta que las imágenes eran muy grandes y que podía ser la causa de este problema. Lo volvía a exportar usando la siguiente línea de código, la descubrí gracias a [esta issue](https://github.com/google-coral/edgetpu/issues/773): 
+
+```bash 
+yolo export model=yolov8n.pt format=edgetpu imgsz=192,192
+```
+
+[Aquí](https://colab.research.google.com/drive/1XU2ONX5Mq2zNWlZu3hmNIylqbto5hGfm?authuser=3#scrollTo=kTv6s55PMaGZ) está el Jupyter Notebook que he usado para car la converión.
+
+Finalmente, lo volví a probar y ahora funciona perfectamente y se reduce considerablemente la latencia de detectar el bache. 
+
+A continuación, puedes ver una imagen que demuestra que funciona.
+
+https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/bestv2_working.png
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/bestv2_working.png">
+</p>
+
+TENGO QUE AÑADIR IMÁGENES Y VIDEOS.
+
+
 
 
