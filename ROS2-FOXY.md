@@ -1,5 +1,12 @@
 
-Decidí instalar Ubuntu 20.04 server
+Decidí instalar Ubuntu 20.04 server ya que pycoral necesita versiones de python entre 3.6 y 3.9 y debido a que en ubuntu 22.04 por defecto se instala python 3.10 y ros2 humble usa esa versión de python (no conseguía hacerlo funcionar con entornos virtuales y gracias a varias respuestas a foros que no aconsejaban modificar la versión de python, decidí cambiarla). Decidí cambiarla y volver a ubuntu 20.04 usando ros2 foxy. 
+
+Mensajes foros: 
+
+https://github.com/google-coral/pycoral/issues/81
+https://github.com/ros2/rclpy/issues/1194
+
+
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/ubuntu2004installed.png"
  width="40%" height="40%">
