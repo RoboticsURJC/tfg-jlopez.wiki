@@ -830,12 +830,19 @@ Toda la documneetacion en relación a ubuntu 20.04 está documentado [aquí](htt
 
 <summary>¡Despliégame!</summary>
 
+<br></br>
+
 ## 1-2 de Septiembre
 
 He terminado de solucionar el problema de la cámara que se encuentra perfectamente funcionando usando un modelo más complejo de yolov8 que detecta baches que ha sido adaptado para que funcione para usar edge_tpu con el USB Google Coral Accelerator. Todo está documentado [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Aprendizaje-Autom%C3%A1tico#v2-de-la-ia-google-coral-usb-accelerator)
 
-<br></br>
+## 3 de Septiembre
 
+También he solucionado lo del puerto serie. Todo está documentado [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-FOXY#gps)
+
+He comenzado también a redactar el capítulo 3, en concreto el subapartado de competencias. 
+
+## 4 de Septiembre
 
 </details>
 
