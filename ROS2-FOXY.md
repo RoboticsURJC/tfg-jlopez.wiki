@@ -4,6 +4,7 @@ Decidí instalar Ubuntu 20.04 server ya que pycoral necesita versiones de python
 Mensajes foros: 
 
 https://github.com/google-coral/pycoral/issues/81
+
 https://github.com/ros2/rclpy/issues/1194
 
 
