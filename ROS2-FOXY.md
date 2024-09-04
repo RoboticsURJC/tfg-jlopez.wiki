@@ -121,11 +121,131 @@ sudo apt-get install rpi.gpio-common python3-pigpio python3-gpiozero python3-rpi
 Fuente de información: https://cms.gutow.uwosh.edu/Gutow/useful-chemistry-links/software-tools-and-coding/computer-and-coding-how-tos/allowing-access-to-gpio-i2c-and-spi-on-pi-under-ubuntu-20.04
 
 ## GPS
-GPS config: https://www.raspberrypi.com/documentation/computers/configuration.html
 
-Fixing boot error: https://wiki.ubuntu.com/EoanErmine/ReleaseNotes#Raspberry_Pi
+GPS documentación oficial: https://www.raspberrypi.com/documentation/computers/configuration.html
+
+Para configurar el **puerto serie** para poder leer datos del GPS he tenido que crear/modificar los siguientes datos: 
+
+- Ubuntu 20.04 tiene el problema de que si antes de conectar la placa, tiene conectado algo al puerto serie por defecto (pines GPIO14 y GPIO15) NO ENCENDERÁ y se quedará pillada. SOLUCIÓN: desconectar el GPS antes de conectar la placa y cuando estés usándola, ya conectarla. 
+
+- Es necesario crear un fichero de udev rules para el puerto que quieras usar (típicamente ttyAMA0): 
+
+```bash 
+sudo nano /etc/udev/rules.d/99-ttyAMA0.rules
+```
+
+Recarga las udev rules
+
+```bash 
+sudo udevadm control --reload-rules
+sudo udevadm trigger
+```
+- Instalar raspi-config siguiendo [este tutorial](https://github.com/EmilGus/install_raspi-config/tree/master) y fijar las opciones del puerto serie, descritas previamente [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/M%C3%B3dulo-GPS#software-necesario)
+
+- Los siguientes ficheros tienen que contener la siguiente información: 
 
 
-TODAVÍA EN PROCESO DE CONFIGURACIÓN
+```bash 
+
+ cat /boot/firmware/config.txt 
+# Please DO NOT modify this file; if you need to modify the boot config, the
+# "usercfg.txt" file is the place to include user changes. Please refer to
+# the README file for a description of the various configuration files on
+# the boot partition.
+
+# The unusual ordering below is deliberate; older firmwares (in particular the
+# version initially shipped with bionic) don't understand the conditional
+# [sections] below and simply ignore them. The Pi4 doesn't boot at all with
+# firmwares this old so it's safe to place at the top. Of the Pi2 and Pi3, the
+# Pi3 uboot happens to work happily on the Pi2, so it needs to go at the bottom
+# to support old firmwares.
+
+[pi4]
+kernel=uboot_rpi_4.bin
+
+[pi2]
+kernel=uboot_rpi_2.bin
+
+[pi3]
+kernel=uboot_rpi_3.bin
+
+[pi0]
+kernel=uboot_rpi_3.bin
+
+[all]
+device_tree_address=0x03000000
+
+[pi4]
+max_framebuffers=2
+arm_boost=1
+
+[all]
+# Enable the audio output, I2C and SPI interfaces on the GPIO header. As these
+# parameters related to the base device-tree they must appear *before* any
+# other dtoverlay= specification
+dtparam=audio=on
+dtparam=i2c_arm=on
+dtparam=spi=on
+
+# Comment out the following line if the edges of the desktop appear outside
+# the edges of your display
+disable_overscan=1
+
+# If you have issues with audio, you may try uncommenting the following line
+# which forces the HDMI output into HDMI mode instead of DVI (which doesn't
+# support audio output)
+#hdmi_drive=2
+
+# Config settings specific to arm64
+arm_64bit=1
+dtoverlay=dwc2
+
+[cm4]
+# Enable the USB2 outputs on the IO board (assuming your CM4 is plugged into
+# such a board)
+dtoverlay=dwc2,dr_mode=host
+
+[all]
+
+# The following settings are "defaults" expected to be overridden by the
+# included configuration. The only reason they are included is, again, to
+# support old firmwares which don't understand the "include" command.
+
+enable_uart=1
+cmdline=cmdline.txt
+
+include syscfg.txt
+include usercfg.txt
+
+start_x=1
+```
+
+```bash 
+cat /boot/firmware/cmdline.txt 
+elevator=deadline net.ifnames=0 dwc_otg.lpm_enable=0 root=LABEL=writable rootfstype=ext4 rootwait fixrtc quiet splash cfg80211.ieee80211_regdom=GB
+```
+
+```bash 
+cat /boot/firmware/usercfg.txt 
+# Place "config.txt" changes (dtparam, dtoverlay, disable_overscan, etc.) in
+# this file. Please refer to the README file for a description of the various
+# configuration files on the boot partition.
+dtoverlay=pi3-disable-bt
+```
+
+```bash 
+ cat /boot/firmware/syscfg.txt 
+# This file is intended to be modified by the pibootctl utility. User
+# configuration changes should be placed in "usercfg.txt". Please refer to the
+# README file for a description of the various configuration files on the boot
+# partition.
+
+enable_uart=1
+dtparam=audio=on
+dtparam=i2c_arm=on
+dtparam=spi=on
+cmdline=cmdline.txt
+```
+
 
 
