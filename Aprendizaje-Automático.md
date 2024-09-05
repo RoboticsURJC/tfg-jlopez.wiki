@@ -305,6 +305,10 @@ max_value = np.max(pothole_mask)
 ```
 De aquí se establece un umbral que se prefiera. 
         
+
+AÑADIR VIDEOS Y FOTOS
+
+
 ## Filtro de Kalman
 
 Necesito aplicar algo para  hacer la detección estable
