@@ -903,15 +903,11 @@ Las imágenes tienen que poder verse bien en tamaño DIN A4.
 # [REGLAMENTO TFG](https://github.com/RoboticsURJC/tfg-jlopez/wiki/REGLAMENTO-TFG) 
 
 # TAREAS POR HACER
-- Filtro de color para detectar bache 
+
 - Integrar modelo pin hole para calcular área/volumen
-- Aprender a incluir en la interfaz web un símbolo por cada bache calculado
-- Incluir en cada símbolo el área dle bache
+
+- Incluir en cada símbolo el área del bache
 - Incluir en cada símbolo una foto del bache
-- Ampliar el dataset de baches 
-- Reentrenar el modelo en otra cuenta de Google 
-- Aprender a usar Google Coral
-- Integrar Google Coral con el nuevo modelo y que funcione fluido
 - Explorar foxglove como solución a la interfaz web para hacerla más intuitiva
 
 NAVEGACIÓN
@@ -925,6 +921,3 @@ NAVEGACIÓN
 
 - Finalmente probar todo junto y que funcione correctamente 
 - Ir redactando la memoria a entregar
-
-SIMULACIÓN 
-- Paralelamente, integrar algún programa en simulación
