@@ -240,7 +240,7 @@ imgsz:
 - 192
 - 192
 names:
-  0: object
+  0: object # es la que mejor detecta baches
   1: pothole
 ```
 
@@ -269,7 +269,7 @@ np.squeeze elimina la dimensión del batch porque no es necesria. Prediction1 ti
 Como hay máscaras de 48x48 de 32 clases, solo nos quedamos con la que nos interesa como indica el .yaml: 
 
 ```python3
- pothole_mask = prediction1[:, :, 1]
+ pothole_mask = prediction1[:, :, 0]
 ```
 
 Si imprimimos pothole_mask obtenemos la siguiente salida:
@@ -291,5 +291,35 @@ pothole_mask.shape
 ```
 Se traduce a una máscara de 48x48
 
+8º: Descuantificar la máscara para su uso
 
+```python3
+ scale, zero_point = self.output_details[1]['quantization']
+ pothole_mask = (pothole_mask.astype(np.float32) - zero_point) * scale
+```
+
+De todos esos valores hay que encontrar el valor mayor usando: 
+
+```python3
+max_value = np.max(pothole_mask)
+```
+De aquí se establece un umbral que se prefiera. 
+        
+## Filtro de Kalman
+
+Necesito aplicar algo para  hacer la detección estable
+
+DOCUMENTAR Y JUSTIFICAR
+
+
+## Fuentes de información importante 
+
+https://www.youtube.com/watch?v=DGzQ7XIQyE8
+
+https://www.youtube.com/watch?v=DPRgcquPCpI
+
+https://www.youtube.com/watch?v=w4yHORvDBw0
+
+
+https://www.digikey.es/en/maker/projects/how-to-perform-object-detection-with-tensorflow-lite-on-raspberry-pi/b929e1519c7c43d5b2c6f89984883588
 
