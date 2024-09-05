@@ -107,7 +107,6 @@ Decidí buscar tutoriales/fuente de información que me pudiese dar más consist
 
 Este es el Jupyter Notebook donde he entrenado el modelo: https://colab.research.google.com/drive/1CzBDGUCgVxTUVDRKZx5exwDQ3mealTJS?authuser=3#scrollTo=JGR8tiSjIT93
 
-DE CARA A UN FUTURO PARA LA MEMORIA, EXPLICAR PASO A PASO LO QUE HACE EL ENTRENAMIENTO
 
 A continuación puedes ver unos ejemplos que demuestran la validación del modelo entrenado: 
 
@@ -168,7 +167,7 @@ yolo export model=yolov8n.pt format=edgetpu imgsz=192,192
 
 [Aquí](https://colab.research.google.com/drive/1XU2ONX5Mq2zNWlZu3hmNIylqbto5hGfm?authuser=3#scrollTo=kTv6s55PMaGZ) está el Jupyter Notebook que he usado para car la converión.
 
-Finalmente, lo volví a probar y ahora funciona perfectamente y se reduce considerablemente la latencia de detectar el bache. **Se llama v1: bestv2_full_edgetpu_quant_edge.tflite**
+Finalmente, lo volví a probar y ahora funciona perfectamente y se reduce considerablemente la latencia de detectar el bache. **Se llama v2: bestv2_full_edgetpu_quant_edge.tflite**
 
 A continuación, puedes ver una imagen que demuestra que funciona.
 
@@ -179,6 +178,118 @@ A continuación, puedes ver una imagen que demuestra que funciona.
 
 TENGO QUE AÑADIR IMÁGENES Y VIDEOS.
 
+### Explicación del código
+
+1º Cargar/inicializar el intérprete
+
+```python
+self.interpreter = tflite.Interpreter(model_path=self.model_path, experimental_delegates=[tflite.load_delegate('/usr/lib/aarch64-linux-gnu/libedgetpu.so.1')])
+
+```
+2º Repartir los tensores
+
+```python
+ self.interpreter.allocate_tensors()
+
+```
+
+3º Obtener los detalles de entrada del modelo
+
+```python 
+self.input_details = self.interpreter.get_input_details()
+```
+Tras ejecutar esta línea obtenemos la siguiente salida: 
+
+```bash
+sabiendo que input data: 
+[{'name': 'serving_default_images:0', 'index': 0, 'shape': array([  1, 192, 192,   3], dtype=int32), 'shape_signature': array([  1, 192, 192,   3], dtype=int32), 'dtype': <class 'numpy.int8'>, 'quantization': (0.01865844801068306, -14), 'quantization_parameters': {'scales': array([0.01865845], dtype=float32), 'zero_points': array([-14], dtype=int32), 'quantized_dimension': 0}, 'sparsity_parameters': {}}]
+```
+
+Esto indica que el modelo espera imágenes de tamaño 192x192 con 3 canales (RGB).
+Dtype: numpy.int8 — Los datos de entrada están en formato entero de 8 bits. (por eso es necesario hacer una conversión)
+
+4º Obtener los detalles de salida del modelo
+
+```python 
+self.output_details = self.interpreter.get_output_details()
+```
+
+Tras ejecutar esta línea obtenemos la siguiente salida: 
+
+```bash
+ [{'name': 'PartitionedCall:0', 'index': 2, 'shape': array([  1,  38, 756], dtype=int32), 'shape_signature': array([  1,  38, 756], dtype=int32), 'dtype': <class 'numpy.int8'>, 'quantization': (0.017339961603283882, 12), 'quantization_parameters': {'scales': array([0.01733996], dtype=float32), 'zero_points': array([12], dtype=int32), 'quantized_dimension': 0}, 'sparsity_parameters': {}}, {'name': 'PartitionedCall:1', 'index': 1, 'shape': array([ 1, 48, 48, 32], dtype=int32), 'shape_signature': array([ 1, 48, 48, 32], dtype=int32), 'dtype': <class 'numpy.int8'>, 'quantization': (0.020256992429494858, -114), 'quantization_parameters': {'scales': array([0.02025699], dtype=float32), 'zero_points': array([-114], dtype=int32), 'quantized_dimension': 0}, 'sparsity_parameters': {}}]
+```
+
+Tenemos 2 salidas: **PatitionedCall:0** y **PartitionedCall:1**
+
+* **PatitionedCall:0** (Shape: [1, 38, 756]): Esto parece ser una salida con batch de 1 una dimensión de "38" y "756" en cada imagen de la inferencia. La forma sugiere que no es relevante para la segmentación.
+
+* **PartitionedCall:1** (Shape: [1, 48, 48, 32]): Esta salida tiene cuatro dimensiones, con un batch de 1, máscara de 48x48 y con 32 clases. En mi caso **sólo necesito la clase 1** porque mi .yaml tiene la siguiente pinta:
+
+```yaml
+description: Ultralytics YOLOv8l-seg model trained on /content/YOLOv8_Segmentation_DeepSORT_Object_Tracking/ultralytics/yolo/v8/segment/Pothole-Detection-Project-New-1/data.yaml
+author: Ultralytics
+date: '2024-09-02T14:45:03.384482'
+version: 8.2.86
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: segment
+batch: 1
+imgsz:
+- 192
+- 192
+names:
+  0: object
+  1: pothole
+```
+
+Ya **dentro del callback** hago las modificaciones: 
+
+5º Redimensiono los datos de entrada siguiendo el tipo de datos **int8**
+
+6º Hago la inferencia con los datos mios de entrada redimensionados con los datos de entrada del modelo
+
+```python3
+ self.interpreter.set_tensor(self.input_details[0]['index'], input_data)
+ self.interpreter.invoke()
+```
+
+7º Tras haber visto que solo nos importa la salida 1, empezamos a trabajar con ella: 
+
+```python3
+
+output_data1 = self.interpreter.get_tensor(self.output_details[1]['index'])
+# elimina la dimensión del batch
+prediction1 = np.squeeze(output_data1)
+```
+
+np.squeeze elimina la dimensión del batch porque no es necesria. Prediction1 tiene la siguiente forma: [48,48,32]
+
+Como hay máscaras de 48x48 de 32 clases, solo nos quedamos con la que nos interesa como indica el .yaml: 
+
+```python3
+ pothole_mask = prediction1[:, :, 1]
+```
+
+Si imprimimos pothole_mask obtenemos la siguiente salida:
+
+```bash
+[[-120 -125 -126 ... -117 -118 -119]
+ [-125 -128 -127 ... -110 -112 -111]
+ [-125 -128 -127 ... -111 -110 -103]
+ ...
+ [-103 -108 -107 ...  -96  -94  -93]
+ [-104 -108 -107 ...  -97  -97  -97]
+ [-103 -104 -101 ...  -99 -103 -103]]
+```
+```python3
+pothole_mask.shape
+```
+```bash 
+(48, 48)
+```
+Se traduce a una máscara de 48x48
 
 
 
