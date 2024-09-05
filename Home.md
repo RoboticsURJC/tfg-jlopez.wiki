@@ -844,6 +844,10 @@ He comenzado también a redactar el capítulo 3, en concreto el subapartado de c
 
 ## 4 de Septiembre
 
+He encontrado razones para usar Ubuntu 20.04/ROS 2 FOXY en python 3.8.
+
+He terminado de entender cómo funciona el nodo de camera_tfv2_node. Todo está documentado [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Aprendizaje-Autom%C3%A1tico#v2-de-la-ia-google-coral-usb-accelerator) 
+
 </details>
 
 # EVOLUCIÓN PROYECTO
