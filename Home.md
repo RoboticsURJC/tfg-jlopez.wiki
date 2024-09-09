@@ -848,6 +848,13 @@ He encontrado razones para usar Ubuntu 20.04/ROS 2 FOXY en python 3.8.
 
 He terminado de entender cómo funciona el nodo de camera_tfv2_node. Todo está documentado [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Aprendizaje-Autom%C3%A1tico#v2-de-la-ia-google-coral-usb-accelerator) 
 
+## 5-9 de Septiembre
+
+He terminado de documentar el apartado de la cámara y he terminado de entender lo que tengo hecho de pin hole desde hace meses. 
+
+También he hecho el apartado 3 de la memoria del TFG. Lo puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/memoria/memoria.pdf)
+
+
 </details>
 
 # EVOLUCIÓN PROYECTO
