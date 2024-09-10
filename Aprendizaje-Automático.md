@@ -224,7 +224,7 @@ Tenemos 2 salidas: **PatitionedCall:0** y **PartitionedCall:1**
 
 * **PatitionedCall:0** (Shape: [1, 38, 756]): Esto parece ser una salida con batch de 1 una dimensión de "38" y "756" en cada imagen de la inferencia. La forma sugiere que no es relevante para la segmentación.
 
-* **PartitionedCall:1** (Shape: [1, 48, 48, 32]): Esta salida tiene cuatro dimensiones, con un batch de 1, máscara de 48x48 y con 32 clases. En mi caso **sólo necesito la clase 1** porque mi .yaml tiene la siguiente pinta:
+* **PartitionedCall:1** (Shape: [1, 48, 48, 32]): Esta salida tiene cuatro dimensiones, con un batch de 1, máscara de 48x48 y con 32 clases. En mi caso **sólo necesito la clase 0 y 1** porque mi .yaml tiene la siguiente pinta:
 
 ```yaml
 description: Ultralytics YOLOv8l-seg model trained on /content/YOLOv8_Segmentation_DeepSORT_Object_Tracking/ultralytics/yolo/v8/segment/Pothole-Detection-Project-New-1/data.yaml
