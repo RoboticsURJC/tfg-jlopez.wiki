@@ -857,6 +857,8 @@ También he hecho el apartado 3 y 4 de la memoria del TFG. Lo puedes ver [aquí]
 ## 11 de Septiembre
 
 He conseguido crear un entorno ficticio para hacer las pruebas simulando que es una carretera. 
+https://www.totalmentereflejante.com/medidas-rayas-de-carretera/
+
 </details>
 
 # EVOLUCIÓN PROYECTO
