@@ -854,6 +854,9 @@ He terminado de documentar el apartado de la cámara y he terminado de entender 
 
 También he hecho el apartado 3 y 4 de la memoria del TFG. Lo puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/memoria/memoria.pdf)
 
+## 11 de Septiembre
+
+He conseguido crear un entorno ficticio para hacer las pruebas simulando que es una carretera. 
 </details>
 
 # EVOLUCIÓN PROYECTO
