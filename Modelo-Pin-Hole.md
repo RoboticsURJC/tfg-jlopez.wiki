@@ -54,9 +54,9 @@ Los parámetros extrínsecos relacionan los sistemas de referencia del **mundo r
 
 Usando reglas podemos obtener los parámetros extrínsecos de la cámara: 
 
-* **Traslación**: la cámara se encuentra a 11cm del suelo
+* **Traslación**: la cámara se encuentra a 9,8cm del suelo
 <p align="center">
-<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/height.jpg" width="50%" height="50%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/height2.jpeg" width="50%" height="50%">
 </p>
 
 * **Rotación**: la rotación se produce sobre el eje y
@@ -73,7 +73,7 @@ Usando reglas podemos obtener los parámetros extrínsecos de la cámara:
  Usando un transportador podemos ver lo inclinado que se encuentra la cámara: 
 
 <p align="center">
-<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/cameradegrees.jpeg" width="50%" height="50%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/rotation2.jpeg" width="50%" height="50%">
 </p>
 
 Referencias: [PDF visión](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/07_VA_Geometr%C3%ADa_y_Calibraci%C3%B3n.pdf) , [Multiple View Geometry in Computer Vision (a partir página 155)](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/docs/Richard_Hartley_Andrew_Zisserman-Multiple_View_Geometry_in_Computer_Vision-EN.pdf),
