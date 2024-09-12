@@ -33,14 +33,22 @@ Decidí modificar frontera_static.py a mi gusto y llamarlo [pinhole.py](https://
 Tenía buenos resultados pero parece ser que no estaba entendiendo el funcionamiento, por lo tanto lo dejé reposar y ponerme con otras cosas. 
 
 
-Ahora, he realizado la migración a [ROS2]() creando un nodo para detectar todo esto y ya pasado el tiempo y pensado mucho mejor todo. Ya me ha quedado claro. Gracias a [David Campoamor](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2024) por ayudarme a entenderlo.
+Ahora, he realizado la migración a [ROS2](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/ros2/src/pibotj_rr/pibotj_rr/camera_pinhole_node.py) creando un nodo para detectar todo esto y ya pasado el tiempo y pensado mucho mejor todo; ya me ha quedado claro. Gracias a [David Campoamor](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2024) por ayudarme a entenderlo.
 
 
 Estas son imágenes y videos que avalan lo expuesto anteriormente:
 
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/pinholepantalla.png" width="70%" height="70%">
 
+</p>
 
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/images_pinhole/pinholevidareal.jpeg" width="40%" height="40%">
 
+</p>
+
+Video demostrativo
 
 <a href="https://www.youtube.com/watch?v=6Na8AmhtoFg">
     <img src="https://img.youtube.com/vi/6Na8AmhtoFg/mqdefault.jpg" alt="">
