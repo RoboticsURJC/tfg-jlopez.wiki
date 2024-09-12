@@ -255,5 +255,12 @@ dtparam=spi=on
 cmdline=cmdline.txt
 ```
 
+Comandos lanzados igual que en ROS2 Humble para que funcione, actualizando el .html para que por cada ubicación, añada un marcador. Aquí puedes ver los resultados: 
 
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/gps_detected.png"
+ width="60%" height="60%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/interfazupdated.png"
+ width="60%" height="60%">
+</p>
 
