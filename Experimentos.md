@@ -18,6 +18,7 @@ Medidas a escala de la cartulina , un 7.69% de la realidad. Sin embargo, los bac
 </p>
 
 Estas imágenes se han realizado con Canva y con Samsung Notes
+
 Resultado final:
 
 <p align="center">
