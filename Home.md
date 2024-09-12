@@ -856,9 +856,11 @@ También he hecho el apartado 3 y 4 de la memoria del TFG. Lo puedes ver [aquí]
 
 ## 11 de Septiembre
 
-He conseguido crear un entorno ficticio para hacer las pruebas simulando que es una carretera. 
-https://www.totalmentereflejante.com/medidas-rayas-de-carretera/
+He conseguido crear un entorno ficticio para hacer las pruebas simulando que es una carretera. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Experimentos)
 
+## 12 de Septiembre 
+
+He actualizado las pruebas realizadas para el modelo Pin-Hole. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Hip%C3%B3tesis-suelo)
 </details>
 
 # EVOLUCIÓN PROYECTO
