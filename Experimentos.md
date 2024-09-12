@@ -8,19 +8,20 @@ Medidas reales:
 
 
 <p align="center">
-<img src="" width="50%" height="50%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/experimentos/medidas_reales.jpg" width="50%" height="50%">
 </p>
 
 Medidas a escala de la cartulina , un 7.69% de la realidad. Sin embargo, los baches serán a tamaño real.
 
 <p align="center">
-<img src="" width="50%" height="50%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/experimentos/medidas_ficticias.jpg" width="50%" height="50%">
 </p>
 
+Estas imágenes se han realizado con Canva y con Samsung Notes
 Resultado final:
 
 <p align="center">
-<img src="" width="50%" height="50%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/experimentos/carretera.jpeg" width="50%" height="50%">
 </p>
 
 
