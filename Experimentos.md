@@ -2,9 +2,28 @@
 
 ## Creación del entorno ficticio
 
+Partiendo de medidas de carreteras de 2 carriles que no superen los 6.5 metros de ancho, siguiendo las medidas de [esta web](https://www.totalmentereflejante.com/medidas-rayas-de-carretera/) se ha podido conseguir lo siguiente:
+
+Medidas reales: 
 
 
+<p align="center">
+<img src="" width="50%" height="50%">
+</p>
+
+Medidas a escala de la cartulina , un 7.69% de la realidad. Sin embargo, los baches serán a tamaño real.
+
+<p align="center">
+<img src="" width="50%" height="50%">
+</p>
+
+Resultado final:
+
+<p align="center">
+<img src="" width="50%" height="50%">
+</p>
 
 
+Se ha necesitado 4 cartulinas negras de 50x70 cm, un folio blanco y pegamento de barra.
 
 # Teleoperado
