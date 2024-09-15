@@ -861,12 +861,18 @@ He conseguido crear un entorno ficticio para hacer las pruebas simulando que es 
 ## 12 de Septiembre 
 
 He actualizado las pruebas realizadas para el modelo Pin-Hole. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Hip%C3%B3tesis-suelo) y [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Modelo-Pin-Hole)
-</details>
 
 También he limpiado la bibliografía de la memoria de referencias innecesarias. 
 
 Finalmente he incluido [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-FOXY) los avances de interfaz web y del gps para incluir varios puntos por cada punto detectado. 
 
+## 14-15 de Septiembre
+
+Ya he creado la botonera y he actualizado la interfaz web. (Añadir las actualizaciones)
+
+También he realizado la versión 2 del capítulo 1 de la memoria. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/memoria/memoria.pdf)
+
+</details>
 
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
