@@ -872,6 +872,10 @@ Ya he creado la botonera y he actualizado la interfaz web. (Añadir las actualiz
 
 También he realizado la versión 2 del capítulo 1 de la memoria. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/memoria/memoria.pdf)
 
+## 16-17 de Septiembre
+
+He realizado la versión 2 de los capítulo 2, 3 y 4 de la memoria. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/memoria/memoria.pdf)
+
 </details>
 
 # EVOLUCIÓN PROYECTO
