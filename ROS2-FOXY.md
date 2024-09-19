@@ -298,13 +298,16 @@ La botonera está hecha para que funcione si pulsas con el dedo o si pulsas con 
 
 Además, tuve problemas que se quedaba pillado los botones al pulsarlos como el siguiente video:
 
-
-
+<a href="https://www.youtube.com/watch?v=tXivjlX5Qio">
+    <img src="https://img.youtube.com/vi/tXivjlX5Qio/mqdefault.jpg" alt="">
+</a>
 
 Lo solucioné: 
 
+<a href="https://www.youtube.com/watch?v=gKOJLOFwMcQ">
+    <img src="https://img.youtube.com/vi/gKOJLOFwMcQ/mqdefault.jpg" alt="">
+</a>
 
-el otro vídeo
 
 
 El problema era que estaba usando **setInterval** en vez de **setTimeout**. Las diferencias las explican [aquí](https://www.youtube.com/watch?v=fcB-ShJmUxk). 
