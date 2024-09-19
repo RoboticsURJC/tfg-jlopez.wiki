@@ -128,6 +128,10 @@ sudo apt-get install rpi.gpio-common python3-pigpio python3-gpiozero python3-rpi
 
 Fuente de información: https://cms.gutow.uwosh.edu/Gutow/useful-chemistry-links/software-tools-and-coding/computer-and-coding-how-tos/allowing-access-to-gpio-i2c-and-spi-on-pi-under-ubuntu-20.04
 
+
+### Botonera
+
+La lógica que sigue esta versión es que la interfaz web va publicando a través del topic **/motor_controller** en función de las distintas direcciones: "forward", "backward", "right", "left" y "stop". Esto dependerá del botón que se pulse en la botonera. La lógica está explicada [aquí]()
 ## GPS
 
 GPS documentación oficial: https://www.raspberrypi.com/documentation/computers/configuration.html
@@ -263,4 +267,41 @@ Comandos lanzados igual que en ROS2 Humble para que funcione, actualizando el .h
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/interfazupdated.png"
  width="60%" height="60%">
 </p>
+
+## HRI 
+
+Me he basado en [este código](http://wiki.ros.org/roslibjs/Tutorials/BasicRosFunctionality)
+
+Para hacer funcionar la interfaz gráfica se ha creado una nueva versión que incluye una botonera para controlar los motores y que al mismo tiempo aparezca la posición GPS: 
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/hri_v2.png"
+ width="60%" height="60%">
+</p>
+
+Todo el código está en [index.html](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/ros2/index.html). 
+La botonera está hecha para que funcione si pulsas con el dedo o si pulsas con el ratón. 
+
+Además, tuve problemas que se quedaba pillado los botones al pulsarlos como el siguiente video:
+
+
+
+
+Lo solucioné: 
+
+
+el otro vídeo
+
+
+El problema era que estaba usando **setInterval** en vez de **setTimeout**. Las diferencias las explican [aquí](https://www.youtube.com/watch?v=fcB-ShJmUxk). 
+
+
+
+EXPLICAR
+
+
+También he cambiado la **IP puesta directamente** por el **hostname** y el puerto que se está buscando para que cualquier dispositivo que esté en la misma red que quiera usar el mismo puerto pueda usarlo ( y facilitar cuando hace pruebas en exterior). 
+  
+
+
 
