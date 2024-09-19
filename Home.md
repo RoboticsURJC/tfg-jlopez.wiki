@@ -868,13 +868,17 @@ Finalmente he incluido [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/R
 
 ## 14-15 de Septiembre
 
-Ya he creado la botonera y he actualizado la interfaz web. (Añadir las actualizaciones)
+Ya he creado la botonera y he actualizado la interfaz web. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-FOXY)
+
 
 También he realizado la versión 2 del capítulo 1 de la memoria. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/memoria/memoria.pdf)
 
 ## 16-17 de Septiembre
 
 He realizado la versión 2 de los capítulo 2, 3 y 4 de la memoria. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/memoria/memoria.pdf)
+
+## 18-19 de Septiembre 
+
 
 </details>
 
