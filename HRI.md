@@ -149,3 +149,12 @@ En esta segunda versión he decidido mejorar el movimiento de los motores y por 
 
 He incluido un favicon al entorno gráfico para solucionar el problema de la interfaz en el entorno gráfico. 
 He usado las siguientes fuentes: [fuente 1](https://appwrk.com/resolving-favicon-ico-404-errors) y [fuente 2](https://www.youtube.com/watch?v=HXXfGD54vqY)
+
+
+# HRI Usando ROS2
+
+Cuando se decidió usar HRI usando ros2 se decidió documentar todo en los siguientes enlaces: 
+
+https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-HUMBLE
+
+https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-FOXY
