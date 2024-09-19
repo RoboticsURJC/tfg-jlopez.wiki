@@ -317,5 +317,17 @@ EXPLICAR
 También he cambiado la **IP puesta directamente** por el **hostname** y el puerto que se está buscando para que cualquier dispositivo que esté en la misma red que quiera usar el mismo puerto pueda usarlo ( y facilitar cuando hace pruebas en exterior). 
   
 
+## TOPICS CREADOS Y USADOS 
 
 
+| Nombre Nodo            |  Publica |  Suscribe | Descripción | 
+|------------------------|----------|-----------|-------------|
+| Camera                 | /camera   | No    |   imagen normal    |
+| Camera_pinhole         | /camera_pinhole   | No    |   imagen normal + puntos rosas + pinhole    |
+| Camera_tf1             | /camera_tf1 + /pothole_detected  | No    |   imagen normal + v1 IA (CPU) + string "Yes" or "No" |
+| Camera_tf2             | /camera_tf2 + /pothole_detected  | No   | imagen normal + v2 IA (Google Coral) + string "Yes" or "No" |
+| GPS                    | /gps_data     | No |   datos de posición y localización    |
+| Motors_controller      | No   | /pothole-detected    |   Se mueve todo el rato hasta que detecta bache   |
+| Motors_controller_web  | No  | /move_controller    |   Se mueve según la botonera web    |
+
+Plataforma web -> publica: /move_controller, suscribe: /gps_data
