@@ -120,6 +120,12 @@ NECESITO GRABAR EL VIDEO/GIF E INCLUIRLO
 
 Para saber cómo se ha llevado a cabo el conseguir la versión v2 de la IA, [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Aprendizaje-Autom%C3%A1tico#v2-de-la-ia-google-coral-usb-accelerator) puedes encontrar toda la información.
 
+A día 19/09 el intentar ejecutar todo a la vez generaba problemas de bloqueos y he decidido darle a la cámara más prioridad que al resto de nodos para ejecutar (parece que va bien) 
+
+```bash 
+renice -n <valor de nice> -p <PID del proceso a cambiar>
+``` 
+
 
 ## Pines GPIO (motores)
 
@@ -309,13 +315,9 @@ Lo solucioné:
 </a>
 
 
+El problema era que estaba usando **setInterval** en vez de **setTimeout**. Las diferencias las explican [aquí](https://www.youtube.com/watch?v=fcB-ShJmUxk). Setinterval se repite infinitamente (más riesgo que se quede en bucle y no salga) y SetTimeout sólo se repite una vez. 
 
-El problema era que estaba usando **setInterval** en vez de **setTimeout**. Las diferencias las explican [aquí](https://www.youtube.com/watch?v=fcB-ShJmUxk). 
-
-
-
-EXPLICAR
-
+Javascript es el lenguaje usado para crear la interfaz web. Este lenguaje se compone por un único hilo de ejecución síncrono que únicamente salen de esa cola de ejecución y pasa a "terceros" cuando se ejecuta **SetInterval** o **SetTimeout**. 
 
 También he cambiado la **IP puesta directamente** por el **hostname** y el puerto que se está buscando para que cualquier dispositivo que esté en la misma red que quiera usar el mismo puerto pueda usarlo ( y facilitar cuando hace pruebas en exterior). 
   
