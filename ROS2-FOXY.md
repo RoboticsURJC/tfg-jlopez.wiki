@@ -126,6 +126,7 @@ A día 19/09 el intentar ejecutar todo a la vez generaba problemas de bloqueos y
 renice -n <valor de nice> -p <PID del proceso a cambiar>
 ``` 
 
+El valor de nice es de -20 (menos majo) a 19 (más majo)
 
 ## Pines GPIO (motores)
 
