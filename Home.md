@@ -879,7 +879,16 @@ He realizado la versión 2 de los capítulo 2, 3 y 4 de la memoria. Todos los av
 
 ## 18-19 de Septiembre 
 
+He actualizado la wiki, arreglado la botonera, probado a introducir la imagen en la interfaz web que he desistido, he creado un launcher paraa lanzar la interfaz web y ponerla en funcionamiento ( la cámara va aparte DE MOMENTO), he documentado todos los nodos y topics creados y usados en el proyecto hasta ahora. 
 
+También se refrecó conocimientos de sistemas empotrados y en tiempo real para intentar solucionar cuando se lanzaba todo a la vez se quedase pillado: que se solucionó usando **nice**. Otra opción que se trató era si era [problema de voltaje](https://forums.raspberrypi.com/viewtopic.php?f=63&t=240215) al ejecutar el siguiente comando: 
+
+```bash 
+vcgencmd get_throttled
+```      
+Independientemente si he probado con vaios cables o funetes de alimentación no me da **0x0**.
+
+Todas las soluciones encontradas e implementadas en el robot las puedes encontrar [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-FOXY).
 </details>
 
 # EVOLUCIÓN PROYECTO
