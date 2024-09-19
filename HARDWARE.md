@@ -12,6 +12,14 @@
   </a>
 </p>
 
+(faltan algunos materiales)
+
+Montaje Completo
+
+<p align="center">
+    <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/modelocompleto_bb.jpg" width="60%" height="60%"
+</p>
+
 #### Raspberry pi 4 
 
 <details>
