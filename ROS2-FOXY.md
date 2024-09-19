@@ -131,7 +131,21 @@ Fuente de información: https://cms.gutow.uwosh.edu/Gutow/useful-chemistry-links
 
 ### Botonera
 
-La lógica que sigue esta versión es que la interfaz web va publicando a través del topic **/motor_controller** en función de las distintas direcciones: "forward", "backward", "right", "left" y "stop". Esto dependerá del botón que se pulse en la botonera. La lógica está explicada [aquí]()
+La lógica que sigue esta versión es que la interfaz web va publicando a través del topic **/motor_controller** en función de las distintas direcciones: "forward", "backward", "right", "left" y "stop". Esto dependerá del botón que se pulse en la botonera. La lógica está explicada [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-FOXY#hri)
+
+Para procesar el tipo de dirección que se pedía por la interfaz web es necesario tratarlos y para ello se creó un nodo **motors_controller_web_node** que se suscribe a **/motor_controller** y usa la lógica definida en [motores (hardware)](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Motores#software) para el movimiento de los motores; a excepción de girar a la izquierda que tuve que usar lo siguiente: 
+
+```bash 
+  
+ # motor izquierdo
+ self.servos[0].ChangeDutyCycle(1) 
+ # motor derecho
+ self.set_servo_angle(0, self.servos[1])
+```
+
+No terminaba de entender por qué solo fallaba el motor izquierdo y el derecho sí seguía bien la lógica.
+
+
 ## GPS
 
 GPS documentación oficial: https://www.raspberrypi.com/documentation/computers/configuration.html
