@@ -130,8 +130,16 @@ A 25/09 nice ya NO HACE FALTA, era un problema del nodo de la cámara que estaba
 
 ### v2 del filtro de imagen 
 
+
 #### Tabla de pruebas
 
+| Lugar        |  Con bache | Sin bache | 
+|--------------|------------|-----------|
+| Carretera    | 0.16-0.24  | 0.54      |
+| Mesa marrón  | 0.16-0.24  | 0.54      |
+| Patio        |            |           | 
+| Calle        |            |           | 
+  
  
 ## Pines GPIO (motores)
 
