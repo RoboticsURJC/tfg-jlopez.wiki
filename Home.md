@@ -889,6 +889,39 @@ vcgencmd get_throttled
 Independientemente si he probado con vaios cables o funetes de alimentación no me da **0x0**.
 
 Todas las soluciones encontradas e implementadas en el robot las puedes encontrar [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-FOXY).
+
+## 20 de Septiembre 
+
+Estuve actualizando la versión 3 de los capítulos 1, 2 y 3 y la versión 2.1 del capítulo 4. He anotado las dudas para consultarlas y arreglarlas en la próxima tutoría.  
+
+Estuve también intentando que se conectara el robot a la red de mi móvil para poder hacer pruebas pero me fue imposible hacerlo. 
+
+## 23 de Septiembre 
+
+Finalmente fui capaz de conectar al robot a la red wifi de mi móvil. Todo está documentado [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Datos-importantes).
+
+También he conseguido solucionar lo del nodo de la cámara. El problema es que el nodo **\camera_tf2** publicaba imágenes de 640x480 cuando en realidad el modelo usado para tflite de Google Coral trabaja con imágenes de 192x192 y el modelo de salida es de 48x48. Ya se ha modificado el nodo para que publique 192x192 imágenes. Por ende, ya NO HACE FALTA USAR NICE 
+
+También hice las primeras pruebas en la calle y como era de esperar las ruedas no son capaces de hacerlo funcional cuando el robot se mueve fuera de casa. Estoy en proceso de probar con otras. 
+
+[Aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Experimentos#experimento-1) puedes encontrar imágenes y videos del primer experimento. 
+
+## 24 de Septiembre 
+ 
+He estado haciendo pruebas para modificar el umbral de detección debido a que era muy alto. Para ello he creado una tabla para consultar los valores. Puedes consultar la tabla [aquí]()
+
+He creado finalmente una segunda versión de OpenCV que es completamente funcional y que realmente parte de la información detectada del modelo y nos ayuda a identificar en qué parte de la imagen se ha detectado el bache. Todos estos cambios están en **camera_tfv3_node** y todo está documentado [aquí]()
+
+He cambiado el Filtro de Kalman que tenía por una Media Móvil Exponencial que es común usarla en finanzas pero que es muy liviana computacionalmente hablando y sirve para la aplicación. Toda la información está descrita [aquí](https://admiralmarkets.com/es/education/articles/forex-indicators/media-movil-exponencial)
+
+## 25 de Septiembre
+
+He inicializado el capítulo 5 de la memoria. 
+
+He documentado todas las cosas que me faltaba por hacer. 
+
+Además, sigo completando la lógica de juntar los puntos en píxeles obtenidos con el modelo pinhole y poder calcular el área final. 
+
 </details>
 
 # EVOLUCIÓN PROYECTO
