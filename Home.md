@@ -908,9 +908,9 @@ También hice las primeras pruebas en la calle y como era de esperar las ruedas 
 
 ## 24 de Septiembre 
  
-He estado haciendo pruebas para modificar el umbral de detección debido a que era muy alto. Para ello he creado una tabla para consultar los valores. Puedes consultar la tabla [aquí]()
+He estado haciendo pruebas para modificar el umbral de detección debido a que era muy alto. Para ello he creado una tabla para consultar los valores. Puedes consultar la tabla [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-FOXY#tabla-de-pruebas)
 
-He creado finalmente una segunda versión de OpenCV que es completamente funcional y que realmente parte de la información detectada del modelo y nos ayuda a identificar en qué parte de la imagen se ha detectado el bache. Todos estos cambios están en **camera_tfv3_node** y todo está documentado [aquí]()
+He creado finalmente una segunda versión de OpenCV que es completamente funcional y que realmente parte de la información detectada del modelo y nos ayuda a identificar en qué parte de la imagen se ha detectado el bache. Todos estos cambios están en **camera_tfv3_node** y todo está documentado [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-FOXY#v2-del-filtro-de-imagen)
 
 He cambiado el Filtro de Kalman que tenía por una Media Móvil Exponencial que es común usarla en finanzas pero que es muy liviana computacionalmente hablando y sirve para la aplicación. Toda la información está descrita [aquí](https://admiralmarkets.com/es/education/articles/forex-indicators/media-movil-exponencial)
 
@@ -919,8 +919,6 @@ He cambiado el Filtro de Kalman que tenía por una Media Móvil Exponencial que 
 He inicializado el capítulo 5 de la memoria. 
 
 He documentado todas las cosas que me faltaba por hacer. 
-
-Además, sigo completando la lógica de juntar los puntos en píxeles obtenidos con el modelo pinhole y poder calcular el área final. 
 
 </details>
 
