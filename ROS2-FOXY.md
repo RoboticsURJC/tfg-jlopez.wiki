@@ -179,6 +179,19 @@ def extract_pothole_contour(self, pothole_mask, resized_frame):
         return img_with_contours
 ```
 
+Imágenes que demuestran el código expuesto: 
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/opencv2_v3.png" width="40%" height="40%">
+</p>
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/opencv_v3.png" width="40%" height="40%">
+</p>
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/pixeles_v3tflite.png" width="40%" height="40%">
+</p>
 
 #### Tabla de pruebas
 
@@ -189,6 +202,8 @@ def extract_pothole_contour(self, pothole_mask, resized_frame):
 | Patio        |            |           | 
 | Calle        |            |           | 
   
+
+
  
 ## Pines GPIO (motores)
 
