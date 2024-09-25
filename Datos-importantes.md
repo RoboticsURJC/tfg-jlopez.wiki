@@ -103,3 +103,36 @@ ssh-keygen -f "/home/<your-username>/.ssh/Known_hosts" -R <IP>
 
 ```
 Debería después de esto, dejarte loguear
+
+## Dato 8: Cómo conectar el robot a otra red wifi. 
+
+Tiene que editar el siguiente fichero que aparece como: 
+
+```bash
+sudo nano  /etc/netplan/50-cloud-init.yaml
+```
+```bash
+# This file is generated from information provided by the datasource.  Changes
+# to it will not persist across an instance reboot.  To disable cloud-init's
+# network configuration capabilities, write a file
+# /etc/cloud/cloud.cfg.d/99-disable-network-config.cfg with the following:
+network:
+    version: 2
+    renderer: networkd
+    wifis:
+        wlan0:
+            access-points:
+                "red1":
+                    password: "pwd1"
+                "red2":
+                    password: "pwd2"
+            dhcp4: true
+            optional: true
+```
+
+Para obligar que se conecte a una red en concreto tienes que comentar las otras redes y finalmente para que surja efecto,es necesario comentar la siguiente línea:   
+
+```bash 
+sudo netplan apply
+```
+Se conectará a la otra red wifi y tendrás que cerrar la sesión actual de ssh y volverte a conectar a otra con distinta IP.
