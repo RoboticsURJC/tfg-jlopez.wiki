@@ -113,9 +113,6 @@ Demostración de la v1+motores en funcionamiento:
  width="40%" height="40%">
 </p>
 
-Demostración de la v2 en funcionamiento: 
-
-NECESITO GRABAR EL VIDEO/GIF E INCLUIRLO 
 
 
 Para saber cómo se ha llevado a cabo el conseguir la versión v2 de la IA, [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Aprendizaje-Autom%C3%A1tico#v2-de-la-ia-google-coral-usb-accelerator) puedes encontrar toda la información.
@@ -128,6 +125,14 @@ renice -n <valor de nice> -p <PID del proceso a cambiar>
 
 El valor de nice es de -20 (menos majo) a 19 (más majo)
 
+
+A 25/09 nice ya NO HACE FALTA, era un problema del nodo de la cámara que estaba publicando imágenes de 640x480 en vez de 192x192 que es con las que trabaja el modelo.  \camera_tf2 y \camera_tf3 lo tienen solucionado y ya se puede ejecutar tantto el launcher como la cámra todo junto
+
+### v2 del filtro de imagen 
+
+#### Tabla de pruebas
+
+ 
 ## Pines GPIO (motores)
 
 sudo apt-get update
