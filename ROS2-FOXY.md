@@ -130,10 +130,59 @@ A 25/09 nice ya NO HACE FALTA, era un problema del nodo de la cámara que estaba
 
 ### v2 del filtro de imagen 
 
+Esta implementación está dentro de **camera_tfv3_node**.
+
+```bash python 
+
+def extract_pothole_contour(self, pothole_mask, resized_frame):
+        # La máscara está a 48x48 pero es necesario convertirlo a la imagen quese usa de 192x192
+        scale_factor = 192 / 48
+
+        # Binarizar la máscara del bache: los píxeles que estén por debajo del umbral que 
+        # es 0.6 se fijan a 0
+        _, binary_mask = cv2.threshold(pothole_mask, 0.6, 1, cv2.THRESH_BINARY)
+
+        # De esa máscara binarizada, se encuentran los contornos 
+        contours, _ = cv2.findContours(binary_mask.astype(np.uint8), cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+
+        # Se hace una copia de la image que se pasapor argumento que es de 192x192
+        img_with_contours = resized_frame.copy()
+        # Se inicializa el contorno más grande a None ya que no se ha encontrado todavía ninguno
+        largest_contour = None
+        # Se inicializa el área a 0 ya que todavía no hay ninguna área calculada
+        largest_area = 0
+
+        for cnt in contours:
+            # Escalar los contornos al tamaño correcto: como los contornos se han sacado de la imagen de 48x48, es
+            # necesario reescalarlos, en este caso x4, para que se acople bien sobre la imagen de entrada 192x192
+            cnt = cnt.astype(np.float32) * scale_factor
+
+            # Calcular el área del bache
+            area = cv2.contourArea(cnt)
+        
+            # Filtrar contornos pequeños
+            if area > 200:
+                # Mantener el contorno más grande
+                if area > largest_area:
+                    largest_area = area
+                    # Convierte los valores del contorno cnt al tipo de dato entero de 32 bits
+                    largest_contour = cnt.astype(np.int32)
+
+        # Dibujar solo el contorno más grande
+        if largest_contour is not None:
+            cv2.drawContours(img_with_contours, [largest_contour], -1, (0, 255, 0), 2)
+            # Convertir a una lista de píxeles (x, y)
+            contour_pixels = largest_contour.reshape(-1, 2) 
+            print(f"Píxeles del contorno más grande: {contour_pixels}")
+  
+        # Devuleve la imagen copia a la original dibujada el contorno del área más grande detectada por cada fotograma
+        return img_with_contours
+```
+
 
 #### Tabla de pruebas
 
-| Lugar        |  Con bache | Sin bache | 
+| Lugar        |  Sin bache | Con bache | 
 |--------------|------------|-----------|
 | Carretera    | 0.16-0.24  | 0.54      |
 | Mesa marrón  | 0.16-0.24  | 0.54      |
