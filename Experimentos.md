@@ -31,3 +31,33 @@ Se ha necesitado 4 cartulinas negras de 50x70 cm, un folio blanco y pegamento de
 # Teleoperado
 
 ## Experimento 1
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/experimentos/exp1/exp1_calle.gif" width="50%" height="50%">
+</p>
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/experimentos/exp1/exp1_casa.gif" width="50%" height="50%">
+</p>
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/experimentos/exp1/exp1_hri.png" width="50%" height="50%">
+</p>
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/experimentos/exp1/exp1_imagen.jpeg" width="50%" height="50%">
+</p>
+
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/experimentos/exp1/exp1_imagen2.jpeg" width="50%" height="50%">
+</p>
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/experimentos/exp1/exp1_ordenador.gif" "width="200%" height="200%">
+</p>
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/experimentos/exp1/exp1_pantalla.png" width="50%" height="50%">
+</p>
+
+He tenido que cambiar el umbral a 0.6 y estoy en proceso de cambiar las ruedas. 
