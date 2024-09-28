@@ -920,6 +920,10 @@ He inicializado el capítulo 5 de la memoria.
 
 He documentado todas las cosas que me faltaba por hacer. 
 
+## 28 de Septiembre
+
+He actualizado lo comentado en la tutoría y sigo con la redacción del capítulo 5.
+
 </details>
 
 # EVOLUCIÓN PROYECTO
