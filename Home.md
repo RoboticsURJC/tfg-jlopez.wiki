@@ -924,6 +924,10 @@ He documentado todas las cosas que me faltaba por hacer.
 
 He actualizado lo comentado en la tutoría y sigo con la redacción del capítulo 5.
 
+## 30 de Septiembre
+
+Sigo con la redacción del capítulo 5
+
 </details>
 
 # EVOLUCIÓN PROYECTO
