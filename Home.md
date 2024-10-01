@@ -19,7 +19,8 @@ Dentro de cada desplegable podrás encontrar toda la información al respecto.
 7. [Junio 2024](#junio-2024)
 8. [Julio 2024](#julio-2024)
 9. [Agosto 2024](#agosto-2024)
-9. [Septiembre 2024](#septiembre-2024)
+10. [Septiembre 2024](#septiembre-2024)
+11. [Octubre 2024](#octubre-2024)
 
 ## Septiembre 2023
 
@@ -929,6 +930,22 @@ He actualizado lo comentado en la tutoría y sigo con la redacción del capítul
 Sigo con la redacción del capítulo 5
 
 </details>
+
+## Octubre 2024
+
+<details>
+
+<summary>¡Despliégame!</summary>
+
+<br></br>
+
+### 1 de Octubre
+
+He recogido el material para probr otro tipo de ruedas en el robot y sigo con la redacción del capítulo 5. 
+
+
+</details>
+
 
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
