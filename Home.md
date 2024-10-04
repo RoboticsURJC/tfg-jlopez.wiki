@@ -941,11 +941,23 @@ Sigo con la redacción del capítulo 5
 
 ### 1 de Octubre
 
-He recogido el material para probar otro tipo de ruedas en el robot, he actualizado el robot y probado que funciona y sigo con la redacción del capítulo 5. 
+He recogido el material para probar otro tipo de ruedas en el robot, he actualizado el robot y probado que funciona y sigo con la redacción del capítulo 5. Los pasos seguidos están en la memoria y así queda el robot: 
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/memoria/figs/cap5/ra.jpeg"
+ width="80%" height="80%">
+</p>
+
 
 ### 2 de Octubre 
 
 Sigo con la redacción del capítulo 5 que está casi completo, a falta de incluir la parte de "elección de componentes hardware". 
+
+
+### 3 de Octubre 
+
+Actualizada la memoria con nuevas versiones de los Capítulos 4 y 5.  
+
 
 
 </details>
