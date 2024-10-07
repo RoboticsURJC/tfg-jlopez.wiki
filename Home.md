@@ -958,8 +958,12 @@ Sigo con la redacción del capítulo 5 que está casi completo, a falta de inclu
 
 Actualizada la memoria con nuevas versiones de los Capítulos 4 y 5.  
 
+### 4 de Octubre 
 
+He conseguido mezclar el código del modelo pinhole con la detección de la cámara y ya tengo los primeros valores de área usando el método de "shoestring"
 
+### 7 de Octubre 
+ 
 </details>
 
 
