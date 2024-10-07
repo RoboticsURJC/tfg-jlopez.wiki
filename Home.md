@@ -1024,20 +1024,26 @@ Las imágenes tienen que poder verse bien en tamaño DIN A4.
 
 # TAREAS POR HACER
 
-- Integrar modelo pin hole para calcular área/volumen
+- Conectar todo para que se mande por la interfaz web cuando debe 
+- Fijar tiempo para cada cada paso 
+- Hacer pruebas e investigar más sobre "shoelace method" 
+- Redactar capítulo 6, el apartado de simulación 
 
-- Incluir en cada símbolo el área del bache
-- Incluir en cada símbolo una foto del bache
-- Explorar foxglove como solución a la interfaz web para hacerla más intuitiva
 
-NAVEGACIÓN
+- Hacer pruebas por la calle
+- Hacer filtro y lógica para entorno adaptado (VFF) + alguna prueba 
+- Redactar el capítulo , el apartado del robot real
 
--> Teleoperado
-- Crear botonera web o usar un dispositivo hardware para ello (joystick)
 
--> Autónomo
-- Crear un entorno ficticio simulando la carretera en la vida real (con cartulinas---)
-- Usando la visión crear un software que le permita localizarse
+- Hacer + pruebas 
+- Redactar capítulo 7 (si se consideran experimentos) 
+- Redactar captítulo 8 (conclusiones) 
 
-- Finalmente probar todo junto y que funcione correctamente 
-- Ir redactando la memoria a entregar
+COSAS A TENER EN CUENTA: 
+
+- Conocer la estimación media del volumne de un bache 
+- Incluir los extrínsecos e intrínsecos de la cámara en la memoria 
+- Terminar de rellenar tabla suelo y calle 
+- Hacer esquema de nodos/topics usados en Canvas 
+- Revisar ficheros de pibotj_r2c y quitar ficheros innecesarios
+- Quitar \build \install \log cuando acabe el proyecto
