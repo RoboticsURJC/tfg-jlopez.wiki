@@ -962,7 +962,12 @@ Actualizada la memoria con nuevas versiones de los Capítulos 4 y 5.
 
 He conseguido mezclar el código del modelo pinhole con la detección de la cámara y ya tengo los primeros valores de área usando el método de "shoelace"
 
-### 7 de Octubre 
+### 7 y 8 de Octubre 
+
+He solucionado los problemas que tenía con el método shoelace y ya obtengo valores correctos. Además, he conseguido que solo cuando se detecte bache, se publique las coordenadas del punto con su área correspondiente. He solucionado los problemas de la interfaz web desde la consola. 
+Todos los avances los puedes encontrar [aquí]()
+
+También he inicializado los últimos capítulos que me faltan (he creado los ficheros y he puesto las frases inspiradoras) y estoy haciendo un esquema del capítulo 6, la parte de simulación. Para ello, estoy haciendo un repaso por toda la wiki parano dejarme nada. 
  
 </details>
 
