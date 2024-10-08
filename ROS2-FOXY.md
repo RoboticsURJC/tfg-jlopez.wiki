@@ -378,7 +378,10 @@ Para hacer funcionar la interfaz gráfica se ha creado una nueva versión que in
 </p>
 
 Todo el código está en [index.html](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/ros2/index.html). 
-La botonera está hecha para que funcione si pulsas con el dedo o si pulsas con el ratón. 
+La botonera está hecha para que funcione si pulsas con el dedo o si pulsas con el ratón. Se ha cambiado a usar **Onpointer*** que abarca las 2 opciones. 
+
+Si cuando abres firefox te encuentras el siguiente error cuando pulsas sobre el mapa de la interfaz web: Mouse ... deprecated... Es un error del propio firefox. [Aquí](https://github.com/Leaflet/Leaflet/issues/7078) puedes ver de qué te hablo.
+
 
 Además, tuve problemas que se quedaba pillado los botones al pulsarlos como el siguiente video:
 
@@ -400,6 +403,8 @@ Javascript es el lenguaje usado para crear la interfaz web. Este lenguaje se com
 También he cambiado la **IP puesta directamente** por el **hostname** y el puerto que se está buscando para que cualquier dispositivo que esté en la misma red que quiera usar el mismo puerto pueda usarlo ( y facilitar cuando hace pruebas en exterior). 
   
 
+Otra cosa que he añadido es el **favicon** usando el [siguiente](https://favicon.io/favicon-generator/) enlace.
+
 ## TOPICS CREADOS Y USADOS 
 
 
@@ -409,8 +414,10 @@ También he cambiado la **IP puesta directamente** por el **hostname** y el puer
 | Camera_pinhole         | /camera_pinhole   | No    |   imagen normal + puntos rosas + pinhole    |
 | Camera_tf1             | /camera_tf1 + /pothole_detected  | No    |   imagen normal + v1 IA (CPU) + string "Yes" or "No" |
 | Camera_tf2             | /camera_tf2 + /pothole_detected  | No   | imagen normal + v2 IA (Google Coral) + string "Yes" or "No" |
+| Camera_tf3             | /camera_tf3 + /pothole_coords  | No   | imagen normal + v2 IA (Google Coral) + array con las coordenadas del plano cámara en píxeles en el formato 192x192 |
+| Camera_pinholev2         | /area_calculated   | /pothole_coords    |   imagen normal + se suscribe a las coordenadas de la cámara de 192x192 + se convierte cada punto a imágenes de 640x480 ya que la imagen del modelo pin hole tiene esas dimensiones + se aplica el modelo pin hole + se calcula el área en mm² usando el método "shoelace"  y se publica        |
 | GPS                    | /gps_data     | No |   datos de posición y localización    |
 | Motors_controller      | No   | /pothole-detected    |   Se mueve todo el rato hasta que detecta bache   |
 | Motors_controller_web  | No  | /move_controller    |   Se mueve según la botonera web    |
 
-Plataforma web -> publica: /move_controller, suscribe: /gps_data
+Plataforma web -> publica: /move_controller, suscribe: /gps_data /area_calculated (sólo se pone un marcador sobre la pantalla cuando se detecta el bache, se obtiene las coordenadas y su área) 
