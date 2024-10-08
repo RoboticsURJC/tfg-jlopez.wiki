@@ -229,4 +229,4 @@ https://www.youtube.com/watch?v=ILTo8IvFXJw
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/gps/pibot-gps.jpeg" width=40% height=40%>
 </p> 
 
-# A dia del 22/08, la implementación final del módulo GPS se documenta [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2#m%C3%B3dulo-gps)
+# A dia del 22/08, la implementación final del módulo GPS se documenta [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-FOXY#gps)
