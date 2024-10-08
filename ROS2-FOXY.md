@@ -431,3 +431,4 @@ Al lanzarse el launcher, cmera_tfv3 y camer_pinholev2. Así es como luce todo ju
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/junto2.png"  width="80%" height="80%">
 <img src=https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/junto3.png""  width="80%" height="80%">
 </p>
+Los valores obtenidos se asemejan a la realidad
