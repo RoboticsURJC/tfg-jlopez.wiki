@@ -964,10 +964,13 @@ He conseguido mezclar el código del modelo pinhole con la detección de la cám
 
 ### 7 y 8 de Octubre 
 
-He solucionado los problemas que tenía con el método shoelace y ya obtengo valores correctos. Además, he conseguido que solo cuando se detecte bache, se publique las coordenadas del punto con su área correspondiente. He solucionado los problemas de la interfaz web desde la consola. 
-Todos los avances los puedes encontrar [aquí]()
+He solucionado los problemas que tenía con el método shoelace y ya obtengo valores correctos. Toda la documentación la tienes [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Calcular-%C3%A1rea) y [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-FOXY#todo-junto)
 
-También he inicializado los últimos capítulos que me faltan (he creado los ficheros y he puesto las frases inspiradoras) y estoy haciendo un esquema del capítulo 6, la parte de simulación. Para ello, estoy haciendo un repaso por toda la wiki parano dejarme nada. 
+Además, he conseguido que solo cuando se detecte bache, se publique las coordenadas del punto con su área correspondiente. Toda la documentación la tienes [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-FOXY#todo-junto)
+
+He solucionado los problemas de la interfaz web desde la consola. Toda la documentación la tienes [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-FOXY#hri)
+
+También, he inicializado los últimos capítulos que me faltan (he creado los ficheros y he puesto las frases inspiradoras) y estoy haciendo un esquema del capítulo 6, la parte de simulación. Para ello, estoy haciendo un repaso por toda la wiki para no dejarme nada y la estoy también actualizando.
  
 </details>
 
