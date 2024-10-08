@@ -663,36 +663,36 @@ He empezado a intentar crear mi primer paquete y que cualquier modelo se pudiese
 
 ### 4 de Agosto 
 
-He conseguido solucionar el problema del modelo visualizado en rviz. Mira los avance [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+He conseguido solucionar el problema del modelo visualizado en rviz. Mira los avance [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-HUMBLE)
 
 Me puse a probar si se veía en gazebo pero me daban muchos errores
 
 
 ### 5 de Agosto 
 
-Tras mucha investigación e intentos. he conseguido mostrar un robot de un tutorial en Gazebo. Espero conseguirlo muy pronto para el mio. Este es el [repo](https://github.com/cmauricioae8/basic_diffbot) que me ha inspirado. Mira los avance [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+Tras mucha investigación e intentos. he conseguido mostrar un robot de un tutorial en Gazebo. Espero conseguirlo muy pronto para el mio. Este es el [repo](https://github.com/cmauricioae8/basic_diffbot) que me ha inspirado. Mira los avance [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-HUMBLE)
 
 Conseguí mostrar parte del mio pero con errores. 
 
 ### 6 de agosto
  
-He conseguido mostrar mi robot, a excepción de colocar la cámara correctamente y el gps. Los motores se mueven perfectamente usando cmd_vel/ pero no consigo mover el motor de la cámara. Parece ser que cómo lo estaba haciendo no se puede.  Mira los avances [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+He conseguido mostrar mi robot, a excepción de colocar la cámara correctamente y el gps. Los motores se mueven perfectamente usando cmd_vel/ pero no consigo mover el motor de la cámara. Parece ser que cómo lo estaba haciendo no se puede.  Mira los avances [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-HUMBLE)
 
 ### 7 de agosto
 
 Tras ver que no se puede mover el motor de la cámara cómo lo estaba haciendo, he decidido empezar a investigar e implementar **ros2_control**. 
- Mira los avances [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+ Mira los avances [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-HUMBLE)
 
-Finalmente, tras estar muchas horas, lo he conseguido. Mira los avances [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+Finalmente, tras estar muchas horas, lo he conseguido. Mira los avances [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-HUMBLE)
 Ahora tengo que juntar lo que tenía con esto último nuevo.
 
 ### 8 de agosto 
 
-A falta del GPS y definir límites a la cámara, lo demás está todo hecho. Mira los avances [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+A falta del GPS y definir límites a la cámara, lo demás está todo hecho. Mira los avances [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-HUMBLE)
 
 ### 9 de agosto 
 
-Ya tengo el robot completamente funcionando en Gazebo y con todos los topics creados para poder usarlos. Mira todos los avances [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2).
+Ya tengo el robot completamente funcionando en Gazebo y con todos los topics creados para poder usarlos. Mira todos los avances [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-HUMBLE).
 
 Estoy empezando a ponerlo en el robot real y a avanzar en la redacción de la memoria. 
 
@@ -730,16 +730,16 @@ También he terminado de redactar la versión 1 del capítulo 2: Estado del arte
 ### 14 de agosto 
 
 Voy a terminar de probar en el robot real que funcione ros2, de configurar ssh y todos los sensores.
-He conseguido configurar la cámara en ubuntu y ya aparecen sus topics. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+He conseguido configurar la cámara en ubuntu y ya aparecen sus topics. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-HUMBLE)
 
 ### 15-18 de agosto
 He estado intentando hacer un **hardware interface** para poder controlar el robot real de la misma forma que el simulado pero al usar pines GPIO, no es tan fácil poder conseguirlo. Tras mucha investigación e intentos, he decidido finalmente cmabiar mi forma de hacerlo. En este caso serán nodos publicadores y suscriptores de las distintas operaciones. 
 
-Ya funciona el nodo de la cámara, los motores y he inicializado el puerto serie. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+Ya funciona el nodo de la cámara, los motores y he inicializado el puerto serie. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-HUMBLE)
 
 ### 19 de agosto
 
-He conseguido crear un topic para el módulo gps y poder obtener la latitud y la longitud y he podido comprobar que dichos valores son correctos. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+He conseguido crear un topic para el módulo gps y poder obtener la latitud y la longitud y he podido comprobar que dichos valores son correctos. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-HUMBLE)
 
 También he decidido que los paquetes de trabajo son: 
 
@@ -748,7 +748,7 @@ También he decidido que los paquetes de trabajo son:
 
 ### 20-22 de agosto
 
-Estos días estoy con la inteligencia artificial, entrenando modelos, creando topics para la cámara e intentando probarlo y que funcione todo junto. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2)
+Estos días estoy con la inteligencia artificial, entrenando modelos, creando topics para la cámara e intentando probarlo y que funcione todo junto. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-HUMBLE)
 
 Para agilizar los cómputos, he eliminado libreoffice de la Raspberry: 
 
@@ -759,9 +759,9 @@ sudo apt-get autoremove
 sudo apt-get clean
 ```
 
-Ya he conseguido que funcione la primera versión del nodo de la cámara con el modelo de tensor flow lite creado. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2) en el apartado de cámaras. 
+Ya he conseguido que funcione la primera versión del nodo de la cámara con el modelo de tensor flow lite creado. Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-HUMBLE) en el apartado de cámaras. 
 
-También he conseguido que el topic del gps se conecte a la interfaz web y muestre en tiempo real donde se encuentra. En un futuro me gustaría fijar a cada punto que muestra, una breve descripción del tamaño del bache y su localización.  Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2) en el apartado de gps. 
+También he conseguido que el topic del gps se conecte a la interfaz web y muestre en tiempo real donde se encuentra. En un futuro me gustaría fijar a cada punto que muestra, una breve descripción del tamaño del bache y su localización.  Todos los avances los puedes ver [aquí](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-HUMBLE) en el apartado de gps. 
 
 ## 23 de Agosto 
 
