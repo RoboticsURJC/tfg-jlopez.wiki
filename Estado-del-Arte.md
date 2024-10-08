@@ -134,4 +134,4 @@ La implementación de la tecnología busca reducir significativamente los riesgo
 https://www.pavasal.com/proyectos/proyecto-omicron/
 
 
-## []()
+## Finalmente en la memoria he añadido más ejemplos de aplicaciones
