@@ -428,7 +428,8 @@ Al lanzarse el launcher, cmera_tfv3 y camer_pinholev2. Así es como luce todo ju
 
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/junto1.png"  width="80%" height="80%">
+Los valores obtenidos se asemejan a la realidad. El área de este bache si fuera rectángulo sería de 4950 mm² pero según se ha detectado el contorno, es coherente que el valor sea de 4 cifras  y que no se acerquealvalor rectangular.
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/junto2.png"  width="80%" height="80%">
-<img src=https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/junto3.png""  width="80%" height="80%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/junto3.png"  width="80%" height="80%">
 </p>
 Los valores obtenidos se asemejan a la realidad
