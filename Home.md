@@ -972,6 +972,7 @@ He solucionado los problemas de la interfaz web desde la consola. Toda la docume
 
 También, he inicializado los últimos capítulos que me faltan (he creado los ficheros y he puesto las frases inspiradoras) y estoy haciendo un esquema del capítulo 6, la parte de simulación. Para ello, estoy haciendo un repaso por toda la wiki para no dejarme nada y la estoy también actualizando.
  
+Finalmente, he conocido cuál es la profundidad media en un bache según la asociación [racfoundation](https://www.racfoundation.org/) y se trata de 40 mm. Puedes ver más detalles [aquí](https://www.racfoundation.org/wp-content/uploads/What_is_a_pothole_final_Makwana_December_2018.pdf)
 </details>
 
 
