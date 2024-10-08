@@ -421,3 +421,13 @@ Otra cosa que he añadido es el **favicon** usando el [siguiente](https://favico
 | Motors_controller_web  | No  | /move_controller    |   Se mueve según la botonera web    |
 
 Plataforma web -> publica: /move_controller, suscribe: /gps_data /area_calculated (sólo se pone un marcador sobre la pantalla cuando se detecta el bache, se obtiene las coordenadas y su área) 
+
+## TODO JUNTO
+
+Al lanzarse el launcher, cmera_tfv3 y camer_pinholev2. Así es como luce todo junto:
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/junto1.png"  width="80%" height="80%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/junto2.png"  width="80%" height="80%">
+<img src=https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/ros2_foxy/junto3.png""  width="80%" height="80%">
+</p>
