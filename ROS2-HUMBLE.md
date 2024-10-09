@@ -115,7 +115,7 @@ Gracias a estos enlaces, he conseguido solucionar que se pudiera ver todas las p
 https://answers.gazebosim.org//question/25166/problem-changing-joint-from-fixed-to-revolute/
 https://en.wikipedia.org/wiki/List_of_moments_of_inertia
 
-Todo está almacenado en [pibotj](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/ros2/src/pibotj). Sin embargo, no he podido conseguir mover el motor de la cámara y voy a usar **ros2_control** para intentar conseguirlo.
+Todo está almacenado en [pibotj](https://github.com/RoboticsURJC/tfg-jlopez/tree/main/code/ros2/src/old/pibotj). Sin embargo, no he podido conseguir mover el motor de la cámara y voy a usar **ros2_control** para intentar conseguirlo.
 
 En el **día 7/08** he podido hacer los siguientes avances: 
 
