@@ -975,6 +975,9 @@ También, he inicializado los últimos capítulos que me faltan (he creado los f
 Finalmente, he conocido cuál es la profundidad media en un bache según la asociación [racfoundation](https://www.racfoundation.org/) y se trata de 40 mm. Puedes ver más detalles [aquí](https://www.racfoundation.org/wp-content/uploads/What_is_a_pothole_final_Makwana_December_2018.pdf)
 </details>
 
+### 9-11 de Octubre 
+
+Redactando el capítulo 6
 
 # EVOLUCIÓN PROYECTO
 En este apartado se van a incluir todos los datos acerca del proyecto que se incluirán en la memoria final.
