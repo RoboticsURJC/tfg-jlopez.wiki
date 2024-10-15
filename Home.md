@@ -978,7 +978,9 @@ Finalmente, he conocido cuál es la profundidad media en un bache según la asoc
 
 Redactando el capítulo 6.1  y terminándolo.
 
+### 15 de Octubre
 
+Creada detección de líneas del entorno controlado e inicializado la lógica de VFF  
 
 </details>
 
@@ -1040,16 +1042,9 @@ Las imágenes tienen que poder verse bien en tamaño DIN A4.
 
 # TAREAS POR HACER
 
-- Conectar todo para que se mande por la interfaz web cuando debe 
-- Fijar tiempo para cada cada paso 
-- Hacer pruebas e investigar más sobre "shoelace method" 
-- Redactar capítulo 6, el apartado de simulación 
-
-
 - Hacer pruebas por la calle
 - Hacer filtro y lógica para entorno adaptado (VFF) + alguna prueba 
 - Redactar el capítulo , el apartado del robot real
-
 
 - Hacer + pruebas 
 - Redactar capítulo 7 (si se consideran experimentos) 
