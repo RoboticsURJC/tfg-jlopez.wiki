@@ -978,9 +978,9 @@ Finalmente, he conocido cuál es la profundidad media en un bache según la asoc
 
 Redactando el capítulo 6.1  y terminándolo.
 
-### 15 de Octubre
+### 15-16 de Octubre
 
-Creada detección de líneas del entorno controlado e inicializado la lógica de VFF  
+Creada detección de líneas del entorno controlado e inicializado la lógica de VFF  y casi terminada.
 
 </details>
 
