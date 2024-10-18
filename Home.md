@@ -978,9 +978,15 @@ Finalmente, he conocido cuál es la profundidad media en un bache según la asoc
 
 Redactando el capítulo 6.1  y terminándolo.
 
-### 15-16 de Octubre
+### 15-17 de Octubre
 
-Creada detección de líneas del entorno controlado e inicializado la lógica de VFF  y casi terminada.
+A lo largo de estos días se ha desarrollado un filtro para que el robot se ubique en la carretera y se mueva por ella sin salirse, usando detección de las líneas blancas. Además, se ha modificado la lógica del movimiento de los motores para bajar la frecuencia de publicación y por tanto, el cambio de ciclo de trabajo. Ambas cosas se han probado y funcionan perfectamente. 
+
+Otra cosa que se ha desarrollado y probado es VFF para esquivar los baches una vez detectado. 
+
+### 18 de Octubre
+
+Estoy comenzando a redactar el resto del capítulo 6.
 
 </details>
 
