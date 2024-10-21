@@ -308,11 +308,6 @@ De aquí se establece un umbral que se prefiera.
 
 AÑADIR VIDEOS Y FOTOS
 
-
-## Filtro de Kalman
-
-Necesito aplicar algo para  hacer la detección estable
-
 DOCUMENTAR Y JUSTIFICAR
 
 
