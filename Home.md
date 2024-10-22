@@ -986,7 +986,11 @@ Otra cosa que se ha desarrollado y probado es VFF para esquivar los baches una v
 
 ### 18 de Octubre
 
-Estoy comenzando a redactar el resto del capítulo 6.
+Estoy comenzando a redactar el resto del capítulo 6.2
+
+### 21 y 22 de Octubre
+
+Terminando de redactar el resto del capítulo 6.2 y empezando el 6.3
 
 </details>
 
