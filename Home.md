@@ -992,6 +992,10 @@ Estoy comenzando a redactar el resto del capítulo 6.2
 
 Terminando de redactar el resto del capítulo 6.2 y empezando el 6.3
 
+### 23-28 de Octubre
+
+Redactando capítulo 6.3 y actualizando detalles del código
+
 </details>
 
 
@@ -1054,7 +1058,7 @@ Las imágenes tienen que poder verse bien en tamaño DIN A4.
 
 - Hacer pruebas por la calle
 - Hacer filtro y lógica para entorno adaptado (VFF) + alguna prueba 
-- Redactar el capítulo , el apartado del robot real
+- Redactar el capítulo 6.3, el apartado del robot real
 
 - Hacer + pruebas 
 - Redactar capítulo 7 (si se consideran experimentos) 
