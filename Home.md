@@ -1028,27 +1028,28 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
       * [Impresión 3D](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HARDWARE#impresión-3d)
 3. Software
    - [Motores](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Motores#software)
+   - [Módulo GPS](https://github.com/RoboticsURJC/tfg-jlopez/wiki/M%C3%B3dulo-GPS#c%C3%B3digo-y-librer%C3%ADas-usadas)
    - [Cámara](https://github.com/RoboticsURJC/tfg-jlopez/wiki/C%C3%A1mara#software)
-   - [Modelo Pin Hole](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Modelo-Pin-Hole)
+   - [IA para detección de baches y obtención de coordenadas](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Aprendizaje-Autom%C3%A1tico)
+   - [Conversión coordenadas al mundo real: modelo Pin Hole](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Modelo-Pin-Hole)
       * [Parámetros intrínsecos](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Modelo-Pin-Hole#parámetros-intrínsecos)
         - [Teóricos](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Modelo-Pin-Hole#parámetros-intrínsecos-teóricos)
         - [Prácticos](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Modelo-Pin-Hole#parámetros-intrínsecos-prácticos)
       * [Parámetros extrínsecos](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Modelo-Pin-Hole#parámetros-extrínsecos)
       * [Pruebas](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Modelo-Pin-Hole#pruebas)
         - [Hipótesis Suelo](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Hip%C3%B3tesis-suelo)
-        - [Calcular área a partir de coordenadas](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Calcular-%C3%A1rea)
-    - [HRI](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HRI)
-    - [Módulo GPS](https://github.com/RoboticsURJC/tfg-jlopez/wiki/M%C3%B3dulo-GPS#c%C3%B3digo-y-librer%C3%ADas-usadas)
+    - [Calcular área: método de la lazada](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Calcular-%C3%A1rea)
+    - [HRI: interfaz web](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HRI)
     - [ROS2 HUMBLE: Creación de PiBotJ en simulación](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-HUMBLE)
-    - [ROS2 FOXY: Configuración  y soporte software de PibotJ en la vida real](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-FOXY)
-    - [IA para detección de baches](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Aprendizaje-Autom%C3%A1tico)
+    - [ROS2 FOXY: Configuración y soporte software de PibotJ en la vida real](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-FOXY)
 
-4. [VNC](https://github.com/RoboticsURJC/tfg-jlopez/wiki/VNC)
+4. [Formas de conectarse al robot](https://github.com/RoboticsURJC/tfg-jlopez/wiki/VNC)
 5. [Otras opciones a futuro](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Otras-opciones-a-futuro)
 6. [Estructura de la memoria](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Estructura-de-la-memoria)
 7. [Memoria del proyecto pdf](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/memoria/memoria.pdf)
 8. [Herramientas/datos importantes](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Datos-importantes)
-9. [Experimentos](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Experimentos)
+9. [Experimentos: autónomo y teleoperado](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Experimentos)
+
 # FUNCIONAMIENTO DE LA MEMORIA (ESTILO/REFERENCIAS...) 
 - Electronics -> Revista
 - MDPI -> Editorial
@@ -1071,3 +1072,14 @@ Las imágenes tienen que poder verse bien en tamaño DIN A4.
 
 # TAREAS POR HACER
 
+- Redactar el Capítulo de experimentos
+    * Afinar lo de publicar cada 1s 
+    * Crear 2 launchers
+    * Crear video (v2) con los nuevos valores modificados de camera_pinholev2
+    * Incluir en la redacción que se ha usado una cartulina blanca que tiene dibujados cuadraditos de 1x1 cm
+    * Incluir lo del volumen medio 40 mm RAC Foundation
+    * Incluir esquemade qué está compuesto cada launcher
+
+- Redactar el Capítulo de COnclusiones
+- Redactar Resumen
+- Redactar abstract (igual que ele resumen pero en inglés)
