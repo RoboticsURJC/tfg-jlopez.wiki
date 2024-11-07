@@ -1039,9 +1039,9 @@ En este apartado se van a incluir todos los datos acerca del proyecto que se inc
         - [Calcular área a partir de coordenadas](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Calcular-%C3%A1rea)
     - [HRI](https://github.com/RoboticsURJC/tfg-jlopez/wiki/HRI)
     - [Módulo GPS](https://github.com/RoboticsURJC/tfg-jlopez/wiki/M%C3%B3dulo-GPS#c%C3%B3digo-y-librer%C3%ADas-usadas)
-    - [ROS2 HUMBLE](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-HUMBLE)
-    - [ROS2 FOXY](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-FOXY)
-    - [Aprendizaje automático](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Aprendizaje-Autom%C3%A1tico)
+    - [ROS2 HUMBLE: Creación de PiBotJ en simulación](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-HUMBLE)
+    - [ROS2 FOXY: Configuración  y soporte software de PibotJ en la vida real](https://github.com/RoboticsURJC/tfg-jlopez/wiki/ROS2-FOXY)
+    - [IA para detección de baches](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Aprendizaje-Autom%C3%A1tico)
 
 4. [VNC](https://github.com/RoboticsURJC/tfg-jlopez/wiki/VNC)
 5. [Otras opciones a futuro](https://github.com/RoboticsURJC/tfg-jlopez/wiki/Otras-opciones-a-futuro)
