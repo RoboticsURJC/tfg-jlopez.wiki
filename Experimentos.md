@@ -130,5 +130,5 @@ Fresultante = α · Fatractiva + β · Frepulsiva
 El robot se mueve en la dirección de la fuerza resultante, ajustando su trayectoria en tiempo real según las posiciones del obstáculo y el objetivo. En este caso, se decidió fijar como objetivo, un punto siempre hacia adelante y como repulsión, el punto más cercano detectado del contorno al robot, en coordenadas del mundo real, y aplicar la fuerza repulsiva respecto a él. La Figura de a continuación, muestra la dirección de las distintas fuerzas. Todo está documentado en [camera_vff_node.py](https://github.com/RoboticsURJC/tfg-jlopez/blob/main/code/ros2/src/pibotj_rr/pibotj_rr/motors_vff_node.py)
 
 <p align="center">
-<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/memoria/figs/cap6/vff.png" width="90%" height="90%">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/memoria/figs/cap6/vff.png" width="50%" height="50%">
 </p>
