@@ -21,6 +21,7 @@ Dentro de cada desplegable podrás encontrar toda la información al respecto.
 9. [Agosto 2024](#agosto-2024)
 10. [Septiembre 2024](#septiembre-2024)
 11. [Octubre 2024](#octubre-2024)
+12. [Noviembre 2024](#noviembre-2024)
 
 ## Septiembre 2023
 
@@ -996,6 +997,20 @@ Terminando de redactar el resto del capítulo 6.2 y empezando el 6.3
 
 Redactando capítulo 6.3 y actualizando detalles del código
 
+### 29-30 de Octubre
+
+</details>
+
+## Noviembre 2024
+
+<details>
+<summary>¡Despliégame!</summary>
+
+<br></br>
+
+## 4-7 de Noviembre
+
+
 </details>
 
 
@@ -1056,19 +1071,3 @@ Las imágenes tienen que poder verse bien en tamaño DIN A4.
 
 # TAREAS POR HACER
 
-- Hacer pruebas por la calle
-- Hacer filtro y lógica para entorno adaptado (VFF) + alguna prueba 
-- Redactar el capítulo 6.3, el apartado del robot real
-
-- Hacer + pruebas 
-- Redactar capítulo 7 (si se consideran experimentos) 
-- Redactar captítulo 8 (conclusiones) 
-
-COSAS A TENER EN CUENTA: 
-
-- Conocer la estimación media del volumne de un bache 
-- Incluir los extrínsecos e intrínsecos de la cámara en la memoria 
-- Terminar de rellenar tabla suelo y calle 
-- Hacer esquema de nodos/topics usados en Canvas 
-- Revisar ficheros de pibotj_r2c y quitar ficheros innecesarios
-- Quitar \build \install \log cuando acabe el proyecto
