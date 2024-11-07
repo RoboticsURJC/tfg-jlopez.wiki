@@ -40,6 +40,8 @@ Aquí se puede ver el entorno totalmente construido:
 
 # Teleoperado
 
+Para conseguir el movimiento teleoperado se ha construido en la interfaz web, una botonera que permite mover al robot desde cualquier dispositivo.
+
 ## Experimento 1
 
 <p align="center">
@@ -71,3 +73,12 @@ Aquí se puede ver el entorno totalmente construido:
 </p>
 
 He tenido que cambiar el umbral a 0.6 y estoy en proceso de cambiar las ruedas. 
+
+## Experimento 2
+
+EN PROCESO
+
+# Autónomo
+
+## Experimento 1
+
