@@ -1,4 +1,7 @@
 Otras opciones en las que enfocar el proyecto:
 
-- 2 cámaras (es por donde vamos a tirar) 
-- Añadir un láser 180º aunque lo óptimo sería hacerlo a mano para seguir con la filosofía low-cost
+- Aumentar campo visión Cámara.
+- Poner en funcionamiento en la vida real el motor de la cámara.
+- Desarrollar software para hacer pruebas más extremas en simulación y aprovechar al PiBotJ creado usando URDF.
+- Implantar a PiBotJ como asistente de mantenimiento en pueblos y en un fututro en las carreteras.
+
