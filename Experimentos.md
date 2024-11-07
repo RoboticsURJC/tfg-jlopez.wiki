@@ -1,4 +1,5 @@
 # Entorno ficticio
+Para la realización de experimentos que simulen una carretera, se decidió usar un entorno ficticio.
 
 ## Creación del entorno ficticio
 
@@ -42,7 +43,7 @@ Aquí se puede ver el entorno totalmente construido:
 
 Para conseguir el movimiento teleoperado se ha construido en la interfaz web, una botonera que permite mover al robot desde cualquier dispositivo.
 
-## Experimento 1
+### Experimento 1
 
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/experimentos/exp1/exp1_calle.gif" width="50%" height="50%">
@@ -74,7 +75,7 @@ Para conseguir el movimiento teleoperado se ha construido en la interfaz web, un
 
 He tenido que cambiar el umbral a 0.6 y estoy en proceso de cambiar las ruedas. 
 
-## Experimento 2
+### Experimento 2
 
 EN PROCESO
 
@@ -132,3 +133,7 @@ El robot se mueve en la dirección de la fuerza resultante, ajustando su trayect
 <p align="center">
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/memoria/figs/cap6/vff.png" width="50%" height="50%">
 </p>
+
+### Experimento 1
+
+EN proceso
