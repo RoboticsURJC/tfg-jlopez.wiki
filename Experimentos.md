@@ -28,6 +28,16 @@ Resultado final:
 
 Se ha necesitado 4 cartulinas negras de 50x70 cm, un folio blanco y pegamento de barra.
 
+Aquí se puede ver el entorno totalmente construido: 
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/experimentos/pibotbache.jpeg" width="50%" height="50%">
+</p>
+
+<p align="center">
+<img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/images/experimentos/pibotbache2.jpeg" width="50%" height="50%">
+</p>
+
 # Teleoperado
 
 ## Experimento 1
