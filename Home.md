@@ -1082,4 +1082,10 @@ Las imágenes tienen que poder verse bien en tamaño DIN A4.
 
 - Redactar el Capítulo de COnclusiones
 - Redactar Resumen
-- Redactar abstract (igual que ele resumen pero en inglés)
+- Redactar abstract (igual que el resumen pero en inglés)
+- Actualizar Wiki
+- En el README.md incluir pasos para conseguir al robot 
+    * Real: construcción y software
+    * Simulación: construcción
+- Revisar que los ficheros definidos en el 6.3 coinciden con los launchers de la aplicación final
+
