@@ -1009,11 +1009,13 @@ Se terminó de redactar el capítulo 6.3 y se empezó a perfilar el movimiento d
 
 <br></br>
 
-## 4-7 de Noviembre
+### 4-7 de Noviembre
 
 Se terminó de definir VFF con una versión probada en el entorno controlado, con resultados muy positivos. Se ha procedido a resumir información de los capítulos del 1 al 6.2 permitiendo tener 14 páginas para conclusiones y experimentos. Además, se ha terminado el Apéndice A (capítulo 9) con el paso a paso para configurar a PiBotJ en la vida real. También se han inicializado los 4 apartados que me faltan para terminar la memoria: experimentos, conclusiones, resumen y abstract. 
 
 Estoy actualizando toda la WIKI ya que estas últimas semanas la memoria y el proyecto, me han quitado todo el tiempo. 
+
+### 10 de Noviembre
 
 </details>
 
