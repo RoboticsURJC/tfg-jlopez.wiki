@@ -308,12 +308,6 @@ max_value = np.max(pothole_mask)
 ```
 De aquí se establece un umbral que se prefiera. 
         
-
-AÑADIR VIDEOS Y FOTOS
-
-DOCUMENTAR Y JUSTIFICAR
-
-
 ## Fuentes de información importante 
 
 https://www.youtube.com/watch?v=DGzQ7XIQyE8
