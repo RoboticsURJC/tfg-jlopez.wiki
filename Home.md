@@ -1017,6 +1017,7 @@ Estoy actualizando toda la WIKI ya que estas últimas semanas la memoria y el pr
 
 ### 10 de Noviembre
 
+Escrito la mayor parte de los experimentos y anotados las fotos y vídeos que hay que incluir. 
 </details>
 
 
