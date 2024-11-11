@@ -1017,7 +1017,11 @@ Estoy actualizando toda la WIKI ya que estas últimas semanas la memoria y el pr
 
 ### 10 de Noviembre
 
-Escrito la mayor parte de los experimentos y anotados las fotos y vídeos que hay que incluir. 
+He escrito la mayor parte de los experimentos y anotados las fotos y vídeos que hay que incluir. 
+
+### 11 de Noviembre
+
+He creado las imágenes de los esquemas de nodos, he hecho algunos experimentos y sigo con conclusiones y el resumen.
 </details>
 
 
