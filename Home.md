@@ -1029,7 +1029,9 @@ Ya he terminado y actualizado el capítulo 6, las conclusiones, el apéndice y e
 
 ## 14 de Noviembre 
 
-Estoy haciendo los experimentos que me faltan
+He cambiado el módulo GPS ya que había dejado de funcionar y no se conseguía encender el LED. también he vuelto a apretar los tornillos y reponer las que faltan.
+
+Estoy haciendo los experimentos que me falta. 
 
 </details>
 
