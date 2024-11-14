@@ -1022,6 +1022,15 @@ He escrito la mayor parte de los experimentos y anotados las fotos y vídeos que
 ### 11 de Noviembre
 
 He creado las imágenes de los esquemas de nodos, he hecho algunos experimentos y sigo con conclusiones y el resumen.
+
+### 12-13 de Noviembre
+
+Ya he terminado y actualizado el capítulo 6, las conclusiones, el apéndice y el 80% de los experimentos
+
+## 14 de Noviembre 
+
+Estoy haciendo los experimentos que me faltan
+
 </details>
 
 
