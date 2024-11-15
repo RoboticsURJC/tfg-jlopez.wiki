@@ -1031,7 +1031,12 @@ Ya he terminado y actualizado el capítulo 6, las conclusiones, el apéndice y e
 
 He cambiado el módulo GPS ya que había dejado de funcionar y no se conseguía encender el LED. también he vuelto a apretar los tornillos y reponer las que faltan.
 
-Estoy haciendo los experimentos que me falta. 
+Estoy haciendo los experimentos que me falta: he hecho el del modelo pinhole 
+
+## 15 de Noviembre 
+
+Ya he creado los 2 launchers y he hecho los experimentos de VFF y de EMA, solo me quedan los del modo autónomo y teleoperado. Todos los avances están en la memoria.
+
 
 </details>
 
@@ -1094,20 +1099,13 @@ Las imágenes tienen que poder verse bien en tamaño DIN A4.
 
 # TAREAS POR HACER
 
-- Redactar el Capítulo de experimentos
+- Redactar el Capítulo de experimentos (autónomo y teleoperado)
     * Afinar lo de publicar cada 1s 
-    * Crear 2 launchers
-    * Crear video (v2) con los nuevos valores modificados de camera_pinholev2
-    * Incluir en la redacción que se ha usado una cartulina blanca que tiene dibujados cuadraditos de 1x1 cm
-    * Incluir lo del volumen medio 40 mm RAC Foundation
-    * Incluir esquema de qué está compuesto cada launcher
+- Redactar abstract (me tengo que esperar a dar el visto bueno del resumen)
 
-- Redactar el Capítulo de Conclusiones
-- Redactar Resumen
-- Redactar abstract (igual que el resumen pero en inglés)
-- Actualizar Wiki
 - En el README.md incluir pasos para conseguir al robot 
     * Real: construcción y software
     * Simulación: construcción
+
 - Revisar que los ficheros definidos en el 6.3 coinciden con los launchers de la aplicación final
 
