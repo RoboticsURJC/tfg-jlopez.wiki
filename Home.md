@@ -1037,6 +1037,9 @@ Estoy haciendo los experimentos que me falta: he hecho el del modelo pinhole
 
 Ya he creado los 2 launchers y he hecho los experimentos de VFF y de EMA, solo me quedan los del modo autónomo y teleoperado. Todos los avances están en la memoria.
 
+## 16 de Noviembre 
+
+He terminado el experimento del modo teleoperado. El resultado final lo puedes ver [aquí](https://www.youtube.com/watch?v=qGbJ7IGwjWk)
 
 </details>
 
