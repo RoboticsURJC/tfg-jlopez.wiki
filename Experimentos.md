@@ -82,7 +82,6 @@ He tenido que cambiar el umbral a 0.6 y estoy en proceso de cambiar las ruedas.
     <img src="https://img.youtube.com/vi/qGbJ7IGwjWk/mqdefault.jpg" alt="">
 </a>
 
-EN PROCESO
 
 # Autónomo
 
