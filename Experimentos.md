@@ -77,6 +77,11 @@ He tenido que cambiar el umbral a 0.6 y estoy en proceso de cambiar las ruedas.
 
 ### Experimento 2
 
+
+<a href="https://www.youtube.com/watch?v=qGbJ7IGwjWk">
+    <img src="https://img.youtube.com/vi/qGbJ7IGwjWk/mqdefault.jpg" alt="">
+</a>
+
 EN PROCESO
 
 # Autónomo
@@ -134,6 +139,9 @@ El robot se mueve en la dirección de la fuerza resultante, ajustando su trayect
 <img src="https://github.com/RoboticsURJC/tfg-jlopez/blob/main/memoria/figs/cap6/vff.png" width="50%" height="50%">
 </p>
 
-### Experimento 1
+### Experimentos
 
-EN proceso
+
+<a href="https://www.youtube.com/watch?v=zQudXBXHVaY">
+    <img src="https://img.youtube.com/vi/zQudXBXHVaY/mqdefault.jpg" alt="">
+</a>
