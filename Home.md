@@ -1027,24 +1027,24 @@ He creado las imágenes de los esquemas de nodos, he hecho algunos experimentos 
 
 Ya he terminado y actualizado el capítulo 6, las conclusiones, el apéndice y el 80% de los experimentos
 
-## 14 de Noviembre 
+### 14 de Noviembre 
 
 He cambiado el módulo GPS ya que había dejado de funcionar y no se conseguía encender el LED. también he vuelto a apretar los tornillos y reponer las que faltan.
 
 Estoy haciendo los experimentos que me falta: he hecho el del modelo pinhole 
 
-## 15 de Noviembre 
+### 15 de Noviembre 
 
 Ya he creado los 2 launchers y he hecho los experimentos de VFF y de EMA, solo me quedan los del modo autónomo y teleoperado. Todos los avances están en la memoria.
 
-## 16 de Noviembre 
+### 16 de Noviembre 
 
 He terminado el experimento del modo teleoperado. El resultado final lo puedes ver [aquí](https://www.youtube.com/watch?v=qGbJ7IGwjWk)
 
-## 17 de Noviembre 
+### 17 de Noviembre 
 He terminado el experimento del modo autónomo. El resultado final lo puedes ver [aquí](https://www.youtube.com/watch?v=zQudXBXHVaY). Con este último vídeo he terminado todos los contenidos que me faltaban por completar de la memoria. 
 
-## 18-27 de Noviembre
+### 18-27 de Noviembre
 A lo largo de estos últimos días he estado perfilando la memoria hasta dejarla perfecta y completamente terminada.
 
 Hasta aquí puedo concluir la redacción de esta WIKI y me gustaría agradecerte, a ti como lector, que hayas llegado hasta aquí. 
