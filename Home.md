@@ -1041,6 +1041,18 @@ Ya he creado los 2 launchers y he hecho los experimentos de VFF y de EMA, solo m
 
 He terminado el experimento del modo teleoperado. El resultado final lo puedes ver [aquí](https://www.youtube.com/watch?v=qGbJ7IGwjWk)
 
+## 17 de Noviembre 
+He terminado el experimento del modo autónomo. El resultado final lo puedes ver [aquí](https://www.youtube.com/watch?v=zQudXBXHVaY). Con este último vídeo he terminado todos los contenidos que me faltaban por completar de la memoria. 
+
+## 18-27 de Noviembre
+A lo largo de estos últimos días he estado perfilando la memoria hasta dejarla perfecta y completamente terminada.
+
+Hasta aquí puedo concluir la redacción de esta WIKI y me gustaría agradecerte, a ti como lector, que hayas llegado hasta aquí. 
+
+Ha sido un placer tener la oportunidad de desarrollar este proyecto desde cero y poder plasmar todos los conocimientos tanto en la memoria como aquí. He aprendido demasiadas cosas y he mejorado muchas otras. De nuevo, gracias de corazón por tu atención. 
+
+Te deseo Feliz Navidad y próspero año nuevo 2025.
+
 </details>
 
 
@@ -1099,16 +1111,3 @@ Para nombrar a una sección o una figura siempre tomarlo como **NOMBRE PROPIO** 
 Las imágenes tienen que poder verse bien en tamaño DIN A4.
 
 # [REGLAMENTO TFG](https://github.com/RoboticsURJC/tfg-jlopez/wiki/REGLAMENTO-TFG) 
-
-# TAREAS POR HACER
-
-- Redactar el Capítulo de experimentos (autónomo y teleoperado)
-    * Afinar lo de publicar cada 1s 
-- Redactar abstract (me tengo que esperar a dar el visto bueno del resumen)
-
-- En el README.md incluir pasos para conseguir al robot 
-    * Real: construcción y software
-    * Simulación: construcción
-
-- Revisar que los ficheros definidos en el 6.3 coinciden con los launchers de la aplicación final
-
